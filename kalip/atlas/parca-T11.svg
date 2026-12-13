@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334.0 294.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384.0 294.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="32.00,292.00 302.00,292.00 305.14,291.84 308.24,291.34 311.27,290.53 314.20,289.41 317.00,287.98 319.63,286.27 322.07,284.29 324.29,282.07 326.27,279.63 327.98,277.00 329.41,274.20 330.53,271.27 331.34,268.24 331.84,265.14 332.00,262.00 332.00,2.00 2.00,2.00 2.00,262.00 2.16,265.14 2.66,268.24 3.47,271.27 4.59,274.20 6.02,277.00 7.73,279.63 9.71,282.07 11.93,284.29 14.37,286.27 17.00,287.98 19.80,289.41 22.73,290.53 25.76,291.34 28.86,291.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="192.00,234.00 192.00,60.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="192.00,234.00 194.06,228.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="192.00,234.00 189.94,228.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="192.00,60.00 189.94,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="192.00,60.00 194.06,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="157.00" y="137.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T11</text>
-<text x="157.00" y="142.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Laptop bölmesi dolgusu</text>
-<text x="157.00" y="148.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 2</text>
-<text x="157.00" y="154.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="157.00" y="159.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">İki kat 5 mm = 10 mm; dikiş payı yok</text>
+<polygon points="32.00,292.00 352.00,292.00 355.14,291.84 358.24,291.34 361.27,290.53 364.20,289.41 367.00,287.98 369.63,286.27 372.07,284.29 374.29,282.07 376.27,279.63 377.98,277.00 379.41,274.20 380.53,271.27 381.34,268.24 381.84,265.14 382.00,262.00 382.00,2.00 2.00,2.00 2.00,262.00 2.16,265.14 2.66,268.24 3.47,271.27 4.59,274.20 6.02,277.00 7.73,279.63 9.71,282.07 11.93,284.29 14.37,286.27 17.00,287.98 19.80,289.41 22.73,290.53 25.76,291.34 28.86,291.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="217.00,234.00 217.00,60.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,234.00 219.06,228.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,234.00 214.94,228.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,60.00 214.94,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,60.00 219.06,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="182.00" y="137.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T11</text>
+<text x="182.00" y="142.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Laptop bölmesi dolgusu</text>
+<text x="182.00" y="148.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 2</text>
+<text x="182.00" y="154.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="182.00" y="159.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">İki kat 5 mm = 10 mm; dikiş payı yok</text>
 </svg>

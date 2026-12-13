@@ -28,7 +28,7 @@ MODELS = [
          colours="8 renk", build=lambda: orbit.build(lux=False)),
     dict(id="orbit-lux", name="Orbit Lux", old="Chef in the Bag Elegante", type="Termal yemek çantası",
          size="210 × 290 × 140", colours="pudra, taba, kahverengi, siyah", build=lambda: orbit.build(lux=True)),
-    dict(id="atlas", name="Atlas", old="Po'Bag", type="Laptop sırt çantası", size="420 × 350 × 140",
+    dict(id="atlas", name="Atlas", old="Po'Bag", type="Laptop sırt çantası", size="420 × 400 × 140",
          colours="5 renk", build=atlas.build),
 ]
 

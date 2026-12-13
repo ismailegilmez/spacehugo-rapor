@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 731.1 89.5" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 781.1 89.5" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,87.50 729.08,87.50 729.08,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,77.50 719.08,77.50 719.08,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polygon points="2.00,87.50 779.08,87.50 779.08,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,77.50 769.08,77.50 769.08,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
 <polyline points="162.00,87.50 162.00,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="240.54,87.50 240.54,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="365.54,87.50 365.54,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="490.54,87.50 490.54,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="569.08,87.50 569.08,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<text x="365.54" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
-<text x="365.54" y="70.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
+<polyline points="390.54,87.50 390.54,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="540.54,87.50 540.54,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="619.08,87.50 619.08,82.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<text x="390.54" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
+<text x="390.54" y="70.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
 <text x="87.00" y="43.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<text x="644.08" y="43.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<polyline points="215.54,66.75 515.54,66.75" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="215.54,66.75 221.18,68.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="215.54,66.75 221.18,64.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="515.54,66.75 509.90,64.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="515.54,66.75 509.90,68.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="365.54" y="32.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T3</text>
-<text x="365.54" y="37.71" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Fermuar körüğü (yarım)</text>
-<text x="365.54" y="43.38" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 2</text>
-<text x="365.54" y="49.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 2</text>
-<text x="365.54" y="54.73" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="365.54" y="60.39" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üst kenar fermuara dikilir; iki yarım arasında #5 fermuar</text>
+<text x="694.08" y="43.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<polyline points="240.54,66.75 540.54,66.75" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="240.54,66.75 246.18,68.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="240.54,66.75 246.18,64.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="540.54,66.75 534.90,64.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="540.54,66.75 534.90,68.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="390.54" y="32.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T3</text>
+<text x="390.54" y="37.71" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Fermuar körüğü (yarım)</text>
+<text x="390.54" y="43.38" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 2</text>
+<text x="390.54" y="49.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 2</text>
+<text x="390.54" y="54.73" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="390.54" y="60.39" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üst kenar fermuara dikilir; iki yarım arasında #5 fermuar</text>
 </svg>

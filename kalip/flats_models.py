@@ -195,7 +195,7 @@ def atlas_flats():
     f.rrect(x + (W - 260) / 2, y + H - 30 - 150, 260, 150, 0, 6)
     f.rrect(x + (W - 270) / 2, y + H - 30 - 150 - 15, 270, 85, 0, 20, width=2.2)
     patch(f, x + (W + 260) / 2 - 60, y + H - 30 - 34)
-    f.dim((x, y + H + 12), (x + W, y + H + 12), f"{W} (ölçün)", 6)
+    f.dim((x, y + H + 12), (x + W, y + H + 12), f"{W}", 6)
     f.dim((x + W + 60, y), (x + W + 60, y + H), f"{H}", 0, vertical=True)
     f.call(1, (x + W / 2, zy + 2), (x + W / 2 + 80, zy - 40))
     f.call(2, (x + W / 2, y + H - 115), (x - 40, y + H - 140))
@@ -216,7 +216,7 @@ def atlas_flats():
     b.call(6, (bx + W / 2, by + 8), (bx + W / 2 + 80, by - 15))
     calls = [(1, "Üst cep: 300 mm #5 fermuar, iki yanında reflektör biye"),
              (2, "Alt cep ve biyeli kapak (cırtlı)"), (3, "Yan biberon cepleri, ağzı biyeli; biri termal"),
-             (4, "Ana fermuar #8, körüğün ortasında; içeride 14 inç dolgulu laptop bölmesi + cırtlı kayış"),
+             (4, "Ana fermuar #8, körüğün ortasında; içeride 15,6 inç dolgulu laptop bölmesi + cırtlı kayış"),
              (5, "Sırt kolonu bandı"), (6, "Dolgulu tutma sapı; altında dolgulu askılar")]
     return [f.svg(), s.svg(), b.svg()], calls
 

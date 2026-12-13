@@ -1,13 +1,14 @@
-"""Atlas (ex-Po'Bag): laptop backpack, 420 H x 350 W x 140 D (listing). The photo proportions look
-narrower (about 1.45 high to wide), so width is the first number to measure on a sample.
+"""Atlas (ex-Po'Bag): laptop backpack, 420 H x 400 W x 140 D.
+The listing said 350 wide, but a 15.6" laptop (~360 mm) does not fit a 350 mm body; the owner chose
+400 mm and a 15.6" sleeve on 2026-12-14.
 Construction from the listing photos: rounded box body with a split zip gusset; a horizontal zip pocket
 across the upper front with reflective piping; a lower patch pocket with a bound flap; side bottle pockets
-with bound tops (one insulated); a padded laptop sleeve (14" at this width; 15.6" needs W >= 400) with a hook-and-loop strap inside against
+with bound tops (one insulated); a padded 15.6" laptop sleeve with a hook-and-loop strap inside against
 the back; padded straps with ladder locks; a padded grab handle; a webbing band on the back."""
 from core import Piece, rect
 from parts import (SA, Seams, boxed_body, self_lined_pocket, bound_flap, flat_piece, foam, binding_length, zipper)
 
-W, H, D = 350, 420, 140
+W, H, D = 400, 420, 140
 RT, RB, HZ = 50, 40, 220
 SLEEVE_H = 300
 
@@ -21,7 +22,7 @@ def build():
     lo.cuts = [("shell", 1), ("lining", 1)]
 
     # upper horizontal zip pocket
-    front.box_mark("fermuarlı cep ağzı 300 (iki yanında reflektör biye)", 25, 325, 300, 8)
+    front.box_mark("fermuarlı cep ağzı 300 (iki yanında reflektör biye)", (W - 300) / 2, 325, 300, 8)
     upper_bag = self_lined_pocket("T5", "Üst fermuarlı cep torbası", 320, 150, [("lining", 1)],
                                   note="Ağız ön panelde y = 325 mm", zip_bag=True)
     # lower patch pocket and bound flap
@@ -99,7 +100,7 @@ def build():
         ("Genişlik (önce numuneden ölçün)", W, 5),
         ("Derinlik", D, 5),
         ("Laptop bölmesi (genişlik × yükseklik)", f"{W - 20} × {SLEEVE_H}", 5),
-        ("Sığan laptop (bu genişlikte)", "14 inç, en çok 320 × 230 mm", "—"),
+        ("Laptop: 15,6 inç sığmalı (yaklaşık 360 × 250 mm)", "bölme iç eni ~380", "—"),
         ("Ana fermuar dikiş boyu", round(info["zip_seam"]), 10),
         ("Alt cep / kapak", f"{pw} × {ph} / 270 × 85", 3),
         ("Askı (genişlik × dolgulu boy)", "65 × 420", 5),
@@ -113,15 +114,14 @@ def build():
         "Fermuar körüğü ve halka; halkayı ön, sonra arka panele dikin.",
         "Astar: laptop bölmesi (iki kat astar + 10 mm dolgu, üst kenar biyeli, kayış) arka astara; organizer ön astara; "
         "astar gövdeyi fermuar kenarından kapatın.",
-        "Kontrol: 14 inç laptop deneme, ölçüler, punterizler.",
+        "Kontrol: 15,6 inç laptop deneme, ölçüler, punterizler.",
     ]
     assumptions = [
-        "Genişlik 350 mm ilandan; fotoğraf oranı ~290–300 mm gösteriyor. Numuneden genişliği ölçüp bildirin, "
-        "kalıp birkaç dakikada yeniden çıkar.",
+        "Genişlik 400 mm: 15,6 inç laptop sığsın diye seçildi (eski ilan 350 mm diyordu). Gövde eski üründen "
+        "5 cm geniş; ağırlık da eski 666 g'dan biraz fazla olur, numunede tartılır.",
         "Ana fermuarın yanlarda tabandan 220 mm'ye inmesi ve köşe yarıçapları tahmin.",
         "Laptop bölmesi dolgusu 10 mm (iki kat 5 mm) önerildi.",
-        "KARAR: 350 mm genişlikte bölmenin iç eni ~330 mm; 15,6 inç laptop (~360 × 250 mm) sığmaz, en çok 14 inç "
-        "sığar. Ürün 15,6 inç diye satılacaksa gövde genişliği en az 400 mm olmalı; söyleyin, kalıp yeniden çıkar.",
+        "Numunede 15,6 inç bir laptopla deneyin: bölmeye rahat girip çıkmalı, fermuar zorlanmadan kapanmalı.",
     ]
     return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
