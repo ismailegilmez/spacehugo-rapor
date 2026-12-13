@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324.0 94.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,92.00 322.00,92.00 322.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,82.00 312.00,82.00 312.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="187.00,68.00 187.00,26.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,68.00 189.06,62.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,68.00 184.94,62.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,26.00 184.94,31.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,26.00 189.06,31.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="152.00" y="37.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna · L10</text>
+<text x="152.00" y="42.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt hava filesi bandı</text>
+<text x="152.00" y="48.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hava file × 1</text>
+<text x="152.00" y="54.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="152.00" y="59.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Arka panele y = 200 mm'de dikilir</text>
+</svg>

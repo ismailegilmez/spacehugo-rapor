@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748.2 54.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,52.00 746.25,52.00 746.25,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,42.00 736.25,42.00 736.25,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="242.00,52.00 242.00,47.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="242.00,2.00 242.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="289.12,52.00 289.12,47.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="289.12,2.00 289.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="374.12,52.00 374.12,47.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="374.12,2.00 374.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="459.12,52.00 459.12,47.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="459.12,2.00 459.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="506.25,52.00 506.25,47.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="506.25,2.00 506.25,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<text x="374.12" y="20.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
+<text x="374.12" y="36.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
+<polyline points="224.12,49.00 524.12,49.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="224.12,49.00 229.76,51.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="224.12,49.00 229.76,46.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="524.12,49.00 518.49,46.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="524.12,49.00 518.49,51.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="374.12" y="24.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · NC2</text>
+<text x="374.12" y="28.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön cep: fermuarlı körük</text>
+<text x="374.12" y="32.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş×1, Astar×1</text>
+</svg>

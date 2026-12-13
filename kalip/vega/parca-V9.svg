@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64.0 384.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="27.00,382.00 37.00,382.00 40.01,381.82 42.98,381.27 45.87,380.38 48.62,379.14 51.20,377.57 53.58,375.71 55.71,373.58 57.57,371.20 59.14,368.62 60.38,365.87 61.27,362.98 61.82,360.01 62.00,357.00 62.00,12.00 61.51,8.91 60.09,6.12 57.88,3.91 55.09,2.49 52.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,357.00 2.18,360.01 2.73,362.98 3.62,365.87 4.86,368.62 6.43,371.20 8.29,373.58 10.42,375.71 12.80,377.57 15.38,379.14 18.13,380.38 21.02,381.27 23.99,381.82" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="32.00,306.00 32.00,78.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="32.00,306.00 34.06,300.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="32.00,306.00 29.94,300.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="32.00,78.00 29.94,83.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="32.00,78.00 34.06,83.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="32.00" y="189.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Vega · V9</text>
+<text x="32.00" y="193.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Askı dolgusu</text>
+<text x="32.00" y="197.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">EVA 8 mm×2</text>
+</svg>

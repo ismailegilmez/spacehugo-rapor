@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 779.7 164.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,162.00 777.66,162.00 777.66,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,152.00 767.66,152.00 767.66,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="192.00,162.00 192.00,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="192.00,2.00 192.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="254.83,162.00 254.83,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="254.83,2.00 254.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="389.83,162.00 389.83,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="389.83,2.00 389.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="524.83,162.00 524.83,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="524.83,2.00 524.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="587.66,162.00 587.66,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="587.66,2.00 587.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="12.00,152.00 172.00,152.00 172.00,12.00 12.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="92.00" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<polygon points="607.66,152.00 767.66,152.00 767.66,12.00 607.66,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="687.66" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<text x="102.00" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<text x="389.83" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
+<text x="677.66" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<polyline points="239.83,104.00 539.83,104.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="239.83,104.00 245.47,106.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="239.83,104.00 245.47,101.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="539.83,104.00 534.20,101.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="539.83,104.00 534.20,106.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="389.83" y="72.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T4</text>
+<text x="389.83" y="77.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
+<text x="389.83" y="83.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="389.83" y="89.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="389.83" y="94.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324.0 254.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="51.80,252.00 272.20,252.00 275.92,251.85 279.82,251.39 283.67,250.63 287.45,249.56 291.14,248.20 294.70,246.56 298.13,244.64 301.39,242.46 304.48,240.03 307.36,237.36 310.03,234.48 312.46,231.39 314.64,228.13 316.56,224.70 318.20,221.14 319.56,217.45 320.63,213.67 321.39,209.82 321.85,205.92 322.00,202.20 322.00,2.00 2.00,2.00 2.00,202.20 2.15,205.92 2.61,209.82 3.37,213.67 4.44,217.45 5.80,221.14 7.44,224.70 9.36,228.13 11.54,231.39 13.97,234.48 16.64,237.36 19.52,240.03 22.61,242.46 25.87,244.64 29.30,246.56 32.86,248.20 36.55,249.56 40.33,250.63 44.18,251.39 48.08,251.85" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="52.00,242.00 272.00,242.00 275.14,241.88 278.26,241.51 281.34,240.89 284.36,240.04 287.31,238.96 290.16,237.64 292.90,236.11 295.51,234.36 297.98,232.42 300.28,230.28 302.42,227.98 304.36,225.51 306.11,222.90 307.64,220.16 308.96,217.31 310.04,214.36 310.89,211.34 311.51,208.26 311.88,205.14 312.00,202.00 312.00,12.00 12.00,12.00 12.00,202.00 12.12,205.14 12.49,208.26 13.11,211.34 13.96,214.36 15.04,217.31 16.36,220.16 17.89,222.90 19.64,225.51 21.58,227.98 23.72,230.28 26.02,232.42 28.49,234.36 31.10,236.11 33.84,237.64 36.69,238.96 39.64,240.04 42.66,240.89 45.74,241.51 48.86,241.88" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="2.00,202.00 7.00,202.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="52.00,252.00 52.00,247.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="162.00,252.00 162.00,247.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="272.00,252.00 272.00,247.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="322.00,202.00 317.00,202.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="187.00,196.00 187.00,58.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,196.00 189.06,190.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,196.00 184.94,190.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,58.00 184.94,63.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,58.00 189.06,63.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="152.00" y="114.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Vega · V5</text>
+<text x="152.00" y="119.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön cep paneli</text>
+<text x="152.00" y="125.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
+<text x="152.00" y="131.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="152.00" y="136.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="152.00" y="142.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Yan ve alt kenarı gövde dikişine girer; üst kenarda fermuar</text>
+</svg>

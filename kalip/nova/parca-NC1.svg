@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254.0 324.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="41.74,322.00 212.26,322.00 216.18,321.79 220.32,321.14 224.36,320.06 228.28,318.55 232.01,316.65 235.52,314.37 238.77,311.74 241.74,308.77 244.37,305.52 246.65,302.01 248.55,298.28 250.06,294.36 251.14,290.32 251.79,286.18 252.00,282.26 252.00,41.74 251.79,37.82 251.14,33.68 250.06,29.64 248.55,25.72 246.65,21.99 244.37,18.48 241.74,15.23 238.77,12.26 235.52,9.63 232.01,7.35 228.28,5.45 224.36,3.94 220.32,2.86 216.18,2.21 212.26,2.00 41.74,2.00 37.82,2.21 33.68,2.86 29.64,3.94 25.72,5.45 21.99,7.35 18.48,9.63 15.23,12.26 12.26,15.23 9.63,18.48 7.35,21.99 5.45,25.72 3.94,29.64 2.86,33.68 2.21,37.82 2.00,41.74 2.00,282.26 2.21,286.18 2.86,290.32 3.94,294.36 5.45,298.28 7.35,302.01 9.63,305.52 12.26,308.77 15.23,311.74 18.48,314.37 21.99,316.65 25.72,318.55 29.64,320.06 33.68,321.14 37.82,321.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="42.00,312.00 212.00,312.00 215.14,311.84 218.24,311.34 221.27,310.53 224.20,309.41 227.00,307.98 229.63,306.27 232.07,304.29 234.29,302.07 236.27,299.63 237.98,297.00 239.41,294.20 240.53,291.27 241.34,288.24 241.84,285.14 242.00,282.00 242.00,42.00 241.84,38.86 241.34,35.76 240.53,32.73 239.41,29.80 237.98,27.00 236.27,24.37 234.29,21.93 232.07,19.71 229.63,17.73 227.00,16.02 224.20,14.59 221.27,13.47 218.24,12.66 215.14,12.16 212.00,12.00 42.00,12.00 38.86,12.16 35.76,12.66 32.73,13.47 29.80,14.59 27.00,16.02 24.37,17.73 21.93,19.71 19.71,21.93 17.73,24.37 16.02,27.00 14.59,29.80 13.47,32.73 12.66,35.76 12.16,38.86 12.00,42.00 12.00,282.00 12.16,285.14 12.66,288.24 13.47,291.27 14.59,294.20 16.02,297.00 17.73,299.63 19.71,302.07 21.93,304.29 24.37,306.27 27.00,307.98 29.80,309.41 32.73,310.53 35.76,311.34 38.86,311.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="252.00,272.00 247.00,272.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,272.00 7.00,272.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="127.00,2.00 127.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="127.00,322.00 127.00,317.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="252.00,42.00 247.00,42.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="212.00,2.00 212.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="42.00,2.00 42.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,42.00 7.00,42.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,282.00 7.00,282.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="42.00,322.00 42.00,317.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="212.00,322.00 212.00,317.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="252.00,282.00 247.00,282.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="27.00,297.00 72.00,297.00 72.00,275.00 27.00,275.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="49.50" y="287.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">etiket</text>
+<polyline points="152.00,252.00 152.00,72.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,252.00 154.06,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,252.00 149.94,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,72.00 149.94,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,72.00 154.06,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="117.00" y="152.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · NC1</text>
+<text x="117.00" y="157.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön cep: ön yüz</text>
+<text x="117.00" y="163.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="117.00" y="169.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="117.00" y="174.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+</svg>

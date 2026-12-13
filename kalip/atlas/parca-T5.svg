@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344.0 324.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,322.00 342.00,322.00 342.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,312.00 332.00,312.00 332.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="2.00,162.00 7.00,162.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="342.00,162.00 337.00,162.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="12.00,162.00 332.00,162.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="16.00" y="160.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
+<polyline points="197.00,252.00 197.00,72.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="197.00,252.00 199.06,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="197.00,252.00 194.94,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="197.00,72.00 194.94,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="197.00,72.00 199.06,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="162.00" y="152.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T5</text>
+<text x="162.00" y="157.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Üst fermuarlı cep torbası</text>
+<text x="162.00" y="163.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="162.00" y="169.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="162.00" y="174.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ağız ön panelde y = 325 mm</text>
+</svg>

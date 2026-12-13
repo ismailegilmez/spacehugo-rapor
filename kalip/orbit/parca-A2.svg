@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 314.0 234.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="26.44,232.00 287.56,232.00 292.58,231.43 297.87,229.58 302.63,226.60 306.60,222.63 309.58,217.87 311.43,212.58 312.00,207.56 312.00,61.85 311.90,58.38 311.57,54.77 311.02,51.18 310.26,47.64 309.29,44.15 308.11,40.72 306.72,37.37 305.13,34.11 303.35,30.96 301.38,27.91 299.23,24.99 296.91,22.21 294.43,19.57 291.79,17.09 289.01,14.77 286.09,12.62 283.04,10.65 279.89,8.87 276.63,7.28 273.28,5.89 269.85,4.71 266.36,3.74 262.82,2.98 259.23,2.43 255.62,2.10 252.15,2.00 61.85,2.00 58.38,2.10 54.77,2.43 51.18,2.98 47.64,3.74 44.15,4.71 40.72,5.89 37.37,7.28 34.11,8.87 30.96,10.65 27.91,12.62 24.99,14.77 22.21,17.09 19.57,19.57 17.09,22.21 14.77,24.99 12.62,27.91 10.65,30.96 8.87,34.11 7.28,37.37 5.89,40.72 4.71,44.15 3.74,47.64 2.98,51.18 2.43,54.77 2.10,58.38 2.00,61.85 2.00,207.56 2.57,212.58 4.42,217.87 7.40,222.63 11.37,226.60 16.13,229.58 21.42,231.43" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="27.00,222.00 287.00,222.00 290.34,221.62 293.51,220.51 296.35,218.73 298.73,216.35 300.51,213.51 301.62,210.34 302.00,207.00 302.00,62.00 301.91,58.98 301.64,55.97 301.18,52.99 300.55,50.03 299.74,47.12 298.75,44.27 297.59,41.48 296.27,38.76 294.79,36.13 293.15,33.60 291.36,31.16 289.43,28.84 287.36,26.64 285.16,24.57 282.84,22.64 280.40,20.85 277.87,19.21 275.24,17.73 272.52,16.41 269.73,15.25 266.88,14.26 263.97,13.45 261.01,12.82 258.03,12.36 255.02,12.09 252.00,12.00 62.00,12.00 58.98,12.09 55.97,12.36 52.99,12.82 50.03,13.45 47.12,14.26 44.27,15.25 41.48,16.41 38.76,17.73 36.13,19.21 33.60,20.85 31.16,22.64 28.84,24.57 26.64,26.64 24.57,28.84 22.64,31.16 20.85,33.60 19.21,36.13 17.73,38.76 16.41,41.48 15.25,44.27 14.26,47.12 13.45,50.03 12.82,52.99 12.36,55.97 12.09,58.98 12.00,62.00 12.00,207.00 12.38,210.34 13.49,213.51 15.27,216.35 17.65,218.73 20.49,220.51 23.66,221.62" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="312.00,122.00 307.00,122.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,122.00 7.00,122.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="157.00,2.00 157.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="157.00,232.00 157.00,227.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="312.00,62.00 307.00,62.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="252.00,2.00 252.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="62.00,2.00 62.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,62.00 7.00,62.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,207.00 7.00,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="27.00,232.00 27.00,227.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="287.00,232.00 287.00,227.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="312.00,207.00 307.00,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="89.50,42.00 114.50,42.00 114.50,12.00 89.50,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="102.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="199.50,42.00 224.50,42.00 224.50,12.00 199.50,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="212.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polyline points="182.00,180.00 182.00,54.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="182.00,180.00 184.06,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="182.00,180.00 179.94,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="182.00,54.00 179.94,59.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="182.00,54.00 184.06,59.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="147.00" y="107.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit · A2</text>
+<text x="147.00" y="112.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Arka panel</text>
+<text x="147.00" y="118.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="147.00" y="124.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
+<text x="147.00" y="129.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+</svg>

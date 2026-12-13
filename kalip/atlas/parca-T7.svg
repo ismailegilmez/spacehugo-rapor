@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274.0 99.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="22.00,97.00 252.00,97.00 255.13,96.75 258.18,96.02 261.08,94.82 263.76,93.18 266.14,91.14 268.18,88.76 269.82,86.08 271.02,83.18 271.75,80.13 272.00,77.00 272.00,2.00 2.00,2.00 2.00,77.00 2.25,80.13 2.98,83.18 4.18,86.08 5.82,88.76 7.86,91.14 10.24,93.18 12.92,94.82 15.82,96.02 18.87,96.75" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="22.00,97.00 252.00,97.00 255.13,96.75 258.18,96.02 261.08,94.82 263.76,93.18 266.14,91.14 268.18,88.76 269.82,86.08 271.02,83.18 271.75,80.13 272.00,77.00 272.00,12.00 2.00,12.00 2.00,77.00 2.25,80.13 2.98,83.18 4.18,86.08 5.82,88.76 7.86,91.14 10.24,93.18 12.92,94.82 15.82,96.02 18.87,96.75" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="137.00,2.00 137.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="162.00,80.00 162.00,29.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,80.00 164.06,74.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,80.00 159.94,74.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,29.00 159.94,34.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,29.00 164.06,34.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="127.00" y="44.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T7</text>
+<text x="127.00" y="50.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt cep kapağı</text>
+<text x="127.00" y="55.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 2</text>
+<text x="127.00" y="61.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 0/10 mm</text>
+<text x="127.00" y="67.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Yan ve alt kenar 20 mm siyah biye</text>
+</svg>

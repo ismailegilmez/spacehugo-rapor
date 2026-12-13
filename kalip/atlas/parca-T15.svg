@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74.0 224.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,222.00 72.00,222.00 72.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,212.00 62.00,212.00 62.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="37.00,172.00 37.00,52.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,172.00 39.06,166.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,172.00 34.94,166.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,52.00 34.94,57.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,52.00 39.06,57.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="37.00" y="109.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T15</text>
+<text x="37.00" y="113.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Tutma sapı</text>
+<text x="37.00" y="117.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş×2</text>
+</svg>

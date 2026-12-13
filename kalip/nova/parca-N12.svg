@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224.0 204.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,202.00 222.00,202.00 222.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,192.00 212.00,192.00 212.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="137.00,156.00 137.00,48.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="137.00,156.00 139.06,150.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="137.00,156.00 134.94,150.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="137.00,48.00 134.94,53.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="137.00,48.00 139.06,53.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="102.00" y="89.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N12</text>
+<text x="102.00" y="94.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Termal cep</text>
+<text x="102.00" y="100.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="102.00" y="106.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
+<text x="102.00" y="111.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="102.00" y="117.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön astara; folyo kat içte, üstte lastik</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424.0 174.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,172.00 422.00,172.00 422.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,162.00 412.00,162.00 412.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="142.00,162.00 142.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="146.00" y="160.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="272.00,162.00 272.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="276.00" y="160.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="237.00,132.00 237.00,42.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="237.00,132.00 239.06,126.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="237.00,132.00 234.94,126.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="237.00,42.00 234.94,47.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="237.00,42.00 239.06,47.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="202.00" y="77.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna · L7</text>
+<text x="202.00" y="82.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Biberon cepleri termal iç kat</text>
+<text x="202.00" y="88.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
+<text x="202.00" y="94.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="202.00" y="99.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">L6 ile birlikte dikilir, folyo yüzü içe</text>
+</svg>

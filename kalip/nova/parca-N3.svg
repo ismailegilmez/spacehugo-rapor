@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 989.7 174.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,172.00 987.66,172.00 987.66,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,162.00 977.66,162.00 977.66,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="332.00,172.00 332.00,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="332.00,2.00 332.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="394.83,172.00 394.83,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="394.83,2.00 394.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="494.83,172.00 494.83,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="494.83,2.00 494.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="594.83,172.00 594.83,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="594.83,2.00 594.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="657.66,172.00 657.66,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="657.66,2.00 657.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="12.00,162.00 172.00,162.00 172.00,62.00 12.00,62.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="92.00" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep (sağ)</text>
+<polygon points="817.66,162.00 977.66,162.00 977.66,62.00 817.66,62.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="897.66" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep (sol)</text>
+<polygon points="269.50,102.00 294.50,102.00 294.50,72.00 269.50,72.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="282.00" y="88.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">D halka tablası</text>
+<polygon points="695.16,102.00 720.16,102.00 720.16,72.00 695.16,72.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="707.66" y="88.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">D halka tablası</text>
+<text x="494.83" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
+<text x="494.83" y="155.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
+<text x="172.00" y="88.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="817.66" y="88.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<polyline points="344.83,109.00 644.83,109.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="344.83,109.00 350.47,111.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="344.83,109.00 350.47,106.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="644.83,109.00 639.20,106.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="644.83,109.00 639.20,111.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="494.83" y="74.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N3</text>
+<text x="494.83" y="79.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Üst körük (ana fermuar ön kenarda)</text>
+<text x="494.83" y="85.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="494.83" y="91.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="494.83" y="96.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="494.83" y="102.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar dikilir, ön panel fermuarın öbür tarafına</text>
+</svg>

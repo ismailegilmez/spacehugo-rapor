@@ -38,7 +38,7 @@ page = f"""<!DOCTYPE html>
 <style>{CSS}</style>
 </head>
 <body>
-<nav class="toc" aria-label="Bölümler"><a href="#ozet">Özet</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
+<nav class="toc" aria-label="Bölümler"><a href="#ozet">Özet</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="kalip/">Kalıplar</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
 <div class="wrap">
 {TOP}
 {BRAND}

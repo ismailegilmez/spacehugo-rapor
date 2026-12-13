@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384.0 204.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,202.00 382.00,202.00 382.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,192.00 372.00,192.00 372.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="132.00,192.00 132.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="136.00" y="190.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="252.00,192.00 252.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="256.00" y="190.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="217.00,156.00 217.00,48.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,156.00 219.06,150.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,156.00 214.94,150.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,48.00 214.94,53.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="217.00,48.00 219.06,53.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="182.00" y="92.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N10</text>
+<text x="182.00" y="97.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">İç organizer (3 bölme)</text>
+<text x="182.00" y="103.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="182.00" y="109.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="182.00" y="114.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Arka astar; üstte 20 mm lastik, altta pliler</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324.0 714.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="32.00,712.00 292.00,712.00 295.14,711.84 298.24,711.34 301.27,710.53 304.20,709.41 307.00,707.98 309.63,706.27 312.07,704.29 314.29,702.07 316.27,699.63 317.98,697.00 319.41,694.20 320.53,691.27 321.34,688.24 321.84,685.14 322.00,682.00 322.00,32.00 321.84,28.86 321.34,25.76 320.53,22.73 319.41,19.80 317.98,17.00 316.27,14.37 314.29,11.93 312.07,9.71 309.63,7.73 307.00,6.02 304.20,4.59 301.27,3.47 298.24,2.66 295.14,2.16 292.00,2.00 32.00,2.00 28.86,2.16 25.76,2.66 22.73,3.47 19.80,4.59 17.00,6.02 14.37,7.73 11.93,9.71 9.71,11.93 7.73,14.37 6.02,17.00 4.59,19.80 3.47,22.73 2.66,25.76 2.16,28.86 2.00,32.00 2.00,682.00 2.16,685.14 2.66,688.24 3.47,691.27 4.59,694.20 6.02,697.00 7.73,699.63 9.71,702.07 11.93,704.29 14.37,706.27 17.00,707.98 19.80,709.41 22.73,710.53 25.76,711.34 28.86,711.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="187.00,507.00 187.00,207.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,507.00 189.06,501.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,507.00 184.94,501.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,207.00 184.94,212.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,207.00 189.06,212.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="152.00" y="347.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Vega · V14</text>
+<text x="152.00" y="352.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt açma pedi dolgusu</text>
+<text x="152.00" y="358.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 1</text>
+<text x="152.00" y="364.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="152.00" y="369.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ped − 10 mm her kenardan</text>
+</svg>
