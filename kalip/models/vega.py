@@ -3,6 +3,7 @@ the photo proportions fit 42 high, 30 wide). Set: changing pad 730 x 340, mini c
 wet bag 270 x 190 (catalogue). Construction from the catalogue photos: dome front and back panels,
 a split zip gusset over the top, a full-width front zip pocket on the lower front with a tassel puller,
 open side pockets, a key hook on the right for the clutch. Back and straps are not visible in the photos."""
+import signature
 from core import Piece, rect
 from parts import (SA, Seams, boxed_body, self_lined_pocket, flat_piece, foam, binding_length, zipper)
 
@@ -62,7 +63,7 @@ def build():
     # the set
     pad = Piece("V13", "Alt açma pedi", rect(340, 730, rb=40, rt=40), [("tpu", 1), ("pu", 1)], 0.0,
                 note="Kenarlar 25 mm biye; üst yüz su geçirmez kumaş")
-    pad_foam = Piece("V14", "Alt açma pedi dolgusu", rect(320, 710, rb=30, rt=30), [("foam5", 1)], 0.0,
+    pad_foam = Piece("V14", "Alt açma pedi dolgusu", rect(320, 710, rb=30, rt=30), [("memfoam", 1)], 0.0,
                      note="Ped − 10 mm her kenardan")
     for y in (243, 487):
         pad.mark("katlama", [(0, y), (340, y)], closed=False)
@@ -74,19 +75,21 @@ def build():
 
     pad_bind = binding_length(pad.outline.length())
     strips = [
-        dict(name="Üst sap", material="Suni deri şerit, içi Ø8 kordon", size="50 × 300 mm", qty=1,
+        dict(name="Üst sap", material="Vegan deri şerit, içi Ø8 kordon", size="50 × 300 mm", qty=1,
              note="Bitmiş Ø ~13 mm; uçları arka panelin tepesine, ortanın 25 mm iki yanına"),
-        dict(name="Mini el çantası kulağı", material="Suni deri", size="20 × 50 mm", qty=1,
+        dict(name="Mini el çantası kulağı", material="Vegan deri", size="20 × 50 mm", qty=1,
              note="D halkadan geçip katlanır, mini el çantasının yan dikişine girer"),
-        dict(name="Askı üst kolonu", material="Kolon 25 mm", size="25 × 120 mm", qty=2, note=""),
-        dict(name="Askı ayar kolonu", material="Kolon 25 mm", size="25 × 450 mm", qty=2, note=""),
-        dict(name="Alt bağlantı kolonu", material="Suni deri 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
-        dict(name="Kanca kulağı", material="Suni deri", size="25 × 80 mm", qty=1, note="Sağ körükte, mini el çantası için"),
-        dict(name="Püskül", material="Suni deri, ince kesilmiş", size="100 × 120 mm", qty=4,
+        dict(name="Askı üst kolonu", material="Kolon 25 mm, gövde rengi", size="25 × 120 mm", qty=2, note=""),
+        dict(name="Askı ayar kolonu", material="Kolon 25 mm, gövde rengi", size="25 × 450 mm", qty=2, note=""),
+        dict(name="Çekecek deri kuyruğu", material="Vegan deri, kenarları boyalı", size="12 × 70 mm", qty=6,
+             note="Püskül yerine; ucunda gravürlü açık altın metal kapak"),
+        dict(name="Alt bağlantı kolonu", material="Vegan deri 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
+        dict(name="Kanca kulağı", material="Vegan deri", size="25 × 80 mm", qty=1, note="Sağ körükte, mini el çantası için"),
+        dict(name="Püskül", material="Vegan deri, ince kesilmiş", size="100 × 120 mm", qty=4,
              note="Ana fermuar 2, ön cep 1, mini el çantası 1"),
-        dict(name="Ped biyesi", material="Biye 25 mm, suni deri ya da kumaş", size=f"25 × {pad_bind:.0f} mm", qty=1,
+        dict(name="Ped biyesi", material="Biye 25 mm, vegan deri ya da kumaş", size=f"25 × {pad_bind:.0f} mm", qty=1,
              note="Alt açma pedi çevresi"),
-        dict(name="Ped kapama", material="Lastik halka + düğme ya da cırt", size="—", qty=1,
+        dict(name="Ped kapama", material="Vegan deri kayış + gizli mıknatıs", size="20 × 180 mm", qty=1,
              note="Katlanmış pedi tutar (varsayım)"),
     ]
     hardware = [
@@ -132,5 +135,7 @@ def build():
         "Kubbe üst köşe yarıçapı 130 mm ve fermuarın yanlarda 230 mm'ye inmesi fotoğraftan tahmin.",
         "Alt açma pedinin malzemesi (TPU yüz + 5 mm köpük) öneridir; eski ürünün pedi görülmedi.",
     ]
-    return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
+    assumptions.append("v2: püsküller kaldırıldı, yerine ince deri çekecek kuyrukları; alt açma pedi hafızalı köpüklü.")
+    data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
+    return signature.apply(data, "V", W, RB, D, lo, "pu", kind="backpack", mat=False, weight_g=1200, zips=6, H=H)

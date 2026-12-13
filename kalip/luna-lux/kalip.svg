@@ -1,375 +1,441 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="916mm" height="2168mm" viewBox="0 0 916.0 2168.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="916mm" height="3512mm" viewBox="0 0 916.0 3512.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="57.74,438.00 68.26,438.00 72.18,437.79 76.32,437.14 80.36,436.06 84.28,434.55 88.01,432.65 91.52,430.37 94.77,427.74 97.74,424.77 100.37,421.52 102.65,418.01 104.55,414.28 106.06,410.36 107.14,406.32 107.79,402.18 108.00,398.26 108.00,37.21 107.14,31.78 104.28,26.17 99.83,21.72 94.22,18.86 88.79,18.00 37.21,18.00 31.78,18.86 26.17,21.72 21.72,26.17 18.86,31.78 18.00,37.21 18.00,398.26 18.21,402.18 18.86,406.32 19.94,410.36 21.45,414.28 23.35,418.01 25.63,421.52 28.26,424.77 31.23,427.74 34.48,430.37 37.99,432.65 41.72,434.55 45.64,436.06 49.68,437.14 53.82,437.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="58.00,428.00 68.00,428.00 71.14,427.84 74.24,427.34 77.27,426.53 80.20,425.41 83.00,423.98 85.63,422.27 88.07,420.29 90.29,418.07 92.27,415.63 93.98,413.00 95.41,410.20 96.53,407.27 97.34,404.24 97.84,401.14 98.00,398.00 98.00,38.00 97.51,34.91 96.09,32.12 93.88,29.91 91.09,28.49 88.00,28.00 38.00,28.00 34.91,28.49 32.12,29.91 29.91,32.12 28.49,34.91 28.00,38.00 28.00,398.00 28.16,401.14 28.66,404.24 29.47,407.27 30.59,410.20 32.02,413.00 33.73,415.63 35.71,418.07 37.93,420.29 40.37,422.27 43.00,423.98 45.80,425.41 48.73,426.53 51.76,427.34 54.86,427.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="63.00,348.00 63.00,108.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="63.00,348.00 65.06,342.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="63.00,348.00 60.94,342.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="63.00,108.00 60.94,113.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="63.00,108.00 65.06,113.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="63.00" y="225.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L12</text>
-<text x="63.00" y="229.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt askısı</text>
-<text x="63.00" y="233.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">Suni deri×4</text>
-<polygon points="156.00,418.00 166.00,418.00 169.14,417.84 172.24,417.34 175.27,416.53 178.20,415.41 181.00,413.98 183.63,412.27 186.07,410.29 188.29,408.07 190.27,405.63 191.98,403.00 193.41,400.20 194.53,397.27 195.34,394.24 195.84,391.14 196.00,388.00 196.00,28.00 195.51,24.91 194.09,22.12 191.88,19.91 189.09,18.49 186.00,18.00 136.00,18.00 132.91,18.49 130.12,19.91 127.91,22.12 126.49,24.91 126.00,28.00 126.00,388.00 126.16,391.14 126.66,394.24 127.47,397.27 128.59,400.20 130.02,403.00 131.73,405.63 133.71,408.07 135.93,410.29 138.37,412.27 141.00,413.98 143.80,415.41 146.73,416.53 149.76,417.34 152.86,417.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="161.00,338.00 161.00,98.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="161.00,338.00 163.06,332.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="161.00,338.00 158.94,332.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="161.00,98.00 158.94,103.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="161.00,98.00 163.06,103.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="161.00" y="215.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L13</text>
-<text x="161.00" y="219.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Askı dolgusu</text>
-<text x="161.00" y="223.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">EVA 8 mm×2</text>
-<polygon points="253.74,388.00 494.26,388.00 498.18,387.79 502.32,387.14 506.36,386.06 510.28,384.55 514.01,382.65 517.52,380.37 520.77,377.74 523.74,374.77 526.37,371.52 528.65,368.01 530.55,364.28 532.06,360.36 533.14,356.32 533.79,352.18 534.00,348.26 534.00,117.92 533.95,114.66 533.78,111.32 533.50,107.99 533.11,104.67 532.61,101.37 532.00,98.08 531.28,94.82 530.45,91.58 529.51,88.37 528.47,85.20 527.32,82.06 526.07,78.96 524.71,75.91 523.25,72.90 521.70,69.94 520.04,67.04 518.29,64.19 516.45,61.40 514.51,58.68 512.48,56.02 510.37,53.44 508.17,50.92 505.88,48.48 503.52,46.12 501.08,43.83 498.56,41.63 495.98,39.52 493.32,37.49 490.60,35.55 487.81,33.71 484.96,31.96 482.06,30.30 479.10,28.75 476.09,27.29 473.04,25.93 469.94,24.68 466.80,23.53 463.63,22.49 460.42,21.55 457.18,20.72 453.92,20.00 450.63,19.39 447.33,18.89 444.01,18.50 440.68,18.22 437.34,18.05 434.08,18.00 313.92,18.00 310.66,18.05 307.32,18.22 303.99,18.50 300.67,18.89 297.37,19.39 294.08,20.00 290.82,20.72 287.58,21.55 284.37,22.49 281.20,23.53 278.06,24.68 274.96,25.93 271.91,27.29 268.90,28.75 265.94,30.30 263.04,31.96 260.19,33.71 257.40,35.55 254.68,37.49 252.02,39.52 249.44,41.63 246.92,43.83 244.48,46.12 242.12,48.48 239.83,50.92 237.63,53.44 235.52,56.02 233.49,58.68 231.55,61.40 229.71,64.19 227.96,67.04 226.30,69.94 224.75,72.90 223.29,75.91 221.93,78.96 220.68,82.06 219.53,85.20 218.49,88.37 217.55,91.58 216.72,94.82 216.00,98.08 215.39,101.37 214.89,104.67 214.50,107.99 214.22,111.32 214.05,114.66 214.00,117.92 214.00,348.26 214.21,352.18 214.86,356.32 215.94,360.36 217.45,364.28 219.35,368.01 221.63,371.52 224.26,374.77 227.23,377.74 230.48,380.37 233.99,382.65 237.72,384.55 241.64,386.06 245.68,387.14 249.82,387.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="254.00,378.00 494.00,378.00 497.14,377.84 500.24,377.34 503.27,376.53 506.20,375.41 509.00,373.98 511.63,372.27 514.07,370.29 516.29,368.07 518.27,365.63 519.98,363.00 521.41,360.20 522.53,357.27 523.34,354.24 523.84,351.14 524.00,348.00 524.00,118.00 523.95,114.99 523.80,111.99 523.55,108.99 523.20,106.00 522.75,103.03 522.20,100.07 521.55,97.14 520.80,94.22 519.96,91.34 519.02,88.48 517.99,85.65 516.86,82.86 515.64,80.12 514.33,77.41 512.93,74.75 511.44,72.13 509.86,69.57 508.20,67.06 506.46,64.61 504.63,62.22 502.73,59.89 500.75,57.63 498.69,55.43 496.57,53.31 494.37,51.25 492.11,49.27 489.78,47.37 487.39,45.54 484.94,43.80 482.43,42.14 479.87,40.56 477.25,39.07 474.59,37.67 471.88,36.36 469.14,35.14 466.35,34.01 463.52,32.98 460.66,32.04 457.78,31.20 454.86,30.45 451.93,29.80 448.97,29.25 446.00,28.80 443.01,28.45 440.01,28.20 437.01,28.05 434.00,28.00 314.00,28.00 310.99,28.05 307.99,28.20 304.99,28.45 302.00,28.80 299.03,29.25 296.07,29.80 293.14,30.45 290.22,31.20 287.34,32.04 284.48,32.98 281.65,34.01 278.86,35.14 276.12,36.36 273.41,37.67 270.75,39.07 268.13,40.56 265.57,42.14 263.06,43.80 260.61,45.54 258.22,47.37 255.89,49.27 253.63,51.25 251.43,53.31 249.31,55.43 247.25,57.63 245.27,59.89 243.37,62.22 241.54,64.61 239.80,67.06 238.14,69.57 236.56,72.13 235.07,74.75 233.67,77.41 232.36,80.12 231.14,82.86 230.01,85.65 228.98,88.48 228.04,91.34 227.20,94.22 226.45,97.14 225.80,100.07 225.25,103.03 224.80,106.00 224.45,108.99 224.20,111.99 224.05,114.99 224.00,118.00 224.00,348.00 224.16,351.14 224.66,354.24 225.47,357.27 226.59,360.20 228.02,363.00 229.73,365.63 231.71,368.07 233.93,370.29 236.37,372.27 239.00,373.98 241.80,375.41 244.73,376.53 247.76,377.34 250.86,377.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="534.00,178.00 529.00,178.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="214.00,178.00 219.00,178.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="374.00,18.00 374.00,23.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="374.00,388.00 374.00,383.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="534.00,118.00 529.00,118.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="434.00,18.00 434.00,23.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="314.00,18.00 314.00,23.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="214.00,118.00 219.00,118.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="214.00,348.00 219.00,348.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="254.00,388.00 254.00,383.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="494.00,388.00 494.00,383.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="534.00,348.00 529.00,348.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="259.00,370.00 489.00,370.00 492.01,369.82 494.98,369.27 497.87,368.38 500.62,367.14 503.20,365.57 505.58,363.71 507.71,361.58 509.57,359.20 511.14,356.62 512.38,353.87 513.27,350.98 513.82,348.01 514.00,345.00 514.00,215.00 513.82,211.99 513.27,209.02 512.38,206.13 511.14,203.38 509.57,200.80 507.71,198.42 505.58,196.29 503.20,194.43 500.62,192.86 497.87,191.62 494.98,190.73 492.01,190.18 489.00,190.00 259.00,190.00 255.99,190.18 253.02,190.73 250.13,191.62 247.38,192.86 244.80,194.43 242.42,196.29 240.29,198.42 238.43,200.80 236.86,203.38 235.62,206.13 234.73,209.02 234.18,211.99 234.00,215.00 234.00,345.00 234.18,348.01 234.73,350.98 235.62,353.87 236.86,356.62 238.43,359.20 240.29,361.58 242.42,363.71 244.80,365.57 247.38,367.14 250.13,368.38 253.02,369.27 255.99,369.82" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="374.00" y="281.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">Ön bölme yerleşimi</text>
-<polygon points="244.00,355.00 504.00,355.00 504.00,225.00 244.00,225.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="374.00" y="291.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">biberon cepleri (ön bölme içinde)</text>
-<polyline points="399.00,308.00 399.00,98.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="399.00,308.00 401.06,302.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="399.00,308.00 396.94,302.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="399.00,98.00 396.94,103.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="399.00,98.00 401.06,103.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="364.00" y="190.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L1</text>
-<text x="364.00" y="195.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön panel</text>
-<text x="364.00" y="201.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="364.00" y="207.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="364.00" y="212.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tela × 1</text>
-<text x="364.00" y="218.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<polygon points="591.74,388.00 832.26,388.00 836.18,387.79 840.32,387.14 844.36,386.06 848.28,384.55 852.01,382.65 855.52,380.37 858.77,377.74 861.74,374.77 864.37,371.52 866.65,368.01 868.55,364.28 870.06,360.36 871.14,356.32 871.79,352.18 872.00,348.26 872.00,117.92 871.95,114.66 871.78,111.32 871.50,107.99 871.11,104.67 870.61,101.37 870.00,98.08 869.28,94.82 868.45,91.58 867.51,88.37 866.47,85.20 865.32,82.06 864.07,78.96 862.71,75.91 861.25,72.90 859.70,69.94 858.04,67.04 856.29,64.19 854.45,61.40 852.51,58.68 850.48,56.02 848.37,53.44 846.17,50.92 843.88,48.48 841.52,46.12 839.08,43.83 836.56,41.63 833.98,39.52 831.32,37.49 828.60,35.55 825.81,33.71 822.96,31.96 820.06,30.30 817.10,28.75 814.09,27.29 811.04,25.93 807.94,24.68 804.80,23.53 801.63,22.49 798.42,21.55 795.18,20.72 791.92,20.00 788.63,19.39 785.33,18.89 782.01,18.50 778.68,18.22 775.34,18.05 772.08,18.00 651.92,18.00 648.66,18.05 645.32,18.22 641.99,18.50 638.67,18.89 635.37,19.39 632.08,20.00 628.82,20.72 625.58,21.55 622.37,22.49 619.20,23.53 616.06,24.68 612.96,25.93 609.91,27.29 606.90,28.75 603.94,30.30 601.04,31.96 598.19,33.71 595.40,35.55 592.68,37.49 590.02,39.52 587.44,41.63 584.92,43.83 582.48,46.12 580.12,48.48 577.83,50.92 575.63,53.44 573.52,56.02 571.49,58.68 569.55,61.40 567.71,64.19 565.96,67.04 564.30,69.94 562.75,72.90 561.29,75.91 559.93,78.96 558.68,82.06 557.53,85.20 556.49,88.37 555.55,91.58 554.72,94.82 554.00,98.08 553.39,101.37 552.89,104.67 552.50,107.99 552.22,111.32 552.05,114.66 552.00,117.92 552.00,348.26 552.21,352.18 552.86,356.32 553.94,360.36 555.45,364.28 557.35,368.01 559.63,371.52 562.26,374.77 565.23,377.74 568.48,380.37 571.99,382.65 575.72,384.55 579.64,386.06 583.68,387.14 587.82,387.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="592.00,378.00 832.00,378.00 835.14,377.84 838.24,377.34 841.27,376.53 844.20,375.41 847.00,373.98 849.63,372.27 852.07,370.29 854.29,368.07 856.27,365.63 857.98,363.00 859.41,360.20 860.53,357.27 861.34,354.24 861.84,351.14 862.00,348.00 862.00,118.00 861.95,114.99 861.80,111.99 861.55,108.99 861.20,106.00 860.75,103.03 860.20,100.07 859.55,97.14 858.80,94.22 857.96,91.34 857.02,88.48 855.99,85.65 854.86,82.86 853.64,80.12 852.33,77.41 850.93,74.75 849.44,72.13 847.86,69.57 846.20,67.06 844.46,64.61 842.63,62.22 840.73,59.89 838.75,57.63 836.69,55.43 834.57,53.31 832.37,51.25 830.11,49.27 827.78,47.37 825.39,45.54 822.94,43.80 820.43,42.14 817.87,40.56 815.25,39.07 812.59,37.67 809.88,36.36 807.14,35.14 804.35,34.01 801.52,32.98 798.66,32.04 795.78,31.20 792.86,30.45 789.93,29.80 786.97,29.25 784.00,28.80 781.01,28.45 778.01,28.20 775.01,28.05 772.00,28.00 652.00,28.00 648.99,28.05 645.99,28.20 642.99,28.45 640.00,28.80 637.03,29.25 634.07,29.80 631.14,30.45 628.22,31.20 625.34,32.04 622.48,32.98 619.65,34.01 616.86,35.14 614.12,36.36 611.41,37.67 608.75,39.07 606.13,40.56 603.57,42.14 601.06,43.80 598.61,45.54 596.22,47.37 593.89,49.27 591.63,51.25 589.43,53.31 587.31,55.43 585.25,57.63 583.27,59.89 581.37,62.22 579.54,64.61 577.80,67.06 576.14,69.57 574.56,72.13 573.07,74.75 571.67,77.41 570.36,80.12 569.14,82.86 568.01,85.65 566.98,88.48 566.04,91.34 565.20,94.22 564.45,97.14 563.80,100.07 563.25,103.03 562.80,106.00 562.45,108.99 562.20,111.99 562.05,114.99 562.00,118.00 562.00,348.00 562.16,351.14 562.66,354.24 563.47,357.27 564.59,360.20 566.02,363.00 567.73,365.63 569.71,368.07 571.93,370.29 574.37,372.27 577.00,373.98 579.80,375.41 582.73,376.53 585.76,377.34 588.86,377.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="872.00,178.00 867.00,178.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="552.00,178.00 557.00,178.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="712.00,18.00 712.00,23.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="712.00,388.00 712.00,383.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="872.00,118.00 867.00,118.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="772.00,18.00 772.00,23.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="652.00,18.00 652.00,23.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="552.00,118.00 557.00,118.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="552.00,348.00 557.00,348.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="592.00,388.00 592.00,383.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="832.00,388.00 832.00,383.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="872.00,348.00 867.00,348.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="562.00,178.00 862.00,178.00 862.00,108.00 562.00,108.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="712.00" y="144.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">hava filesi</text>
-<polygon points="562.00,288.00 862.00,288.00 862.00,208.00 562.00,208.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="712.00" y="249.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">bavul kolu geçişi</text>
-<polygon points="639.50,58.00 664.50,58.00 664.50,28.00 639.50,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="652.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
-<polygon points="759.50,58.00 784.50,58.00 784.50,28.00 759.50,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="772.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
-<polygon points="592.00,378.00 617.00,378.00 617.00,348.00 592.00,348.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="604.50" y="364.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
-<polygon points="807.00,378.00 832.00,378.00 832.00,348.00 807.00,348.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="819.50" y="364.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
-<polygon points="672.00,58.00 697.00,58.00 697.00,28.00 672.00,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="684.50" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst sap</text>
-<polygon points="727.00,58.00 752.00,58.00 752.00,28.00 727.00,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="739.50" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst sap</text>
-<polyline points="737.00,308.00 737.00,98.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="737.00,308.00 739.06,302.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="737.00,308.00 734.94,302.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="737.00,98.00 734.94,103.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="737.00,98.00 739.06,103.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="702.00" y="193.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L2</text>
-<text x="702.00" y="198.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Arka panel</text>
-<text x="702.00" y="204.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="702.00" y="210.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="702.00" y="215.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<polygon points="48.00,806.00 288.00,806.00 291.14,805.84 294.24,805.34 297.27,804.53 300.20,803.41 303.00,801.98 305.63,800.27 308.07,798.29 310.29,796.07 312.27,793.63 313.98,791.00 315.41,788.20 316.53,785.27 317.34,782.24 317.84,779.14 318.00,776.00 318.00,546.00 317.95,542.99 317.80,539.99 317.55,536.99 317.20,534.00 316.75,531.03 316.20,528.07 315.55,525.14 314.80,522.22 313.96,519.34 313.02,516.48 311.99,513.65 310.86,510.86 309.64,508.12 308.33,505.41 306.93,502.75 305.44,500.13 303.86,497.57 302.20,495.06 300.46,492.61 298.63,490.22 296.73,487.89 294.75,485.63 292.69,483.43 290.57,481.31 288.37,479.25 286.11,477.27 283.78,475.37 281.39,473.54 278.94,471.80 276.43,470.14 273.87,468.56 271.25,467.07 268.59,465.67 265.88,464.36 263.14,463.14 260.35,462.01 257.52,460.98 254.66,460.04 251.78,459.20 248.86,458.45 245.93,457.80 242.97,457.25 240.00,456.80 237.01,456.45 234.01,456.20 231.01,456.05 228.00,456.00 108.00,456.00 104.99,456.05 101.99,456.20 98.99,456.45 96.00,456.80 93.03,457.25 90.07,457.80 87.14,458.45 84.22,459.20 81.34,460.04 78.48,460.98 75.65,462.01 72.86,463.14 70.12,464.36 67.41,465.67 64.75,467.07 62.13,468.56 59.57,470.14 57.06,471.80 54.61,473.54 52.22,475.37 49.89,477.27 47.63,479.25 45.43,481.31 43.31,483.43 41.25,485.63 39.27,487.89 37.37,490.22 35.54,492.61 33.80,495.06 32.14,497.57 30.56,500.13 29.07,502.75 27.67,505.41 26.36,508.12 25.14,510.86 24.01,513.65 22.98,516.48 22.04,519.34 21.20,522.22 20.45,525.14 19.80,528.07 19.25,531.03 18.80,534.00 18.45,536.99 18.20,539.99 18.05,542.99 18.00,546.00 18.00,776.00 18.16,779.14 18.66,782.24 19.47,785.27 20.59,788.20 22.02,791.00 23.73,793.63 25.71,796.07 27.93,798.29 30.37,800.27 33.00,801.98 35.80,803.41 38.73,804.53 41.76,805.34 44.86,805.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="193.00,736.00 193.00,526.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="193.00,736.00 195.06,730.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="193.00,736.00 190.94,730.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="193.00,526.00 190.94,531.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="193.00,526.00 195.06,531.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="158.00" y="621.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L9</text>
-<text x="158.00" y="626.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt dolgusu</text>
-<text x="158.00" y="632.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 1</text>
-<text x="158.00" y="638.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="158.00" y="643.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok: dikiş çizgisi boyutunda</text>
-<polygon points="336.00,776.00 476.00,776.00 476.00,456.00 336.00,456.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="346.00,766.00 466.00,766.00 466.00,466.00 346.00,466.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="336.00,616.00 341.00,616.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="476.00,616.00 471.00,616.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="346.00,616.00 466.00,616.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="350.00" y="614.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
-<polyline points="361.00,766.00 361.00,466.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="365.00" y="764.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
-<polyline points="451.00,766.00 451.00,466.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="455.00" y="764.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
-<polyline points="406.00,706.00 406.00,526.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="406.00,706.00 408.06,700.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="406.00,706.00 403.94,700.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="406.00,526.00 403.94,531.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="406.00,526.00 408.06,531.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="406.00" y="606.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L8</text>
-<text x="406.00" y="611.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan cep</text>
-<text x="406.00" y="617.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 2</text>
-<text x="406.00" y="623.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="406.00" y="628.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ağız kenarında 20 mm lastik kanalı</text>
-<polygon points="494.00,756.00 734.00,756.00 734.00,456.00 494.00,456.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="504.00,746.00 724.00,746.00 724.00,466.00 504.00,466.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="494.00,606.00 499.00,606.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="734.00,606.00 729.00,606.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="504.00,606.00 724.00,606.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="508.00" y="604.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
-<polyline points="639.00,690.00 639.00,522.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="639.00,690.00 641.06,684.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="639.00,690.00 636.94,684.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="639.00,522.00 636.94,527.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="639.00,522.00 641.06,527.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="604.00" y="596.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L16</text>
-<text x="604.00" y="601.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">İç fermuarlı cep torbası</text>
-<text x="604.00" y="607.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="604.00" y="613.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="604.00" y="618.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön astara; 200 mm #3 fermuar</text>
-<polygon points="18.00,1034.00 248.00,1034.00 248.00,824.00 18.00,824.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1024.00 238.00,1024.00 238.00,834.00 28.00,834.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="18.00,929.00 23.00,929.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="248.00,929.00 243.00,929.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="28.00,929.00 238.00,929.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="32.00" y="927.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
-<polyline points="158.00,986.00 158.00,872.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="158.00,986.00 160.06,980.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="158.00,986.00 155.94,980.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="158.00,872.00 155.94,877.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="158.00,872.00 160.06,877.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="123.00" y="919.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L5</text>
-<text x="123.00" y="924.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön yüz fermuarlı cep torbası</text>
-<text x="123.00" y="930.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="123.00" y="936.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="123.00" y="941.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Fermuar ağzının arkasına; 180 mm #3 fermuar</text>
-<polygon points="300.70,1024.00 531.30,1024.00 535.22,1023.76 539.38,1023.00 543.42,1021.74 547.27,1020.01 550.89,1017.82 554.22,1015.21 557.21,1012.22 559.82,1008.89 562.01,1005.27 563.74,1001.42 565.00,997.38 565.76,993.22 566.00,989.30 566.00,858.70 565.76,854.78 565.00,850.62 563.74,846.58 562.01,842.73 559.82,839.11 557.21,835.78 554.22,832.79 550.89,830.18 547.27,827.99 543.42,826.26 539.38,825.00 535.22,824.24 531.30,824.00 300.70,824.00 296.78,824.24 292.62,825.00 288.58,826.26 284.73,827.99 281.11,830.18 277.78,832.79 274.79,835.78 272.18,839.11 269.99,842.73 268.26,846.58 267.00,850.62 266.24,854.78 266.00,858.70 266.00,989.30 266.24,993.22 267.00,997.38 268.26,1001.42 269.99,1005.27 272.18,1008.89 274.79,1012.22 277.78,1015.21 281.11,1017.82 284.73,1020.01 288.58,1021.74 292.62,1023.00 296.78,1023.76" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="301.00,1014.00 531.00,1014.00 534.01,1013.82 536.98,1013.27 539.87,1012.38 542.62,1011.14 545.20,1009.57 547.58,1007.71 549.71,1005.58 551.57,1003.20 553.14,1000.62 554.38,997.87 555.27,994.98 555.82,992.01 556.00,989.00 556.00,859.00 555.82,855.99 555.27,853.02 554.38,850.13 553.14,847.38 551.57,844.80 549.71,842.42 547.58,840.29 545.20,838.43 542.62,836.86 539.87,835.62 536.98,834.73 534.01,834.18 531.00,834.00 301.00,834.00 297.99,834.18 295.02,834.73 292.13,835.62 289.38,836.86 286.80,838.43 284.42,840.29 282.29,842.42 280.43,844.80 278.86,847.38 277.62,850.13 276.73,853.02 276.18,855.99 276.00,859.00 276.00,989.00 276.18,992.01 276.73,994.98 277.62,997.87 278.86,1000.62 280.43,1003.20 282.29,1005.58 284.42,1007.71 286.80,1009.57 289.38,1011.14 292.13,1012.38 295.02,1013.27 297.99,1013.82" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="566.00,984.00 561.00,984.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="266.00,984.00 271.00,984.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="416.00,824.00 416.00,829.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="416.00,1024.00 416.00,1019.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="566.00,859.00 561.00,859.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="531.00,824.00 531.00,829.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="301.00,824.00 301.00,829.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="266.00,859.00 271.00,859.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="266.00,989.00 271.00,989.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="301.00,1024.00 301.00,1019.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="531.00,1024.00 531.00,1019.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="566.00,989.00 561.00,989.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="326.00,904.00 506.00,904.00 506.00,896.00 326.00,896.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="416.00" y="901.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">fermuarlı cep ağzı 180</text>
-<polygon points="486.00,996.00 531.00,996.00 531.00,974.00 486.00,974.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="508.50" y="986.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">etiket</text>
-<polyline points="441.00,978.00 441.00,870.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="441.00,978.00 443.06,972.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="441.00,978.00 438.94,972.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="441.00,870.00 438.94,875.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="441.00,870.00 443.06,875.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="406.00" y="914.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · LC1</text>
-<text x="406.00" y="919.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön bölme: ön yüz</text>
-<text x="406.00" y="925.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="406.00" y="931.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="406.00" y="936.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<polygon points="18.00,1232.00 418.00,1232.00 418.00,1052.00 18.00,1052.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1222.00 408.00,1222.00 408.00,1062.00 28.00,1062.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="155.00,1222.00 155.00,1062.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="159.00" y="1220.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
-<polyline points="281.00,1222.00 281.00,1062.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="285.00" y="1220.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
-<polyline points="243.00,1190.00 243.00,1094.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="243.00,1190.00 245.06,1184.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="243.00,1190.00 240.94,1184.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="243.00,1094.00 240.94,1099.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="243.00,1094.00 245.06,1099.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="208.00" y="1132.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L15</text>
-<text x="208.00" y="1137.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">İç organizer cepleri</text>
-<text x="208.00" y="1143.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="208.00" y="1149.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="208.00" y="1154.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Arka astara; 3 bölme, üstte 20 mm lastik</text>
-<polygon points="436.00,1222.00 856.00,1222.00 856.00,1052.00 436.00,1052.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="446.00,1212.00 846.00,1212.00 846.00,1062.00 446.00,1062.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="576.00,1212.00 576.00,1062.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="580.00" y="1210.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
-<polyline points="706.00,1212.00 706.00,1062.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="710.00" y="1210.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
-<polyline points="671.00,1182.00 671.00,1092.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="671.00,1182.00 673.06,1176.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="671.00,1182.00 668.94,1176.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="671.00,1092.00 668.94,1097.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="671.00,1092.00 673.06,1097.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="636.00" y="1127.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L6</text>
-<text x="636.00" y="1132.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Biberon ve telefon cepleri (dış)</text>
-<text x="636.00" y="1138.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="636.00" y="1144.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="636.00" y="1149.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">3 bölme: 2 biberon + telefon; alt kenarda pliler</text>
-<polygon points="18.00,1420.00 438.00,1420.00 438.00,1250.00 18.00,1250.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1410.00 428.00,1410.00 428.00,1260.00 28.00,1260.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="158.00,1410.00 158.00,1260.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="162.00" y="1408.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
-<polyline points="288.00,1410.00 288.00,1260.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="292.00" y="1408.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
-<polyline points="253.00,1380.00 253.00,1290.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="253.00,1380.00 255.06,1374.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="253.00,1380.00 250.94,1374.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="253.00,1290.00 250.94,1295.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="253.00,1290.00 255.06,1295.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="218.00" y="1325.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L7</text>
-<text x="218.00" y="1330.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Biberon cepleri termal iç kat</text>
-<text x="218.00" y="1336.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
-<text x="218.00" y="1342.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="218.00" y="1347.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">L6 ile birlikte dikilir, folyo yüzü içe</text>
-<polygon points="456.00,1375.00 776.00,1375.00 776.00,1250.00 456.00,1250.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="466.00,1365.00 766.00,1365.00 766.00,1260.00 466.00,1260.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="641.00,1344.00 641.00,1281.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="641.00,1344.00 643.06,1338.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="641.00,1344.00 638.94,1338.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="641.00,1281.00 638.94,1286.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="641.00,1281.00 643.06,1286.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="606.00" y="1302.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L11</text>
-<text x="606.00" y="1308.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Bavul kolu geçişi</text>
-<text x="606.00" y="1313.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="606.00" y="1319.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="606.00" y="1325.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek kat; üst ve alt kenar 10 mm kıvrılıp panele dikilir, ortası 12 mm kabarık kalır (bavul kolu girsin); yanları körük dikişine</text>
-<polygon points="18.00,1548.00 560.74,1548.00 560.74,1438.00 18.00,1438.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1538.00 550.74,1538.00 550.74,1448.00 28.00,1448.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="88.00,1548.00 88.00,1543.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="88.00,1438.00 88.00,1443.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="229.37,1548.00 229.37,1543.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="229.37,1438.00 229.37,1443.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="289.37,1548.00 289.37,1543.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="289.37,1438.00 289.37,1443.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="349.37,1548.00 349.37,1543.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="349.37,1438.00 349.37,1443.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="490.74,1548.00 490.74,1543.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="490.74,1438.00 490.74,1443.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<circle cx="88.00" cy="1493.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
-<polyline points="85.00,1493.00 91.00,1493.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
-<polyline points="88.00,1496.00 88.00,1490.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
-<polygon points="48.00,1499.00 73.00,1499.00 73.00,1487.00 48.00,1487.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="60.50" y="1494.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">USB yuvası (modüle göre)</text>
-<text x="289.37" y="1457.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
-<text x="289.37" y="1531.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
-<text x="58.00" y="1494.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<text x="520.74" y="1494.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<text x="88.00" y="1506.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">kulaklık Ø8</text>
-<polyline points="139.37,1515.00 439.37,1515.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="139.37,1515.00 145.01,1517.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="139.37,1515.00 145.01,1512.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="439.37,1515.00 433.74,1512.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="439.37,1515.00 433.74,1517.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="289.37" y="1480.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L3</text>
-<text x="289.37" y="1485.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Üst körük (ana fermuar ön kenarda)</text>
-<text x="289.37" y="1491.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="289.37" y="1497.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="289.37" y="1502.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="289.37" y="1508.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar dikilir, ön panel fermuarın öbür tarafına</text>
-<polygon points="18.00,1676.00 712.25,1676.00 712.25,1566.00 18.00,1566.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1666.00 702.25,1666.00 702.25,1576.00 28.00,1576.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="198.00,1676.00 198.00,1671.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="198.00,1566.00 198.00,1571.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="245.12,1676.00 245.12,1671.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="245.12,1566.00 245.12,1571.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="365.12,1676.00 365.12,1671.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="365.12,1566.00 365.12,1571.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="485.12,1676.00 485.12,1671.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="485.12,1566.00 485.12,1571.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="532.25,1676.00 532.25,1671.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="532.25,1566.00 532.25,1571.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="40.00,1666.00 190.00,1666.00 190.00,1576.00 40.00,1576.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="115.00" y="1622.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
-<polygon points="540.25,1666.00 690.25,1666.00 690.25,1576.00 540.25,1576.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="615.25" y="1622.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
-<text x="113.00" y="1634.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<text x="365.12" y="1634.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
-<text x="617.25" y="1634.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<polyline points="215.12,1643.00 515.12,1643.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="215.12,1643.00 220.76,1645.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="215.12,1643.00 220.76,1640.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="515.12,1643.00 509.49,1640.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="515.12,1643.00 509.49,1645.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="365.12" y="1611.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L4</text>
-<text x="365.12" y="1616.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
-<text x="365.12" y="1622.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="365.12" y="1628.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="365.12" y="1633.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<polygon points="18.00,1784.00 356.54,1784.00 356.54,1694.00 18.00,1694.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1774.00 346.54,1774.00 346.54,1704.00 28.00,1704.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="33.00,1784.00 33.00,1779.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="33.00,1694.00 33.00,1699.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="72.27,1784.00 72.27,1779.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="72.27,1694.00 72.27,1699.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="187.27,1784.00 187.27,1779.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="187.27,1694.00 187.27,1699.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="302.27,1784.00 302.27,1779.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="302.27,1694.00 302.27,1699.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="341.54,1784.00 341.54,1779.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="341.54,1694.00 341.54,1699.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="91.71,1761.00 282.83,1761.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="91.71,1761.00 97.34,1763.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="91.71,1761.00 97.34,1758.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="282.83,1761.00 277.20,1758.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="282.83,1761.00 277.20,1763.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="187.27" y="1729.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · LC3</text>
-<text x="187.27" y="1734.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön bölme: alt körük</text>
-<text x="187.27" y="1740.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="187.27" y="1746.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="187.27" y="1751.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<polygon points="18.00,1892.00 596.54,1892.00 596.54,1802.00 18.00,1802.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1882.00 586.54,1882.00 586.54,1812.00 28.00,1812.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="153.00,1892.00 153.00,1887.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="153.00,1802.00 153.00,1807.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="192.27,1892.00 192.27,1887.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="192.27,1802.00 192.27,1807.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="307.27,1892.00 307.27,1887.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="307.27,1802.00 307.27,1807.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="422.27,1892.00 422.27,1887.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="422.27,1802.00 422.27,1807.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="461.54,1892.00 461.54,1887.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="461.54,1802.00 461.54,1807.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<text x="307.27" y="1820.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
-<text x="307.27" y="1876.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
-<polyline points="157.27,1869.00 457.27,1869.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="157.27,1869.00 162.91,1871.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="157.27,1869.00 162.91,1866.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="457.27,1869.00 451.63,1866.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="457.27,1869.00 451.63,1871.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="307.27" y="1834.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · LC2</text>
-<text x="307.27" y="1839.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön bölme: fermuarlı körük</text>
-<text x="307.27" y="1845.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
-<text x="307.27" y="1851.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="307.27" y="1856.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="307.27" y="1862.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar, arka kenar panele çevirme dikişle</text>
-<polygon points="18.00,2000.00 338.00,2000.00 338.00,1910.00 18.00,1910.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,1990.00 328.00,1990.00 328.00,1920.00 28.00,1920.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="203.00,1976.00 203.00,1934.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="203.00,1976.00 205.06,1970.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="203.00,1976.00 200.94,1970.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="203.00,1934.00 200.94,1939.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="203.00,1934.00 205.06,1939.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="168.00" y="1945.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L10</text>
-<text x="168.00" y="1950.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt hava filesi bandı</text>
-<text x="168.00" y="1956.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hava file × 1</text>
-<text x="168.00" y="1962.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="168.00" y="1967.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Arka panele y = 200 mm'de dikilir</text>
-<polygon points="364.00,1988.00 636.00,1988.00 639.06,1987.39 641.66,1985.66 643.39,1983.06 644.00,1980.00 644.00,1918.00 643.39,1914.94 641.66,1912.34 639.06,1910.61 636.00,1910.00 364.00,1910.00 360.94,1910.61 358.34,1912.34 356.61,1914.94 356.00,1918.00 356.00,1980.00 356.61,1983.06 358.34,1985.66 360.94,1987.39" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<text x="500.00" y="1939.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L14</text>
-<text x="500.00" y="1944.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Taban levhası</text>
-<text x="500.00" y="1950.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Taban levhası × 1</text>
-<text x="500.00" y="1956.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="500.00" y="1961.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Bitmiş taban − 12 mm</text>
-<polygon points="18.00,2048.00 118.00,2048.00 118.00,2148.00 18.00,2148.00" fill="none" stroke="rgb(153,153,153)" stroke-width="0.4"/>
-<text x="68.00" y="2099.75" font-size="5" fill="rgb(0,0,0)" text-anchor="middle">10 × 10 cm</text>
-<text x="68.00" y="2107.22" font-size="3.5" fill="rgb(0,0,0)" text-anchor="middle">kontrol karesi</text>
-<text x="148.00" y="2070.45" font-size="7" fill="rgb(0,0,0)" text-anchor="start" font-weight="bold">Spacehugo · Luna Lux · kalıp v1.0 · ölçek 1:1</text>
-<text x="148.00" y="2081.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Düz çizgi: kesim çizgisi. Kesik çizgi: dikiş çizgisi. Kısa çentikler: çıt. Mavi ok: düz boy ipliği. Turuncu kesik: yerleşim işareti.</text>
-<text x="148.00" y="2089.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Basmadan önce yazdırma ayarında 'gerçek boyut / %100' seçin; kontrol karesini cetvelle ölçün.</text>
+<polygon points="18.00,568.00 498.00,568.00 498.00,18.00 18.00,18.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,558.00 488.00,558.00 488.00,28.00 28.00,28.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="28.00,58.00 488.00,58.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="32.00" y="56.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">büzgü kanalı</text>
+<polygon points="218.00,293.00 298.00,293.00 298.00,273.00 218.00,273.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="258.00" y="284.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">logo baskı</text>
+<polyline points="283.00,443.00 283.00,143.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="283.00,443.00 285.06,437.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="283.00,443.00 280.94,437.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="283.00,143.00 280.94,148.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="283.00,143.00 285.06,148.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="248.00" y="283.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L24</text>
+<text x="248.00" y="288.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Toz torbası</text>
+<text x="248.00" y="294.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Pamuk kanvas × 2</text>
+<text x="248.00" y="300.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="248.00" y="305.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üstte 30 mm büzgü kanalı, doğal pamuk kordon; logo baskısı ön yüzün ortasına</text>
+<polygon points="555.74,468.00 566.26,468.00 570.18,467.79 574.32,467.14 578.36,466.06 582.28,464.55 586.01,462.65 589.52,460.37 592.77,457.74 595.74,454.77 598.37,451.52 600.65,448.01 602.55,444.28 604.06,440.36 605.14,436.32 605.79,432.18 606.00,428.26 606.00,37.21 605.14,31.78 602.28,26.17 597.83,21.72 592.22,18.86 586.79,18.00 535.21,18.00 529.78,18.86 524.17,21.72 519.72,26.17 516.86,31.78 516.00,37.21 516.00,428.26 516.21,432.18 516.86,436.32 517.94,440.36 519.45,444.28 521.35,448.01 523.63,451.52 526.26,454.77 529.23,457.74 532.48,460.37 535.99,462.65 539.72,464.55 543.64,466.06 547.68,467.14 551.82,467.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="556.00,458.00 566.00,458.00 569.14,457.84 572.24,457.34 575.27,456.53 578.20,455.41 581.00,453.98 583.63,452.27 586.07,450.29 588.29,448.07 590.27,445.63 591.98,443.00 593.41,440.20 594.53,437.27 595.34,434.24 595.84,431.14 596.00,428.00 596.00,38.00 595.51,34.91 594.09,32.12 591.88,29.91 589.09,28.49 586.00,28.00 536.00,28.00 532.91,28.49 530.12,29.91 527.91,32.12 526.49,34.91 526.00,38.00 526.00,428.00 526.16,431.14 526.66,434.24 527.47,437.27 528.59,440.20 530.02,443.00 531.73,445.63 533.71,448.07 535.93,450.29 538.37,452.27 541.00,453.98 543.80,455.41 546.73,456.53 549.76,457.34 552.86,457.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="561.00,372.00 561.00,114.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="561.00,372.00 563.06,366.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="561.00,372.00 558.94,366.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="561.00,114.00 558.94,119.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="561.00,114.00 563.06,119.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="561.00" y="240.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L12</text>
+<text x="561.00" y="244.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt askısı</text>
+<text x="561.00" y="248.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri×4</text>
+<polygon points="654.00,448.00 664.00,448.00 667.14,447.84 670.24,447.34 673.27,446.53 676.20,445.41 679.00,443.98 681.63,442.27 684.07,440.29 686.29,438.07 688.27,435.63 689.98,433.00 691.41,430.20 692.53,427.27 693.34,424.24 693.84,421.14 694.00,418.00 694.00,28.00 693.51,24.91 692.09,22.12 689.88,19.91 687.09,18.49 684.00,18.00 634.00,18.00 630.91,18.49 628.12,19.91 625.91,22.12 624.49,24.91 624.00,28.00 624.00,418.00 624.16,421.14 624.66,424.24 625.47,427.27 626.59,430.20 628.02,433.00 629.73,435.63 631.71,438.07 633.93,440.29 636.37,442.27 639.00,443.98 641.80,445.41 644.73,446.53 647.76,447.34 650.86,447.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="659.00,362.00 659.00,104.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="659.00,362.00 661.06,356.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="659.00,362.00 656.94,356.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="659.00,104.00 656.94,109.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="659.00,104.00 661.06,109.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="659.00" y="230.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L13</text>
+<text x="659.00" y="234.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Askı dolgusu</text>
+<text x="659.00" y="238.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">EVA 8 mm×2</text>
+<polygon points="57.74,1006.00 298.26,1006.00 302.18,1005.79 306.32,1005.14 310.36,1004.06 314.28,1002.55 318.01,1000.65 321.52,998.37 324.77,995.74 327.74,992.77 330.37,989.52 332.65,986.01 334.55,982.28 336.06,978.36 337.14,974.32 337.79,970.18 338.00,966.26 338.00,685.92 337.95,682.66 337.78,679.32 337.50,675.99 337.11,672.67 336.61,669.37 336.00,666.08 335.28,662.82 334.45,659.58 333.51,656.37 332.47,653.20 331.32,650.06 330.07,646.96 328.71,643.91 327.25,640.90 325.70,637.94 324.04,635.04 322.29,632.19 320.45,629.40 318.51,626.68 316.48,624.02 314.37,621.44 312.17,618.92 309.88,616.48 307.52,614.12 305.08,611.83 302.56,609.63 299.98,607.52 297.32,605.49 294.60,603.55 291.81,601.71 288.96,599.96 286.06,598.30 283.10,596.75 280.09,595.29 277.04,593.93 273.94,592.68 270.80,591.53 267.63,590.49 264.42,589.55 261.18,588.72 257.92,588.00 254.63,587.39 251.33,586.89 248.01,586.50 244.68,586.22 241.34,586.05 238.08,586.00 117.92,586.00 114.66,586.05 111.32,586.22 107.99,586.50 104.67,586.89 101.37,587.39 98.08,588.00 94.82,588.72 91.58,589.55 88.37,590.49 85.20,591.53 82.06,592.68 78.96,593.93 75.91,595.29 72.90,596.75 69.94,598.30 67.04,599.96 64.19,601.71 61.40,603.55 58.68,605.49 56.02,607.52 53.44,609.63 50.92,611.83 48.48,614.12 46.12,616.48 43.83,618.92 41.63,621.44 39.52,624.02 37.49,626.68 35.55,629.40 33.71,632.19 31.96,635.04 30.30,637.94 28.75,640.90 27.29,643.91 25.93,646.96 24.68,650.06 23.53,653.20 22.49,656.37 21.55,659.58 20.72,662.82 20.00,666.08 19.39,669.37 18.89,672.67 18.50,675.99 18.22,679.32 18.05,682.66 18.00,685.92 18.00,966.26 18.21,970.18 18.86,974.32 19.94,978.36 21.45,982.28 23.35,986.01 25.63,989.52 28.26,992.77 31.23,995.74 34.48,998.37 37.99,1000.65 41.72,1002.55 45.64,1004.06 49.68,1005.14 53.82,1005.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="58.00,996.00 298.00,996.00 301.14,995.84 304.24,995.34 307.27,994.53 310.20,993.41 313.00,991.98 315.63,990.27 318.07,988.29 320.29,986.07 322.27,983.63 323.98,981.00 325.41,978.20 326.53,975.27 327.34,972.24 327.84,969.14 328.00,966.00 328.00,686.00 327.95,682.99 327.80,679.99 327.55,676.99 327.20,674.00 326.75,671.03 326.20,668.07 325.55,665.14 324.80,662.22 323.96,659.34 323.02,656.48 321.99,653.65 320.86,650.86 319.64,648.12 318.33,645.41 316.93,642.75 315.44,640.13 313.86,637.57 312.20,635.06 310.46,632.61 308.63,630.22 306.73,627.89 304.75,625.63 302.69,623.43 300.57,621.31 298.37,619.25 296.11,617.27 293.78,615.37 291.39,613.54 288.94,611.80 286.43,610.14 283.87,608.56 281.25,607.07 278.59,605.67 275.88,604.36 273.14,603.14 270.35,602.01 267.52,600.98 264.66,600.04 261.78,599.20 258.86,598.45 255.93,597.80 252.97,597.25 250.00,596.80 247.01,596.45 244.01,596.20 241.01,596.05 238.00,596.00 118.00,596.00 114.99,596.05 111.99,596.20 108.99,596.45 106.00,596.80 103.03,597.25 100.07,597.80 97.14,598.45 94.22,599.20 91.34,600.04 88.48,600.98 85.65,602.01 82.86,603.14 80.12,604.36 77.41,605.67 74.75,607.07 72.13,608.56 69.57,610.14 67.06,611.80 64.61,613.54 62.22,615.37 59.89,617.27 57.63,619.25 55.43,621.31 53.31,623.43 51.25,625.63 49.27,627.89 47.37,630.22 45.54,632.61 43.80,635.06 42.14,637.57 40.56,640.13 39.07,642.75 37.67,645.41 36.36,648.12 35.14,650.86 34.01,653.65 32.98,656.48 32.04,659.34 31.20,662.22 30.45,665.14 29.80,668.07 29.25,671.03 28.80,674.00 28.45,676.99 28.20,679.99 28.05,682.99 28.00,686.00 28.00,966.00 28.16,969.14 28.66,972.24 29.47,975.27 30.59,978.20 32.02,981.00 33.73,983.63 35.71,986.07 37.93,988.29 40.37,990.27 43.00,991.98 45.80,993.41 48.73,994.53 51.76,995.34 54.86,995.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="338.00,766.00 333.00,766.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="18.00,766.00 23.00,766.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="178.00,586.00 178.00,591.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="178.00,1006.00 178.00,1001.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="338.00,686.00 333.00,686.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="238.00,586.00 238.00,591.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="118.00,586.00 118.00,591.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="18.00,686.00 23.00,686.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="18.00,966.00 23.00,966.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="58.00,1006.00 58.00,1001.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="298.00,1006.00 298.00,1001.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="338.00,966.00 333.00,966.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="63.00,988.00 293.00,988.00 296.01,987.82 298.98,987.27 301.87,986.38 304.62,985.14 307.20,983.57 309.58,981.71 311.71,979.58 313.57,977.20 315.14,974.62 316.38,971.87 317.27,968.98 317.82,966.01 318.00,963.00 318.00,813.00 317.82,809.99 317.27,807.02 316.38,804.13 315.14,801.38 313.57,798.80 311.71,796.42 309.58,794.29 307.20,792.43 304.62,790.86 301.87,789.62 298.98,788.73 296.01,788.18 293.00,788.00 63.00,788.00 59.99,788.18 57.02,788.73 54.13,789.62 51.38,790.86 48.80,792.43 46.42,794.29 44.29,796.42 42.43,798.80 40.86,801.38 39.62,804.13 38.73,807.02 38.18,809.99 38.00,813.00 38.00,963.00 38.18,966.01 38.73,968.98 39.62,971.87 40.86,974.62 42.43,977.20 44.29,979.58 46.42,981.71 48.80,983.57 51.38,985.14 54.13,986.38 57.02,987.27 59.99,987.82" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="178.00" y="889.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">Ön bölme yerleşimi</text>
+<polygon points="48.00,973.00 308.00,973.00 308.00,843.00 48.00,843.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="178.00" y="909.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">biberon cepleri (ön bölme içinde)</text>
+<polyline points="203.00,916.00 203.00,676.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,916.00 205.06,910.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,916.00 200.94,910.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,676.00 200.94,681.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,676.00 205.06,681.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="168.00" y="783.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L1</text>
+<text x="168.00" y="788.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön panel</text>
+<text x="168.00" y="794.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="168.00" y="800.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="168.00" y="805.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tela × 1</text>
+<text x="168.00" y="811.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polygon points="395.74,1006.00 636.26,1006.00 640.18,1005.79 644.32,1005.14 648.36,1004.06 652.28,1002.55 656.01,1000.65 659.52,998.37 662.77,995.74 665.74,992.77 668.37,989.52 670.65,986.01 672.55,982.28 674.06,978.36 675.14,974.32 675.79,970.18 676.00,966.26 676.00,685.92 675.95,682.66 675.78,679.32 675.50,675.99 675.11,672.67 674.61,669.37 674.00,666.08 673.28,662.82 672.45,659.58 671.51,656.37 670.47,653.20 669.32,650.06 668.07,646.96 666.71,643.91 665.25,640.90 663.70,637.94 662.04,635.04 660.29,632.19 658.45,629.40 656.51,626.68 654.48,624.02 652.37,621.44 650.17,618.92 647.88,616.48 645.52,614.12 643.08,611.83 640.56,609.63 637.98,607.52 635.32,605.49 632.60,603.55 629.81,601.71 626.96,599.96 624.06,598.30 621.10,596.75 618.09,595.29 615.04,593.93 611.94,592.68 608.80,591.53 605.63,590.49 602.42,589.55 599.18,588.72 595.92,588.00 592.63,587.39 589.33,586.89 586.01,586.50 582.68,586.22 579.34,586.05 576.08,586.00 455.92,586.00 452.66,586.05 449.32,586.22 445.99,586.50 442.67,586.89 439.37,587.39 436.08,588.00 432.82,588.72 429.58,589.55 426.37,590.49 423.20,591.53 420.06,592.68 416.96,593.93 413.91,595.29 410.90,596.75 407.94,598.30 405.04,599.96 402.19,601.71 399.40,603.55 396.68,605.49 394.02,607.52 391.44,609.63 388.92,611.83 386.48,614.12 384.12,616.48 381.83,618.92 379.63,621.44 377.52,624.02 375.49,626.68 373.55,629.40 371.71,632.19 369.96,635.04 368.30,637.94 366.75,640.90 365.29,643.91 363.93,646.96 362.68,650.06 361.53,653.20 360.49,656.37 359.55,659.58 358.72,662.82 358.00,666.08 357.39,669.37 356.89,672.67 356.50,675.99 356.22,679.32 356.05,682.66 356.00,685.92 356.00,966.26 356.21,970.18 356.86,974.32 357.94,978.36 359.45,982.28 361.35,986.01 363.63,989.52 366.26,992.77 369.23,995.74 372.48,998.37 375.99,1000.65 379.72,1002.55 383.64,1004.06 387.68,1005.14 391.82,1005.79" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="396.00,996.00 636.00,996.00 639.14,995.84 642.24,995.34 645.27,994.53 648.20,993.41 651.00,991.98 653.63,990.27 656.07,988.29 658.29,986.07 660.27,983.63 661.98,981.00 663.41,978.20 664.53,975.27 665.34,972.24 665.84,969.14 666.00,966.00 666.00,686.00 665.95,682.99 665.80,679.99 665.55,676.99 665.20,674.00 664.75,671.03 664.20,668.07 663.55,665.14 662.80,662.22 661.96,659.34 661.02,656.48 659.99,653.65 658.86,650.86 657.64,648.12 656.33,645.41 654.93,642.75 653.44,640.13 651.86,637.57 650.20,635.06 648.46,632.61 646.63,630.22 644.73,627.89 642.75,625.63 640.69,623.43 638.57,621.31 636.37,619.25 634.11,617.27 631.78,615.37 629.39,613.54 626.94,611.80 624.43,610.14 621.87,608.56 619.25,607.07 616.59,605.67 613.88,604.36 611.14,603.14 608.35,602.01 605.52,600.98 602.66,600.04 599.78,599.20 596.86,598.45 593.93,597.80 590.97,597.25 588.00,596.80 585.01,596.45 582.01,596.20 579.01,596.05 576.00,596.00 456.00,596.00 452.99,596.05 449.99,596.20 446.99,596.45 444.00,596.80 441.03,597.25 438.07,597.80 435.14,598.45 432.22,599.20 429.34,600.04 426.48,600.98 423.65,602.01 420.86,603.14 418.12,604.36 415.41,605.67 412.75,607.07 410.13,608.56 407.57,610.14 405.06,611.80 402.61,613.54 400.22,615.37 397.89,617.27 395.63,619.25 393.43,621.31 391.31,623.43 389.25,625.63 387.27,627.89 385.37,630.22 383.54,632.61 381.80,635.06 380.14,637.57 378.56,640.13 377.07,642.75 375.67,645.41 374.36,648.12 373.14,650.86 372.01,653.65 370.98,656.48 370.04,659.34 369.20,662.22 368.45,665.14 367.80,668.07 367.25,671.03 366.80,674.00 366.45,676.99 366.20,679.99 366.05,682.99 366.00,686.00 366.00,966.00 366.16,969.14 366.66,972.24 367.47,975.27 368.59,978.20 370.02,981.00 371.73,983.63 373.71,986.07 375.93,988.29 378.37,990.27 381.00,991.98 383.80,993.41 386.73,994.53 389.76,995.34 392.86,995.84" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="676.00,766.00 671.00,766.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="356.00,766.00 361.00,766.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="516.00,586.00 516.00,591.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="516.00,1006.00 516.00,1001.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="676.00,686.00 671.00,686.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="576.00,586.00 576.00,591.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="456.00,586.00 456.00,591.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="356.00,686.00 361.00,686.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="356.00,966.00 361.00,966.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="396.00,1006.00 396.00,1001.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="636.00,1006.00 636.00,1001.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="676.00,966.00 671.00,966.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="366.00,796.00 666.00,796.00 666.00,726.00 366.00,726.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="516.00" y="762.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">hava filesi</text>
+<polygon points="366.00,906.00 666.00,906.00 666.00,826.00 366.00,826.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="516.00" y="867.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">bavul kolu geçişi</text>
+<polygon points="443.50,626.00 468.50,626.00 468.50,596.00 443.50,596.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="456.00" y="612.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
+<polygon points="563.50,626.00 588.50,626.00 588.50,596.00 563.50,596.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="576.00" y="612.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
+<polygon points="396.00,996.00 421.00,996.00 421.00,966.00 396.00,966.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="408.50" y="982.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
+<polygon points="611.00,996.00 636.00,996.00 636.00,966.00 611.00,966.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="623.50" y="982.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
+<polygon points="476.00,626.00 501.00,626.00 501.00,596.00 476.00,596.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="488.50" y="612.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst sap</text>
+<polygon points="531.00,626.00 556.00,626.00 556.00,596.00 531.00,596.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="543.50" y="612.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst sap</text>
+<polyline points="541.00,916.00 541.00,676.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="541.00,916.00 543.06,910.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="541.00,916.00 538.94,910.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="541.00,676.00 538.94,681.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="541.00,676.00 543.06,681.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="506.00" y="786.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L2</text>
+<text x="506.00" y="791.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Arka panel</text>
+<text x="506.00" y="797.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="506.00" y="803.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="506.00" y="808.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polygon points="48.00,1424.00 288.00,1424.00 291.14,1423.84 294.24,1423.34 297.27,1422.53 300.20,1421.41 303.00,1419.98 305.63,1418.27 308.07,1416.29 310.29,1414.07 312.27,1411.63 313.98,1409.00 315.41,1406.20 316.53,1403.27 317.34,1400.24 317.84,1397.14 318.00,1394.00 318.00,1114.00 317.95,1110.99 317.80,1107.99 317.55,1104.99 317.20,1102.00 316.75,1099.03 316.20,1096.07 315.55,1093.14 314.80,1090.22 313.96,1087.34 313.02,1084.48 311.99,1081.65 310.86,1078.86 309.64,1076.12 308.33,1073.41 306.93,1070.75 305.44,1068.13 303.86,1065.57 302.20,1063.06 300.46,1060.61 298.63,1058.22 296.73,1055.89 294.75,1053.63 292.69,1051.43 290.57,1049.31 288.37,1047.25 286.11,1045.27 283.78,1043.37 281.39,1041.54 278.94,1039.80 276.43,1038.14 273.87,1036.56 271.25,1035.07 268.59,1033.67 265.88,1032.36 263.14,1031.14 260.35,1030.01 257.52,1028.98 254.66,1028.04 251.78,1027.20 248.86,1026.45 245.93,1025.80 242.97,1025.25 240.00,1024.80 237.01,1024.45 234.01,1024.20 231.01,1024.05 228.00,1024.00 108.00,1024.00 104.99,1024.05 101.99,1024.20 98.99,1024.45 96.00,1024.80 93.03,1025.25 90.07,1025.80 87.14,1026.45 84.22,1027.20 81.34,1028.04 78.48,1028.98 75.65,1030.01 72.86,1031.14 70.12,1032.36 67.41,1033.67 64.75,1035.07 62.13,1036.56 59.57,1038.14 57.06,1039.80 54.61,1041.54 52.22,1043.37 49.89,1045.27 47.63,1047.25 45.43,1049.31 43.31,1051.43 41.25,1053.63 39.27,1055.89 37.37,1058.22 35.54,1060.61 33.80,1063.06 32.14,1065.57 30.56,1068.13 29.07,1070.75 27.67,1073.41 26.36,1076.12 25.14,1078.86 24.01,1081.65 22.98,1084.48 22.04,1087.34 21.20,1090.22 20.45,1093.14 19.80,1096.07 19.25,1099.03 18.80,1102.00 18.45,1104.99 18.20,1107.99 18.05,1110.99 18.00,1114.00 18.00,1394.00 18.16,1397.14 18.66,1400.24 19.47,1403.27 20.59,1406.20 22.02,1409.00 23.73,1411.63 25.71,1414.07 27.93,1416.29 30.37,1418.27 33.00,1419.98 35.80,1421.41 38.73,1422.53 41.76,1423.34 44.86,1423.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="193.00,1344.00 193.00,1104.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,1344.00 195.06,1338.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,1344.00 190.94,1338.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,1104.00 190.94,1109.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,1104.00 195.06,1109.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="158.00" y="1214.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L9</text>
+<text x="158.00" y="1219.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt dolgusu</text>
+<text x="158.00" y="1225.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 1</text>
+<text x="158.00" y="1231.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="158.00" y="1236.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok: dikiş çizgisi boyutunda</text>
+<polygon points="58.00,1782.00 578.00,1782.00 581.14,1781.88 584.26,1781.51 587.34,1780.89 590.36,1780.04 593.31,1778.96 596.16,1777.64 598.90,1776.11 601.51,1774.36 603.98,1772.42 606.28,1770.28 608.42,1767.98 610.36,1765.51 612.11,1762.90 613.64,1760.16 614.96,1757.31 616.04,1754.36 616.89,1751.34 617.51,1748.26 617.88,1745.14 618.00,1742.00 618.00,1482.00 617.88,1478.86 617.51,1475.74 616.89,1472.66 616.04,1469.64 614.96,1466.69 613.64,1463.84 612.11,1461.10 610.36,1458.49 608.42,1456.02 606.28,1453.72 603.98,1451.58 601.51,1449.64 598.90,1447.89 596.16,1446.36 593.31,1445.04 590.36,1443.96 587.34,1443.11 584.26,1442.49 581.14,1442.12 578.00,1442.00 58.00,1442.00 54.86,1442.12 51.74,1442.49 48.66,1443.11 45.64,1443.96 42.69,1445.04 39.84,1446.36 37.10,1447.89 34.49,1449.64 32.02,1451.58 29.72,1453.72 27.58,1456.02 25.64,1458.49 23.89,1461.10 22.36,1463.84 21.04,1466.69 19.96,1469.64 19.11,1472.66 18.49,1475.74 18.12,1478.86 18.00,1482.00 18.00,1742.00 18.12,1745.14 18.49,1748.26 19.11,1751.34 19.96,1754.36 21.04,1757.31 22.36,1760.16 23.89,1762.90 25.64,1765.51 27.58,1767.98 29.72,1770.28 32.02,1772.42 34.49,1774.36 37.10,1776.11 39.84,1777.64 42.69,1778.96 45.64,1780.04 48.66,1780.89 51.74,1781.51 54.86,1781.88" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="18.00,1582.00 358.00,1582.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="22.00" y="1580.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama (dikiş)</text>
+<polyline points="18.00,1382.00 358.00,1382.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="22.00" y="1380.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama (dikiş)</text>
+<polyline points="343.00,1714.00 343.00,1510.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="343.00,1714.00 345.06,1708.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="343.00,1714.00 340.94,1708.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="343.00,1510.00 340.94,1515.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="343.00,1510.00 345.06,1515.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="308.00" y="1599.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L22</text>
+<text x="308.00" y="1604.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt açma pedi</text>
+<text x="308.00" y="1610.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="308.00" y="1616.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Su geçirmez kumaş × 1</text>
+<text x="308.00" y="1621.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="308.00" y="1627.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Kenarlar 25 mm biye (gövde rengi); üst yüz silinebilir TPU; dikiş payı yok</text>
+<polygon points="636.00,1762.00 786.00,1762.00 786.00,1442.00 636.00,1442.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="646.00,1752.00 776.00,1752.00 776.00,1452.00 646.00,1452.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="636.00,1602.00 641.00,1602.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="786.00,1602.00 781.00,1602.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="646.00,1602.00 776.00,1602.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="650.00" y="1600.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
+<polyline points="661.00,1752.00 661.00,1452.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="665.00" y="1750.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
+<polyline points="761.00,1752.00 761.00,1452.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="765.00" y="1750.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
+<polyline points="711.00,1692.00 711.00,1512.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="711.00,1692.00 713.06,1686.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="711.00,1692.00 708.94,1686.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="711.00,1512.00 708.94,1517.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="711.00,1512.00 713.06,1517.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="711.00" y="1592.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L8</text>
+<text x="711.00" y="1597.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan cep</text>
+<text x="711.00" y="1603.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 2</text>
+<text x="711.00" y="1609.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="711.00" y="1614.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ağız kenarında 20 mm lastik kanalı</text>
+<polygon points="48.00,2120.00 568.00,2120.00 571.14,2119.84 574.24,2119.34 577.27,2118.53 580.20,2117.41 583.00,2115.98 585.63,2114.27 588.07,2112.29 590.29,2110.07 592.27,2107.63 593.98,2105.00 595.41,2102.20 596.53,2099.27 597.34,2096.24 597.84,2093.14 598.00,2090.00 598.00,1830.00 597.84,1826.86 597.34,1823.76 596.53,1820.73 595.41,1817.80 593.98,1815.00 592.27,1812.37 590.29,1809.93 588.07,1807.71 585.63,1805.73 583.00,1804.02 580.20,1802.59 577.27,1801.47 574.24,1800.66 571.14,1800.16 568.00,1800.00 48.00,1800.00 44.86,1800.16 41.76,1800.66 38.73,1801.47 35.80,1802.59 33.00,1804.02 30.37,1805.73 27.93,1807.71 25.71,1809.93 23.73,1812.37 22.02,1815.00 20.59,1817.80 19.47,1820.73 18.66,1823.76 18.16,1826.86 18.00,1830.00 18.00,2090.00 18.16,2093.14 18.66,2096.24 19.47,2099.27 20.59,2102.20 22.02,2105.00 23.73,2107.63 25.71,2110.07 27.93,2112.29 30.37,2114.27 33.00,2115.98 35.80,2117.41 38.73,2118.53 41.76,2119.34 44.86,2119.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="333.00,2056.00 333.00,1864.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="333.00,2056.00 335.06,2050.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="333.00,2056.00 330.94,2050.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="333.00,1864.00 330.94,1869.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="333.00,1864.00 335.06,1869.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="298.00" y="1950.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L23</text>
+<text x="298.00" y="1955.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt açma pedi dolgusu</text>
+<text x="298.00" y="1961.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm × 1</text>
+<text x="298.00" y="1967.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="298.00" y="1972.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ped − 10 mm her kenardan; hafızalı köpük</text>
+<polygon points="616.00,2100.00 856.00,2100.00 856.00,1800.00 616.00,1800.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="626.00,2090.00 846.00,2090.00 846.00,1810.00 626.00,1810.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="616.00,1950.00 621.00,1950.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="856.00,1950.00 851.00,1950.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="626.00,1950.00 846.00,1950.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="630.00" y="1948.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
+<polyline points="761.00,2034.00 761.00,1866.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="761.00,2034.00 763.06,2028.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="761.00,2034.00 758.94,2028.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="761.00,1866.00 758.94,1871.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="761.00,1866.00 763.06,1871.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="726.00" y="1940.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L16</text>
+<text x="726.00" y="1945.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">İç fermuarlı cep torbası</text>
+<text x="726.00" y="1951.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="726.00" y="1957.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="726.00" y="1962.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön astara; 200 mm #3 fermuar</text>
+<polygon points="52.70,2358.00 283.30,2358.00 287.22,2357.76 291.38,2357.00 295.42,2355.74 299.27,2354.01 302.89,2351.82 306.22,2349.21 309.21,2346.22 311.82,2342.89 314.01,2339.27 315.74,2335.42 317.00,2331.38 317.76,2327.22 318.00,2323.30 318.00,2172.70 317.76,2168.78 317.00,2164.62 315.74,2160.58 314.01,2156.73 311.82,2153.11 309.21,2149.78 306.22,2146.79 302.89,2144.18 299.27,2141.99 295.42,2140.26 291.38,2139.00 287.22,2138.24 283.30,2138.00 52.70,2138.00 48.78,2138.24 44.62,2139.00 40.58,2140.26 36.73,2141.99 33.11,2144.18 29.78,2146.79 26.79,2149.78 24.18,2153.11 21.99,2156.73 20.26,2160.58 19.00,2164.62 18.24,2168.78 18.00,2172.70 18.00,2323.30 18.24,2327.22 19.00,2331.38 20.26,2335.42 21.99,2339.27 24.18,2342.89 26.79,2346.22 29.78,2349.21 33.11,2351.82 36.73,2354.01 40.58,2355.74 44.62,2357.00 48.78,2357.76" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="53.00,2348.00 283.00,2348.00 286.01,2347.82 288.98,2347.27 291.87,2346.38 294.62,2345.14 297.20,2343.57 299.58,2341.71 301.71,2339.58 303.57,2337.20 305.14,2334.62 306.38,2331.87 307.27,2328.98 307.82,2326.01 308.00,2323.00 308.00,2173.00 307.82,2169.99 307.27,2167.02 306.38,2164.13 305.14,2161.38 303.57,2158.80 301.71,2156.42 299.58,2154.29 297.20,2152.43 294.62,2150.86 291.87,2149.62 288.98,2148.73 286.01,2148.18 283.00,2148.00 53.00,2148.00 49.99,2148.18 47.02,2148.73 44.13,2149.62 41.38,2150.86 38.80,2152.43 36.42,2154.29 34.29,2156.42 32.43,2158.80 30.86,2161.38 29.62,2164.13 28.73,2167.02 28.18,2169.99 28.00,2173.00 28.00,2323.00 28.18,2326.01 28.73,2328.98 29.62,2331.87 30.86,2334.62 32.43,2337.20 34.29,2339.58 36.42,2341.71 38.80,2343.57 41.38,2345.14 44.13,2346.38 47.02,2347.27 49.99,2347.82" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="318.00,2318.00 313.00,2318.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="18.00,2318.00 23.00,2318.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="168.00,2138.00 168.00,2143.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="168.00,2358.00 168.00,2353.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="318.00,2173.00 313.00,2173.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="283.00,2138.00 283.00,2143.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="53.00,2138.00 53.00,2143.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="18.00,2173.00 23.00,2173.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="18.00,2323.00 23.00,2323.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="53.00,2358.00 53.00,2353.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="283.00,2358.00 283.00,2353.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="318.00,2323.00 313.00,2323.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="78.00,2238.00 258.00,2238.00 258.00,2230.00 78.00,2230.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="168.00" y="2235.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">fermuarlı cep ağzı 180</text>
+<polygon points="238.00,2330.00 283.00,2330.00 283.00,2308.00 238.00,2308.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="260.50" y="2320.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">etiket</text>
+<polyline points="193.00,2308.00 193.00,2188.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,2308.00 195.06,2302.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,2308.00 190.94,2302.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,2188.00 190.94,2193.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="193.00,2188.00 195.06,2193.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="158.00" y="2238.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · LC1</text>
+<text x="158.00" y="2243.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön bölme: ön yüz</text>
+<text x="158.00" y="2249.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="158.00" y="2255.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="158.00" y="2260.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polygon points="336.00,2348.00 566.00,2348.00 566.00,2138.00 336.00,2138.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="346.00,2338.00 556.00,2338.00 556.00,2148.00 346.00,2148.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="336.00,2243.00 341.00,2243.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="566.00,2243.00 561.00,2243.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="346.00,2243.00 556.00,2243.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="350.00" y="2241.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
+<polyline points="476.00,2300.00 476.00,2186.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="476.00,2300.00 478.06,2294.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="476.00,2300.00 473.94,2294.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="476.00,2186.00 473.94,2191.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="476.00,2186.00 478.06,2191.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="441.00" y="2233.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L5</text>
+<text x="441.00" y="2238.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön yüz fermuarlı cep torbası</text>
+<text x="441.00" y="2244.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="441.00" y="2250.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="441.00" y="2255.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Fermuar ağzının arkasına; 180 mm #3 fermuar</text>
+<polygon points="584.00,2328.00 724.00,2328.00 724.00,2138.00 584.00,2138.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="594.00,2318.00 714.00,2318.00 714.00,2148.00 594.00,2148.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="654.00,2284.00 654.00,2182.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="654.00,2284.00 656.06,2278.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="654.00,2284.00 651.94,2278.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="654.00,2182.00 651.94,2187.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="654.00,2182.00 656.06,2187.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="654.00" y="2223.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L20</text>
+<text x="654.00" y="2228.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Powerbank cebi</text>
+<text x="654.00" y="2234.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="654.00" y="2240.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="654.00" y="2245.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Sağ yan astarına, kablo çıkışının hizasına; üstte 15 mm lastik</text>
+<polygon points="18.00,2556.00 418.00,2556.00 418.00,2376.00 18.00,2376.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,2546.00 408.00,2546.00 408.00,2386.00 28.00,2386.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="155.00,2546.00 155.00,2386.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="159.00" y="2544.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="281.00,2546.00 281.00,2386.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="285.00" y="2544.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="243.00,2514.00 243.00,2418.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="243.00,2514.00 245.06,2508.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="243.00,2514.00 240.94,2508.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="243.00,2418.00 240.94,2423.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="243.00,2418.00 245.06,2423.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="208.00" y="2456.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L15</text>
+<text x="208.00" y="2461.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">İç organizer cepleri</text>
+<text x="208.00" y="2467.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="208.00" y="2473.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="208.00" y="2478.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Arka astara; 3 bölme, üstte 20 mm lastik</text>
+<polygon points="436.00,2546.00 856.00,2546.00 856.00,2376.00 436.00,2376.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="446.00,2536.00 846.00,2536.00 846.00,2386.00 446.00,2386.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="576.00,2536.00 576.00,2386.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="580.00" y="2534.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="706.00,2536.00 706.00,2386.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="710.00" y="2534.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="671.00,2506.00 671.00,2416.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="671.00,2506.00 673.06,2500.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="671.00,2506.00 668.94,2500.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="671.00,2416.00 668.94,2421.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="671.00,2416.00 673.06,2421.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="636.00" y="2451.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L6</text>
+<text x="636.00" y="2456.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Biberon ve telefon cepleri (dış)</text>
+<text x="636.00" y="2462.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="636.00" y="2468.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="636.00" y="2473.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">3 bölme: 2 biberon + telefon; alt kenarda pliler</text>
+<polygon points="18.00,2744.00 438.00,2744.00 438.00,2574.00 18.00,2574.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,2734.00 428.00,2734.00 428.00,2584.00 28.00,2584.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="158.00,2734.00 158.00,2584.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="162.00" y="2732.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="288.00,2734.00 288.00,2584.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="292.00" y="2732.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">bölme dikişi</text>
+<polyline points="253.00,2704.00 253.00,2614.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="253.00,2704.00 255.06,2698.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="253.00,2704.00 250.94,2698.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="253.00,2614.00 250.94,2619.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="253.00,2614.00 255.06,2619.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="218.00" y="2649.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L7</text>
+<text x="218.00" y="2654.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Biberon cepleri termal iç kat</text>
+<text x="218.00" y="2660.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
+<text x="218.00" y="2666.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="218.00" y="2671.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">L6 ile birlikte dikilir, folyo yüzü içe</text>
+<polygon points="456.00,2699.00 776.00,2699.00 776.00,2574.00 456.00,2574.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="466.00,2689.00 766.00,2689.00 766.00,2584.00 466.00,2584.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="641.00,2668.00 641.00,2605.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="641.00,2668.00 643.06,2662.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="641.00,2668.00 638.94,2662.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="641.00,2605.00 638.94,2610.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="641.00,2605.00 643.06,2610.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="606.00" y="2626.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L11</text>
+<text x="606.00" y="2632.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Bavul kolu geçişi</text>
+<text x="606.00" y="2637.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="606.00" y="2643.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="606.00" y="2649.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek kat; üst ve alt kenar 10 mm kıvrılıp panele dikilir, ortası 12 mm kabarık kalır (bavul kolu girsin); yanları körük dikişine</text>
+<polygon points="18.00,2882.00 600.74,2882.00 600.74,2762.00 18.00,2762.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,2872.00 590.74,2872.00 590.74,2772.00 28.00,2772.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="108.00,2882.00 108.00,2877.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="108.00,2762.00 108.00,2767.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="249.37,2882.00 249.37,2877.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="249.37,2762.00 249.37,2767.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="309.37,2882.00 309.37,2877.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="309.37,2762.00 309.37,2767.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="369.37,2882.00 369.37,2877.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="369.37,2762.00 369.37,2767.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="510.74,2882.00 510.74,2877.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="510.74,2762.00 510.74,2767.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="68.00" cy="2822.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="65.00,2822.00 71.00,2822.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="68.00,2825.00 68.00,2819.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<text x="309.37" y="2781.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
+<text x="309.37" y="2865.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
+<text x="68.00" y="2823.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="550.74" y="2823.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<text x="68.00" y="2835.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">kablo çıkışı Ø10</text>
+<polyline points="159.37,2844.00 459.37,2844.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="159.37,2844.00 165.01,2846.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="159.37,2844.00 165.01,2841.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="459.37,2844.00 453.74,2841.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="459.37,2844.00 453.74,2846.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="309.37" y="2809.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L3</text>
+<text x="309.37" y="2814.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Üst körük (ana fermuar ön kenarda)</text>
+<text x="309.37" y="2820.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="309.37" y="2826.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="309.37" y="2831.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="309.37" y="2837.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar dikilir, ön panel fermuarın öbür tarafına</text>
+<polygon points="18.00,3020.00 772.25,3020.00 772.25,2900.00 18.00,2900.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,3010.00 762.25,3010.00 762.25,2910.00 28.00,2910.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="228.00,3020.00 228.00,3015.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="228.00,2900.00 228.00,2905.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="275.12,3020.00 275.12,3015.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="275.12,2900.00 275.12,2905.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="395.12,3020.00 395.12,3015.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="395.12,2900.00 395.12,2905.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="515.12,3020.00 515.12,3015.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="515.12,2900.00 515.12,2905.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="562.25,3020.00 562.25,3015.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="562.25,2900.00 562.25,2905.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="305.12" cy="2980.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="302.12,2980.00 308.12,2980.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="305.12,2983.00 305.12,2977.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="305.12" cy="2940.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="302.12,2940.00 308.12,2940.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="305.12,2943.00 305.12,2937.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="485.12" cy="2980.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="482.12,2980.00 488.12,2980.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="485.12,2983.00 485.12,2977.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="485.12" cy="2940.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="482.12,2940.00 488.12,2940.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="485.12,2943.00 485.12,2937.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polygon points="40.00,3010.00 190.00,3010.00 190.00,2910.00 40.00,2910.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="115.00" y="2961.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<polygon points="600.25,3010.00 750.25,3010.00 750.25,2910.00 600.25,2910.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="675.25" y="2961.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<text x="128.00" y="2973.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<text x="395.12" y="2973.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
+<text x="662.25" y="2973.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="395.12" y="2925.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">4 metal ayak (Ø12)</text>
+<polyline points="245.12,2982.00 545.12,2982.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="245.12,2982.00 250.76,2984.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="245.12,2982.00 250.76,2979.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="545.12,2982.00 539.49,2979.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="545.12,2982.00 539.49,2984.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="395.12" y="2950.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L4</text>
+<text x="395.12" y="2955.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
+<text x="395.12" y="2961.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="395.12" y="2967.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="395.12" y="2972.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polygon points="18.00,3128.00 356.54,3128.00 356.54,3038.00 18.00,3038.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,3118.00 346.54,3118.00 346.54,3048.00 28.00,3048.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="33.00,3128.00 33.00,3123.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="33.00,3038.00 33.00,3043.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="72.27,3128.00 72.27,3123.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="72.27,3038.00 72.27,3043.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="187.27,3128.00 187.27,3123.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="187.27,3038.00 187.27,3043.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="302.27,3128.00 302.27,3123.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="302.27,3038.00 302.27,3043.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="341.54,3128.00 341.54,3123.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="341.54,3038.00 341.54,3043.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="91.71,3105.00 282.83,3105.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="91.71,3105.00 97.34,3107.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="91.71,3105.00 97.34,3102.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="282.83,3105.00 277.20,3102.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="282.83,3105.00 277.20,3107.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="187.27" y="3073.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · LC3</text>
+<text x="187.27" y="3078.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön bölme: alt körük</text>
+<text x="187.27" y="3084.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="187.27" y="3090.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="187.27" y="3095.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polygon points="18.00,3236.00 636.54,3236.00 636.54,3146.00 18.00,3146.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,3226.00 626.54,3226.00 626.54,3156.00 28.00,3156.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="173.00,3236.00 173.00,3231.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="173.00,3146.00 173.00,3151.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="212.27,3236.00 212.27,3231.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="212.27,3146.00 212.27,3151.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="327.27,3236.00 327.27,3231.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="327.27,3146.00 327.27,3151.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="442.27,3236.00 442.27,3231.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="442.27,3146.00 442.27,3151.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="481.54,3236.00 481.54,3231.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="481.54,3146.00 481.54,3151.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<text x="327.27" y="3164.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
+<text x="327.27" y="3220.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
+<polyline points="177.27,3213.00 477.27,3213.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="177.27,3213.00 182.91,3215.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="177.27,3213.00 182.91,3210.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="477.27,3213.00 471.63,3210.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="477.27,3213.00 471.63,3215.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="327.27" y="3178.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · LC2</text>
+<text x="327.27" y="3183.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön bölme: fermuarlı körük</text>
+<text x="327.27" y="3189.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="327.27" y="3195.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="327.27" y="3200.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="327.27" y="3206.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar, arka kenar panele çevirme dikişle</text>
+<polygon points="18.00,3344.00 338.00,3344.00 338.00,3254.00 18.00,3254.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,3334.00 328.00,3334.00 328.00,3264.00 28.00,3264.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="203.00,3320.00 203.00,3278.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,3320.00 205.06,3314.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,3320.00 200.94,3314.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,3278.00 200.94,3283.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="203.00,3278.00 205.06,3283.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="168.00" y="3289.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L10</text>
+<text x="168.00" y="3294.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sırt hava filesi bandı</text>
+<text x="168.00" y="3300.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hava file × 1</text>
+<text x="168.00" y="3306.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="168.00" y="3311.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Arka panele y = 200 mm'de dikilir</text>
+<polygon points="364.00,3342.00 636.00,3342.00 639.06,3341.39 641.66,3339.66 643.39,3337.06 644.00,3334.00 644.00,3262.00 643.39,3258.94 641.66,3256.34 639.06,3254.61 636.00,3254.00 364.00,3254.00 360.94,3254.61 358.34,3256.34 356.61,3258.94 356.00,3262.00 356.00,3334.00 356.61,3337.06 358.34,3339.66 360.94,3341.39" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<text x="500.00" y="3288.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L14</text>
+<text x="500.00" y="3293.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Taban levhası</text>
+<text x="500.00" y="3299.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Taban levhası × 1</text>
+<text x="500.00" y="3305.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="500.00" y="3310.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Bitmiş taban − 12 mm</text>
+<polygon points="18.00,3392.00 118.00,3392.00 118.00,3492.00 18.00,3492.00" fill="none" stroke="rgb(153,153,153)" stroke-width="0.4"/>
+<text x="68.00" y="3443.75" font-size="5" fill="rgb(0,0,0)" text-anchor="middle">10 × 10 cm</text>
+<text x="68.00" y="3451.22" font-size="3.5" fill="rgb(0,0,0)" text-anchor="middle">kontrol karesi</text>
+<text x="148.00" y="3414.45" font-size="7" fill="rgb(0,0,0)" text-anchor="start" font-weight="bold">Spacehugo · Luna Lux · kalıp v2.0 · ölçek 1:1</text>
+<text x="148.00" y="3425.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Düz çizgi: kesim çizgisi. Kesik çizgi: dikiş çizgisi. Kısa çentikler: çıt. Mavi ok: düz boy ipliği. Turuncu kesik: yerleşim işareti.</text>
+<text x="148.00" y="3433.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Basmadan önce yazdırma ayarında 'gerçek boyut / %100' seçin; kontrol karesini cetvelle ölçün.</text>
 </svg>

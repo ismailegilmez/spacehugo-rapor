@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144.0 324.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154.0 324.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,322.00 142.00,322.00 142.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,312.00 132.00,312.00 132.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polygon points="2.00,322.00 152.00,322.00 152.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,312.00 142.00,312.00 142.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
 <polyline points="2.00,162.00 7.00,162.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="142.00,162.00 137.00,162.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="12.00,162.00 132.00,162.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<polyline points="152.00,162.00 147.00,162.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="12.00,162.00 142.00,162.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="16.00" y="160.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
 <polyline points="27.00,312.00 27.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="31.00" y="310.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
-<polyline points="117.00,312.00 117.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="121.00" y="310.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
-<polyline points="72.00,252.00 72.00,72.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="72.00,252.00 74.06,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="72.00,252.00 69.94,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="72.00,72.00 69.94,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="72.00,72.00 74.06,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="72.00" y="152.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L8</text>
-<text x="72.00" y="157.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan cep</text>
-<text x="72.00" y="163.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 2</text>
-<text x="72.00" y="169.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="72.00" y="174.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ağız kenarında 20 mm lastik kanalı</text>
+<polyline points="127.00,312.00 127.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="131.00" y="310.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">pli</text>
+<polyline points="77.00,252.00 77.00,72.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="77.00,252.00 79.06,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="77.00,252.00 74.94,246.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="77.00,72.00 74.94,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="77.00,72.00 79.06,77.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="77.00" y="152.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L8</text>
+<text x="77.00" y="157.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan cep</text>
+<text x="77.00" y="163.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 2</text>
+<text x="77.00" y="169.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="77.00" y="174.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ağız kenarında 20 mm lastik kanalı</text>
 </svg>

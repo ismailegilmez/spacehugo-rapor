@@ -12,6 +12,18 @@
 <polyline points="380.56,2.00 380.56,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="404.12,162.00 404.12,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="404.12,2.00 404.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="150.56" cy="122.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="147.56,122.00 153.56,122.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="150.56,125.00 150.56,119.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="150.56" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="147.56,42.00 153.56,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="150.56,45.00 150.56,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="350.56" cy="122.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="347.56,122.00 353.56,122.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="350.56,125.00 350.56,119.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="350.56" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="347.56,42.00 353.56,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="350.56,45.00 350.56,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
 <polygon points="27.00,101.00 57.00,101.00 57.00,63.00 27.00,63.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="42.00" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">D halka kulağı</text>
 <polygon points="444.12,101.00 474.12,101.00 474.12,63.00 444.12,63.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
@@ -19,6 +31,7 @@
 <text x="54.50" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
 <text x="250.56" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
 <text x="446.62" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="250.56" y="27.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">4 metal ayak (Ø12)</text>
 <polyline points="107.42,104.00 393.70,104.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="107.42,104.00 113.06,106.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="107.42,104.00 113.06,101.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
@@ -26,7 +39,7 @@
 <polyline points="393.70,104.00 388.06,106.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <text x="250.56" y="72.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit Lux · A4</text>
 <text x="250.56" y="77.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
-<text x="250.56" y="83.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Suni deri × 1</text>
+<text x="250.56" y="83.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
 <text x="250.56" y="89.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
 <text x="250.56" y="94.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
 </svg>

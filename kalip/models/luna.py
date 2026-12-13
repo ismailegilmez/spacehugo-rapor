@@ -1,21 +1,25 @@
-"""Luna and Luna Lux (ex-Bosphore): diaper backpack, 350 H x 300 W x 160 D (catalogue "35x30x16").
+"""Luna and Luna Lux (ex-Bosphore): diaper backpack, 400 H x 300 W x 170 D.
+v2 premium (2026-12-14): taller than the 2022 catalogue size (35x30x16) to reach ~20 L like the premium
+backpacks studied (39-44 cm high); the external USB jack is replaced by an inner power-bank pocket with a
+hidden cable exit; Luna Lux in microfibre vegan leather, Luna in recycled nylon twill with leather trims.
 Same body; Luna in 600D polyester, Luna Lux in PU. Construction from the listing photos:
 - main body: back panel and front panel joined by a 90 mm gusset; the main zipper sits in the seam
   between the front panel and the upper gusset (piped), from 200 mm on each side over the top, so the
   front opens forwards (the lid look in the photos);
 - front compartment: a 70 mm deep zip-around box pocket on the lower front, with two insulated bottle
   sleeves and a phone slot inside and a horizontal zip pocket on its face;
-- open side pockets, USB + headphone port on the right, padded back with an air-mesh band and a trolley
+- open side pockets, a hidden cable exit on the right, padded back with an air-mesh band and a trolley
   sleeve, padded detachable straps (side-release buckles at the top), top handle.
-Total depth 90 + 70 = 160 mm (70 mm so a Ø65 bottle fits the front compartment)."""
+Total depth 100 + 70 = 170 mm (70 mm so a Ø65 bottle fits the front compartment)."""
+import signature
 from core import Piece, rect, circle
 from parts import (SA, Seams, boxed_body, box_pocket, self_lined_pocket, flat_piece, foam, binding_length, zipper,
                    gusset_strip)
 
-W, H = 300, 350
-DM, DP = 90, 70               # main gusset, front compartment depth
-RT, RB, HZ = 90, 30, 200
-PW, PH, PRT, PRB, PHZ = 280, 180, 25, 25, 30      # front compartment face
+W, H = 300, 400
+DM, DP = 100, 70              # main gusset, front compartment depth
+RT, RB, HZ = 90, 30, 230
+PW, PH, PRT, PRB, PHZ = 280, 200, 25, 25, 30      # front compartment face
 PX, PY = 10, 8
 
 
@@ -55,10 +59,9 @@ def build(lux=False):
     lo.box_mark("yan cep", info["lower"] - 12 - 150, 0, 150, DM)
     pieces.append(side)
 
-    # USB and headphone ports on the right side of the upper gusset (right side starts at x = 0)
-    up.box_mark("USB yuvası (modüle göre)", 20, DM / 2 - 6, 25, 12)   # on the straight side, below the curve
-    up.drill((60, DM / 2))
-    up.label((60, DM / 2 - 12), "kulaklık Ø8")
+    # hidden cable exit from the inner power-bank pocket (no external USB jack in v2)
+    up.drill((40, DM / 2))
+    up.label((40, DM / 2 - 12), "kablo çıkışı Ø10")
 
     # back: foam, mesh band, trolley sleeve, strap anchors
     back_foam = foam("L9", "Sırt dolgusu", back, [("foam5", 1)])
@@ -74,9 +77,9 @@ def build(lux=False):
         back.box_mark("alt bağlantı", x, 0, 25, 30)
     for x in (W / 2 - 40, W / 2 + 15):
         back.box_mark("üst sap", x, H - 30, 25, 30)
-    strap = Piece("L12", "Sırt askısı", rect(70, 400, rb=30, rt=10), [(sh, 4)], SA, mirror=True,
+    strap = Piece("L12", "Sırt askısı", rect(70, 430, rb=30, rt=10), [(sh, 4)], SA, mirror=True,
                   note="Her askı için iki kat")
-    strap_foam = Piece("L13", "Askı dolgusu", rect(70, 400, rb=30, rt=10), [("eva8", 2)], 0.0,
+    strap_foam = Piece("L13", "Askı dolgusu", rect(70, 430, rb=30, rt=10), [("eva8", 2)], 0.0,
                        note="Dikiş payı yok")
     board = flat_piece("L14", "Taban levhası", W - 12, DM - 12, [("board", 1)], r=8, sa=0.0, grain=None,
                        note="Bitmiş taban − 12 mm")
@@ -99,12 +102,12 @@ def build(lux=False):
         pieces += [body, base]
 
     pipe_len = front.outline.length() + face.outline.length() + 60
-    col = "kahverengi" if lux else "gümüş gri"
+    col = "gövde renginde (ton sür ton)"
     strips = [
         dict(name="Biye (kordonlu)", material=f"3 mm kordonlu biye, {col}", size=f"{pipe_len:.0f} mm", qty=1,
              note="Ön panel ↔ körük dikişi ve ön bölme ön yüzünün çevresi"),
-        dict(name="Üst sap", material="Dış malzeme şerit, dörde katlanır", size="100 × 300 mm", qty=1,
-             note="Bitmiş 25 mm; uçları arka panelin üst kenarına"),
+        dict(name="Üst sap", material="Vegan deri, dörde katlanır, içi 6 mm EVA", size="100 × 300 mm", qty=1,
+             note="Bitmiş 25 mm, kenarları boyalı; uçları arka panelin üst kenarına"),
         dict(name="Askı üst kolonu", material="Kolon 25 mm", size="25 × 120 mm", qty=2,
              note="Üst dikişe girer; klips tokanın dişi tarafı"),
         dict(name="Askı klips kolonu", material="Kolon 25 mm", size="25 × 100 mm", qty=2,
@@ -117,7 +120,7 @@ def build(lux=False):
         dict(name="Biberon cebi lastiği", material="Lastik 20 mm", size="20 × 240 mm", qty=1, note="0,6 × 400 mm; L6 üst kenarı"),
         dict(name="Organizer lastiği", material="Lastik 20 mm", size="20 × 340 mm", qty=1, note="0,9 × 380 mm; L15 üst kenarı"),
     ]
-    metal = "altın" if lux else "nikel"
+    metal = "açık altın"
     hardware = [
         dict(name="Ana fermuar", spec=f"#5 spiral, {zipper(info['zip_seam']):.0f} mm, 2 sürgü", qty=1,
              note=f"Ön panel ↔ üst körük, dikiş boyu {info['zip_seam']:.0f} mm"),
@@ -129,9 +132,8 @@ def build(lux=False):
              note="Her sürgüye bir"),
         dict(name="Klips toka", spec="25 mm, plastik, siyah", qty=2, note="Askılar sökülebilir (puset askısı)"),
         dict(name="Ayar tokası", spec="25 mm, plastik", qty=2, note="Askı alt ucu"),
-        dict(name="USB geçiş modülü", spec="USB-A dişi dış yuva + iç kablo ~50 cm; pil yok, kullanıcının powerbank'i",
-             qty=1, note="Yuva ölçüsü modül tedarikçisine göre"),
-        dict(name="Kulaklık geçişi", spec="Ø8 mm metal kuşgözü", qty=1, note="USB'nin yanında"),
+        dict(name="Kablo çıkışı", spec="Ø10 mm metal kuşgözü, açık altın", qty=1,
+             note="İçteki powerbank cebinden telefon kablosu dışarı çıkar; dışarıda görünen USB yuvası yok"),
         dict(name="Marka etiketi", spec="Spacehugo etiket 45 × 22 mm", qty=1, note="Ön bölme sağ alt"),
         dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe", qty=1, note="İç yan dikiş"),
     ]
@@ -147,9 +149,9 @@ def build(lux=False):
         ("Ön bölme (genişlik × yükseklik × derinlik)", f"{PW} × {PH} × {DP}", 3),
         ("Ana fermuar dikiş boyu", round(info["zip_seam"]), 10),
         ("Yan cep (genişlik × yükseklik)", f"{DM} × 150", 3),
-        ("Askı (genişlik × dolgulu boy)", "70 × 400", 5),
+        ("Askı (genişlik × dolgulu boy)", "70 × 430", 5),
         ("Askı toplam boyu, en kısa / en uzun (varsayım)", "600 / 950", 10),
-        ("USB yuvası: tabandan yükseklik (merkez)", HZ + 32, 5),
+        ("Kablo çıkışı: tabandan yükseklik", HZ + 40, 5),
     ]
     sequence = [
         "Kesim: dış malzeme, astar, tela, köpük ve levha parçalarını kesin; çıtları açın. Ön panele telayı yapıştırın.",
@@ -165,7 +167,7 @@ def build(lux=False):
         "bağlantı kolonlarını teyelleyin; sırt dolgusunu astarla arka panel arasına alın.",
         "Askılar: iki kat arasına EVA dolguyu koyup çevreden dikin, ortadan iki sıra çift dikiş; üstte klips toka "
         "kolonu, altta ayar kolonu, uçlara punteriz.",
-        "Üst körük: ön kenara kordonlu biye ve ana fermuarı dikin; USB yuvasını ve kulaklık deliğini açıp modülü "
+        "Üst körük: ön kenara kordonlu biye ve ana fermuarı dikin; kablo çıkışı kuşgözünü "
         "takın. Üst ve alt körüğü uçlardan birleştirin.",
         "Gövde: körük halkasını önce arka panele (çıtları eşleyerek), sonra fermuar üzerinden ön panele dikin. "
         "Taban levhasını astar ile dış taban arasına koyun.",
@@ -178,13 +180,16 @@ def build(lux=False):
         sequence.append("Biberon taşıyıcı: gövdeyi folyo astarla birlikte fermuara dikin, tabanı çevreden dikin, "
                         "askı kolonunu fermuar başına alın.")
     assumptions = [
-        "Ölçü sırası 35 yükseklik × 30 genişlik × 16 derinlik kabul edildi; fotoğraftaki oran (yaklaşık 1,3) bu "
-        "ölçüden biraz uzun görünüyor. Elinizde numune varsa önce bunu ölçün.",
-        "Toplam derinlik 160 mm, ana gövde 90 + ön bölme 70 olarak bölündü: 70 mm, Ø65 biberonun ön bölmeye "
-        "sığması için gerekli. Fotoğraftaki bölünme numunede kontrol edilir.",
-        "Ana fermuarın yanlarda inebileceği yer tabandan 200 mm; köşe yarıçapları üst 90, alt 30 mm (tahmin).",
+        "v2: gövde 40 × 30 × 17 cm (yaklaşık 20 litre); 2022 kataloğundaki 35 × 30 × 16 cm'den yüksek, premium "
+        "rakiplerin (39–44 cm) bandına çıkarıldı.",
+        "Toplam derinlik 170 mm, ana gövde 100 + ön bölme 70: 70 mm, Ø65 biberonun ön bölmeye sığması için.",
+        "Ana fermuarın yanlarda inebileceği yer tabandan 230 mm; köşe yarıçapları üst 90, alt 30 mm (tahmin).",
         "Askı boyu ve klips/ayar tokası düzeni fotoğraftan; ölçüler önerilen değer.",
-        "USB modülü ve kulaklık geçişinin ölçüsü seçilecek tedarikçiye göre güncellenir.",
+        "Dış USB yuvası kaldırıldı (premium görünüm, arıza ve şikâyet riski); yerine iç powerbank cebi ve Ø10 kablo çıkışı.",
     ]
-    return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
+    pieces.append(flat_piece("L20", "Powerbank cebi", 120, 170, [("lining", 1)],
+                             note="Sağ yan astarına, kablo çıkışının hizasına; üstte 15 mm lastik"))
+    data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
+    return signature.apply(data, "L", W, RB, DM, lo, sh, kind="backpack", base_trim=not lux,
+                           weight_g=1150 if lux else 950, zips=6 if lux else 7, H=H)

@@ -5,6 +5,7 @@ Construction from the listing photos: rounded box body with a split zip gusset; 
 across the upper front with reflective piping; a lower patch pocket with a bound flap; side bottle pockets
 with bound tops (one insulated); a padded 15.6" laptop sleeve with a hook-and-loop strap inside against
 the back; padded straps with ladder locks; a padded grab handle; a webbing band on the back."""
+import signature
 from core import Piece, rect
 from parts import (SA, Seams, boxed_body, self_lined_pocket, bound_flap, flat_piece, foam, binding_length, zipper)
 
@@ -22,7 +23,7 @@ def build():
     lo.cuts = [("shell", 1), ("lining", 1)]
 
     # upper horizontal zip pocket
-    front.box_mark("fermuarlı cep ağzı 300 (iki yanında reflektör biye)", (W - 300) / 2, 325, 300, 8)
+    front.box_mark("fermuarlı cep ağzı 300 (iki yanında ton sür ton biye)", (W - 300) / 2, 325, 300, 8)
     upper_bag = self_lined_pocket("T5", "Üst fermuarlı cep torbası", 320, 150, [("lining", 1)],
                                   note="Ağız ön panelde y = 325 mm", zip_bag=True)
     # lower patch pocket and bound flap
@@ -31,13 +32,13 @@ def build():
     front.mark("kapak dikiş çizgisi", [((W - 270) / 2, pb + ph + 15), ((W + 270) / 2, pb + ph + 15)], closed=False)
     front.box_mark("etiket", (W + pw) / 2 - 60, pb + 12, 45, 22)
     pocket = self_lined_pocket("T6", "Alt cep", pw, ph, [("shell", 1)])
-    flap = bound_flap("T7", "Alt cep kapağı", 270, 85, 20, [("shell", 2)], note="Yan ve alt kenar 20 mm siyah biye")
+    flap = bound_flap("T7", "Alt cep kapağı", 270, 85, 20, [("shell", 2)], note="Yan ve alt kenar 20 mm biye, gövde rengi")
     pieces += [upper_bag, pocket, flap]
 
     # side bottle pockets on the lower gusset side regions (HZ - RB = 180 mm long)
     mouth_bound = lambda t: 0.0 if t == "top" else SA          # bound mouth: no seam allowance on top
     side = Piece("T8", "Yan biberon cebi", rect(D + 30, 160), [("shell", 2)], mouth_bound,
-                 note="Ağız kenarı 20 mm siyah biye + lastik (dikiş payı yok); alt kenarda iki pli")
+                 note="Ağız kenarı 20 mm biye (gövde rengi) + lastik (dikiş payı yok); alt kenarda iki pli")
     side_foil = Piece("T9", "Termal yan cep iç katı", rect(D + 30, 160), [("foil", 1)], mouth_bound,
                       note="Bir yan cebin içine; ağzı biyeye birlikte girer")
     side.texts.append(((D / 2 + 15, 150), "ağız kenarı biyeli"))
@@ -72,25 +73,25 @@ def build():
     strips = [
         dict(name="Laptop kayışı", material="Kolon 30 mm + cırt", size="30 × 160 mm", qty=1, note="Bölmenin üstünde"),
         dict(name="Laptop bölmesi biyesi", material="Biye 20 mm", size=f"20 × {binding_length(W):.0f} mm", qty=1, note=""),
-        dict(name="Reflektör biye", material="Reflektör (beyaz) biye 10 mm", size="10 × 660 mm", qty=1,
+        dict(name="Cep biyesi", material="Kordonlu biye 3 mm, gövde rengi (ton sür ton)", size="10 × 660 mm", qty=1,
              note="Üst cep fermuarının iki yanı"),
-        dict(name="Kapak biyesi", material="Biye 20 mm, siyah", size=f"20 × {binding_length(flap.outline.length({'left', 'bl', 'bottom', 'br', 'right'})):.0f} mm",
+        dict(name="Kapak biyesi", material="Biye 20 mm, gövde rengi", size=f"20 × {binding_length(flap.outline.length({'left', 'bl', 'bottom', 'br', 'right'})):.0f} mm",
              qty=1, note=""),
-        dict(name="Yan cep biyesi", material="Biye 20 mm, siyah", size=f"20 × {binding_length(2 * (D + 30)):.0f} mm",
+        dict(name="Yan cep biyesi", material="Biye 20 mm, gövde rengi", size=f"20 × {binding_length(2 * (D + 30)):.0f} mm",
              qty=1, note="İki cep ağzı"),
         dict(name="Yan cep lastiği", material="Lastik 15 mm", size="15 × 100 mm", qty=2, note="0,6 × 170 mm"),
-        dict(name="Sırt kolonu", material="Kolon 38 mm, siyah", size=f"38 × {W + 20} mm", qty=1, note="Arka panelde"),
-        dict(name="Askı üst kolonu", material="Kolon 38 mm, siyah", size="38 × 100 mm", qty=2, note=""),
+        dict(name="Sırt kolonu", material="Vegan deri bant 38 mm, gövde rengi", size=f"38 × {W + 20} mm", qty=1, note="Arka panelde"),
+        dict(name="Askı üst kolonu", material="Kolon 38 mm, gövde rengi", size="38 × 100 mm", qty=2, note=""),
         dict(name="Tutma sapı dolgusu", material="EVA 8 mm", size="30 × 180 mm", qty=1, note="T15'in içine"),
-        dict(name="Askı ayar kolonu", material="Kolon 25 mm, siyah", size="25 × 500 mm", qty=2, note=""),
-        dict(name="Alt bağlantı kolonu", material="Kolon 25 mm, siyah", size="25 × 80 mm", qty=2, note=""),
-        dict(name="Fermuar çekeceği", material="Suni deri, taba", size="12 × 60 mm", qty=3, note=""),
+        dict(name="Askı ayar kolonu", material="Kolon 25 mm, gövde rengi", size="25 × 500 mm", qty=2, note=""),
+        dict(name="Alt bağlantı kolonu", material="Vegan deri 25 mm, gövde rengi", size="25 × 80 mm", qty=2, note=""),
+        dict(name="Fermuar çekeceği", material="Vegan deri, taba", size="12 × 60 mm", qty=3, note=""),
     ]
     hardware = [
         dict(name="Ana fermuar", spec=f"#8 spiral, {zipper(info['zip_seam']):.0f} mm, 2 sürgü", qty=1,
              note=f"Dikiş boyu {info['zip_seam']:.0f} mm"),
         dict(name="Üst cep fermuarı", spec="#5 spiral, 340 mm", qty=1, note="Açıklık 300 mm"),
-        dict(name="Cırt bant", spec="25 × 30 mm (kapak) + 30 × 60 mm (laptop kayışı)", qty=2, note=""),
+        dict(name="Cırt bant", spec="30 × 60 mm", qty=1, note="Yalnızca laptop kayışı (içeride)"),
         dict(name="Ayar tokası", spec="25 mm plastik", qty=2, note=""),
         dict(name="Marka etiketi", spec="Spacehugo etiket 45 × 22 mm", qty=1, note="Alt cep sağ alt"),
         dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe", qty=1, note=""),
@@ -123,5 +124,10 @@ def build():
         "Laptop bölmesi dolgusu 10 mm (iki kat 5 mm) önerildi.",
         "Numunede 15,6 inç bir laptopla deneyin: bölmeye rahat girip çıkmalı, fermuar zorlanmadan kapanmalı.",
     ]
-    return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
+    hardware.append(dict(name="Mıknatıslı çıtçıt", spec="18 mm, gizli", qty=1, note="Alt cep kapağı; cırt yerine"))
+    assumptions.append("v2: reflektör ve siyah biyeler yerine gövde rengi biye; tutma sapı, çekecek kuyrukları ve taban "
+                       "kaplaması vegan deri; kapakta gizli mıknatıs.")
+    data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
+    return signature.apply(data, "T", W, RB, D, lo, "shell", kind="backpack", base_trim=True, weight_g=1050,
+                           zips=3, H=H)

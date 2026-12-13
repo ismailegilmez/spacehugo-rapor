@@ -15,7 +15,7 @@
 <polyline points="372.00,442.00 372.00,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="422.00,392.00 417.00,392.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polygon points="62.00,107.00 362.00,107.00 362.00,99.00 62.00,99.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="212.00" y="104.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">fermuarlı cep ağzı 300 (iki yanında reflektör biye)</text>
+<text x="212.00" y="104.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">fermuarlı cep ağzı 300 (iki yanında ton sür ton biye)</text>
 <polygon points="82.00,402.00 342.00,402.00 342.00,252.00 82.00,252.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="212.00" y="328.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt cep</text>
 <polyline points="77.00,237.00 347.00,237.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>

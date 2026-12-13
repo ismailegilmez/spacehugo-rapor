@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 514.0 384.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,382.00 512.00,382.00 512.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,372.00 502.00,372.00 502.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="12.00,42.00 502.00,42.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="16.00" y="40.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">büzgü kanalı</text>
+<polygon points="217.00,192.00 297.00,192.00 297.00,172.00 217.00,172.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="257.00" y="183.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">logo baskı</text>
+<polyline points="282.00,300.00 282.00,84.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="282.00,300.00 284.06,294.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="282.00,300.00 279.94,294.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="282.00,84.00 279.94,89.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="282.00,84.00 284.06,89.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="247.00" y="182.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit · A24</text>
+<text x="247.00" y="187.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Toz torbası</text>
+<text x="247.00" y="193.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Pamuk kanvas × 2</text>
+<text x="247.00" y="199.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="247.00" y="204.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üstte 30 mm büzgü kanalı, doğal pamuk kordon; logo baskısı ön yüzün ortasına</text>
+</svg>

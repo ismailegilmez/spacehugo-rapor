@@ -12,13 +12,28 @@
 <polyline points="574.83,2.00 574.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="637.66,162.00 637.66,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="637.66,2.00 637.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="284.83" cy="122.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="281.83,122.00 287.83,122.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="284.83,125.00 284.83,119.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="284.83" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="281.83,42.00 287.83,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="284.83,45.00 284.83,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="544.83" cy="122.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="541.83,122.00 547.83,122.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="544.83,125.00 544.83,119.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="544.83" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="541.83,42.00 547.83,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="544.83,45.00 544.83,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
 <polygon points="24.00,152.00 184.00,152.00 184.00,12.00 24.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="104.00" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
 <polygon points="645.66,152.00 805.66,152.00 805.66,12.00 645.66,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="725.66" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<polygon points="162.00,152.00 667.66,152.00 667.66,12.00 162.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="414.83" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">taban deri kaplaması</text>
 <text x="102.00" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
 <text x="414.83" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
 <text x="727.66" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="414.83" y="27.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">4 metal ayak (Ø12)</text>
 <polyline points="264.83,104.00 564.83,104.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="264.83,104.00 270.47,106.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="264.83,104.00 270.47,101.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>

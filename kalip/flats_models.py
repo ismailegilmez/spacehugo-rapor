@@ -42,10 +42,10 @@ def orbit_flats(lux=False):
     s.dim((sx, sy + H + 12), (sx + D, sy + H + 12), f"{D}", 10)
     s.dim((sx + D + 30, sy + H - HZ), (sx + D + 30, sy + H), f"{HZ}", 0, vertical=True)
     s.call(6, (sx + D / 2, sy + 40), (sx + D + 25, sy + 20))
-    calls = [(1, "Cep kapağı, yan ve alt kenar biyeli, altında cırt"), (2, "Ön cep (kendinden astarlı)"),
-             (3, "Saplar" + (" (suni deri, içi kordon)" if lux else " (25 mm kolon)")),
+    calls = [(1, "Cep kapağı, yan ve alt kenarı gövde rengi biyeli, altında gizli mıknatıs"), (2, "Ön cep (kendinden astarlı)"),
+             (3, "Saplar" + (" (vegan deri, içi kordon)" if lux else " (kolon, tutma yerinde vegan deri sargı)")),
              (4, "D halka, alt körüğün yüzünde birleşim dikişinin 15 mm altında; omuz askısı kancalı"),
-             (5, "Marka etiketi"), (6, "#5 fermuar, iki sürgü, üstten yanlara iner")]
+             (5, "Marka etiketi"), (6, "#5 YKK metal fermuar, açık altın, iki sürgü, üstten yanlara iner")]
     return [f.svg(), s.svg()], calls
 
 
@@ -65,14 +65,13 @@ def luna_flats(lux=False):
     f.zip_line(edge_from(fx + 5, fy + 5, PW - 10, PH - 5, PRT - 3, luna.PHZ))
     f.zip_line([(fx + (PW - 180) / 2, fy + PH - 110), (fx + (PW + 180) / 2, fy + PH - 110)], width=3)
     patch(f, fx + PW - 70, fy + PH - 40)
-    f.rrect(x + W + 2, y + H - HZ - 92, 10, 14, 2, 2, width=0.8)
     f.dim((x, y + H + 12), (x + W, y + H + 12), f"{W}", 6)
     f.dim((x + W + 60, y), (x + W + 60, y + H), f"{H}", 0, vertical=True)
     f.call(1, (x + W / 2, y + 6), (x + W / 2 + 90, y - 30))
     f.call(2, (fx + PW / 2, fy + 4), (x - 40, fy - 10))
     f.call(3, (fx + PW / 2, fy + PH - 110), (x - 40, fy + PH - 100))
     f.call(4, (x - 14, y + H - 120), (x - 45, y + H - 60))
-    f.call(5, (x + W + 7, y + H - HZ - 85), (x + W + 40, y + H - HZ - 120))
+    f.call(5, (x + W, y + H - HZ - 40), (x + W + 40, y + H - HZ - 80))
     f.call(6, (fx + PW - 50, fy + PH - 30), (fx + PW - 20, y + H + 40))
     s = View("Yandan", DM + DP + 90, H + 120)
     sx, sy = 40, 110
@@ -95,8 +94,8 @@ def luna_flats(lux=False):
     calls = [(1, "Ana fermuar, ön panel ile üst körük arasında, kordonlu biyeli; ön kapak gibi öne açılır"),
              (2, "Ön bölme: 70 mm derin, fermuarı üstten yanlara iner; içinde 2 termal biberon cebi + telefon"),
              (3, "Ön yüzde 180 mm fermuarlı cep"), (4, "Yan cepler (lastikli ağız)"),
-             (5, "USB yuvası ve Ø8 kulaklık geçişi (sağ körük)"), (6, "Marka etiketi"),
-             (7, "Ana körük 90 mm + ön bölme 70 mm = 160 mm"), (8, "3D hava filesi bandı"),
+             (5, "Gizli kablo çıkışı (Ø10, sağ körük); içte powerbank cebi; dışta USB yuvası yok"), (6, "Marka etiketi"),
+             (7, "Ana körük 100 mm + ön bölme 70 mm = 170 mm"), (8, "3D hava filesi bandı"),
              (9, "Bavul kolu geçişi"), (10, "Dolgulu askılar, üstte klips toka (sökülebilir), altta ayar tokası")]
     return [f.svg(), s.svg(), b.svg()], calls
 
@@ -133,7 +132,7 @@ def nova_flats():
     s.dim((sx, sy + H + 12), (sx + D, sy + H + 12), f"{D}", 6)
     s.call(6, (sx + 3, sy + 100), (sx - 25, sy + 80))
     calls = [(1, "Ana fermuar #8, ön panel ile körük arasında, tabandan 60 mm'ye kadar iner: tam açılır"),
-             (2, "Ön cep 230 × 300 × 30 mm, fermuarı üstten yanlara"), (3, "Kolon saplar ve çıtçıtlı suni deri tutamak"),
+             (2, "Ön cep 230 × 300 × 30 mm, fermuarı üstten yanlara"), (3, "Dolgulu konyak vegan deri saplar ve çıtçıtlı deri tutamak"),
              (4, "Yan biberon cepleri"), (5, "D halkalar (omuz askısı için), tabandan 330 mm"),
              (6, "Fermuar körüğün ön kenarında")]
     return [f.svg(), s.svg()], calls
@@ -174,7 +173,7 @@ def vega_flats():
     t.rrect(400, 230, 270, 190 * 0.9, 0, 20)
     t.zip_line([(410, 238), (660, 238)], width=3)
     t.text(535, 410, "Kirli çantası 270 × 190", 10)
-    calls = [(1, "Ön cep fermuarı, metal dişli, altın"), (2, "Suni deri püskül çekecek"), (3, "Yan cepler"),
+    calls = [(1, "Ön cep fermuarı, YKK metal diş, açık altın"), (2, "İnce vegan deri çekecek kuyruğu, gravürlü açık altın uç (püskül yok)"), (3, "Yan cepler"),
              (4, "Kabartma logo"), (5, "Ana fermuar körüğün ortasında, yanlarda tabandan 230 mm'ye iner")]
     return [f.svg(), s.svg(), t.svg()], calls
 
@@ -214,10 +213,10 @@ def atlas_flats():
         strap_back(b, bx + cx - 32, by + 50, 65, 420 * 0.75)
     b.call(5, (bx + 15, by + H - 219), (bx - 25, by + H - 240))
     b.call(6, (bx + W / 2, by + 8), (bx + W / 2 + 80, by - 15))
-    calls = [(1, "Üst cep: 300 mm #5 fermuar, iki yanında reflektör biye"),
-             (2, "Alt cep ve biyeli kapak (cırtlı)"), (3, "Yan biberon cepleri, ağzı biyeli; biri termal"),
+    calls = [(1, "Üst cep: 300 mm #5 YKK metal fermuar, iki yanında ton sür ton biye"),
+             (2, "Alt cep ve gövde rengi biyeli kapak (gizli mıknatıslı)"), (3, "Yan biberon cepleri, ağzı biyeli; biri termal"),
              (4, "Ana fermuar #8, körüğün ortasında; içeride 15,6 inç dolgulu laptop bölmesi + cırtlı kayış"),
-             (5, "Sırt kolonu bandı"), (6, "Dolgulu tutma sapı; altında dolgulu askılar")]
+             (5, "Sırt vegan deri bandı ve valiz geçişi"), (6, "Dolgulu tutma sapı; altında dolgulu askılar")]
     return [f.svg(), s.svg(), b.svg()], calls
 
 

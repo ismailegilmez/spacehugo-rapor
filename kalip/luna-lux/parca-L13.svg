@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74.0 404.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74.0 434.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="32.00,402.00 42.00,402.00 45.14,401.84 48.24,401.34 51.27,400.53 54.20,399.41 57.00,397.98 59.63,396.27 62.07,394.29 64.29,392.07 66.27,389.63 67.98,387.00 69.41,384.20 70.53,381.27 71.34,378.24 71.84,375.14 72.00,372.00 72.00,12.00 71.51,8.91 70.09,6.12 67.88,3.91 65.09,2.49 62.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,372.00 2.16,375.14 2.66,378.24 3.47,381.27 4.59,384.20 6.02,387.00 7.73,389.63 9.71,392.07 11.93,394.29 14.37,396.27 17.00,397.98 19.80,399.41 22.73,400.53 25.76,401.34 28.86,401.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="37.00,322.00 37.00,82.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="37.00,322.00 39.06,316.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="37.00,322.00 34.94,316.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="37.00,82.00 34.94,87.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="37.00,82.00 39.06,87.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="37.00" y="199.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L13</text>
-<text x="37.00" y="203.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Askı dolgusu</text>
-<text x="37.00" y="207.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">EVA 8 mm×2</text>
+<polygon points="32.00,432.00 42.00,432.00 45.14,431.84 48.24,431.34 51.27,430.53 54.20,429.41 57.00,427.98 59.63,426.27 62.07,424.29 64.29,422.07 66.27,419.63 67.98,417.00 69.41,414.20 70.53,411.27 71.34,408.24 71.84,405.14 72.00,402.00 72.00,12.00 71.51,8.91 70.09,6.12 67.88,3.91 65.09,2.49 62.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,402.00 2.16,405.14 2.66,408.24 3.47,411.27 4.59,414.20 6.02,417.00 7.73,419.63 9.71,422.07 11.93,424.29 14.37,426.27 17.00,427.98 19.80,429.41 22.73,430.53 25.76,431.34 28.86,431.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="37.00,346.00 37.00,88.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,346.00 39.06,340.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,346.00 34.94,340.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,88.00 34.94,93.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="37.00,88.00 39.06,93.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="37.00" y="214.00" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L13</text>
+<text x="37.00" y="218.05" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Askı dolgusu</text>
+<text x="37.00" y="222.10" font-size="3.0" fill="rgb(0,0,0)" text-anchor="middle">EVA 8 mm×2</text>
 </svg>

@@ -14,22 +14,22 @@ import render                     # noqa: E402
 from materials import M           # noqa: E402
 import orbit, luna, nova, vega, atlas   # noqa: E402
 
-VERSION = "1.0"
+VERSION = "2.0"
 MODELS = [
-    dict(id="luna-lux", name="Luna Lux", old="Bosphore Elegante", type="Bebek bakım sırt çantası", size="350 × 300 × 160",
-         colours="altın, bakır, pudra, siyah", build=lambda: luna.build(lux=True)),
-    dict(id="luna", name="Luna", old="Bosphore", type="Bebek bakım sırt çantası", size="350 × 300 × 160",
-         colours="siyah, lacivert, gri melanj, taş bej, bordo", build=lambda: luna.build(lux=False)),
-    dict(id="nova", name="Nova", old="Belem", type="Bebek bakım sırt çantası (tam açılır)", size="420 × 280 × 150",
-         colours="gri-mavi, siyah, kahverengi, antrasit", build=nova.build),
+    dict(id="luna-lux", name="Luna Lux", old="Bosphore Elegante", type="Bebek bakım sırt çantası", size="400 × 300 × 170",
+         colours="kum, kakao, siyah, gül kurusu", build=lambda: luna.build(lux=True)),
+    dict(id="luna", name="Luna", old="Bosphore", type="Bebek bakım sırt çantası", size="400 × 300 × 170",
+         colours="siyah, gece mavisi, adaçayı, kum", build=lambda: luna.build(lux=False)),
+    dict(id="nova", name="Nova", old="Belem", type="Bebek bakım sırt çantası (tam açılır)", size="420 × 300 × 160",
+         colours="adaçayı, gece mavisi, siyah, kum", build=nova.build),
     dict(id="vega", name="Vega", old="Mazarine", type="Bebek bakım sırt çantası + set", size="420 × 300 × 170",
-         colours="taba, krem, siyah, çikolata", build=vega.build),
+         colours="konyak, krem, siyah, kakao", build=vega.build),
     dict(id="orbit", name="Orbit", old="Chef in the Bag", type="Termal yemek çantası", size="210 × 290 × 140",
-         colours="8 renk", build=lambda: orbit.build(lux=False)),
+         colours="gül kurusu, adaçayı, kum, gece mavisi", build=lambda: orbit.build(lux=False)),
     dict(id="orbit-lux", name="Orbit Lux", old="Chef in the Bag Elegante", type="Termal yemek çantası",
-         size="210 × 290 × 140", colours="pudra, taba, kahverengi, siyah", build=lambda: orbit.build(lux=True)),
+         size="210 × 290 × 140", colours="krem, konyak, kakao, siyah", build=lambda: orbit.build(lux=True)),
     dict(id="atlas", name="Atlas", old="Po'Bag", type="Laptop sırt çantası", size="420 × 400 × 140",
-         colours="5 renk", build=atlas.build),
+         colours="gece mavisi, siyah, kum, adaçayı", build=atlas.build),
 ]
 
 MARKER_EFF = 0.80      # marker efficiency (unsourced planning value, see techpack-bags.md section 5)

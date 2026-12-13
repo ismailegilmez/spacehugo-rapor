@@ -2,6 +2,7 @@
 catalogue 14 x 29 x 21 cm for Orbit Lux). Construction from the listing photos: front and back panels
 with rounded top corners, a split zip gusset over the top and down the sides, a lower gusset, a patch
 pocket with a bound flap, two handles, D-rings at the side joints and a detachable shoulder strap."""
+import signature
 from parts import (SA, Seams, boxed_body, self_lined_pocket, bound_flap, flat_piece, binding_length, zipper)
 
 W, H, D = 290, 210, 140
@@ -51,16 +52,17 @@ def build(lux=False):
 
     handle_len = 420
     strips = [
-        dict(name="Sap", material=("Suni deri şerit 50 mm, içine Ø8 mm PE kordon" if lux else "Kolon 25 mm, siyah"),
+        dict(name="Sap", material=("Vegan deri şerit 50 mm, içine Ø8 mm PE kordon" if lux
+                       else "Kolon 25 mm gövde rengi, tutma yerinde vegan deri sargı 100 mm"),
              size=(f"50 × {handle_len} mm" if lux else f"25 × {handle_len} mm"), qty=2,
              note="Uçları 30 mm panelin üst kenarına girer; sap boşluğu ~125 mm" + (
-                 "; suni deri kordon üstüne sarılıp alttan dikilir" if lux else "")),
+                 "; vegan deri kordon üstüne sarılıp alttan dikilir" if lux else "")),
         dict(name="D halka kulağı", material="Kolon 25 mm" if not lux else "Kolon 38 mm",
              size="25 × 70 mm" if not lux else "38 × 80 mm", qty=2,
              note="Halkadan geçip ikiye katlanır; alt körüğün yüzüne, birleşim dikişinin 15 mm altına kutu-çarpı dikişle"),
-        dict(name="Omuz askısı", material="Kolon 25 mm, siyah" if not lux else "Kolon 38 mm, zeytin yeşili",
+        dict(name="Omuz askısı", material="Kolon 25 mm, gövde rengi" if not lux else "Vegan deri, iki kat, kenarları boyalı (bitmiş 30 mm)",
              size="25 × 1300 mm" if not lux else "38 × 1300 mm", qty=1, note="Ayarlanabilir 700–1250 mm"),
-        dict(name="Kapak biyesi", material="Biye 20 mm (bitmiş 10 mm), siyah" if not lux else "Biye 20 mm, zeytin yeşili",
+        dict(name="Kapak biyesi", material="Biye 20 mm (bitmiş 10 mm), gövde rengi (ton sür ton)",
              size=f"20 × {binding_length(flap.outline.length({'left', 'bl', 'bottom', 'br', 'right'})):.0f} mm",
              qty=1, note="Kapağın yan ve alt kenarı"),
         dict(name="İç dikiş biyesi", material="Biye 20 mm, astar rengine yakın",
@@ -68,17 +70,17 @@ def build(lux=False):
              note="Ön/arka panel ve körük birleşim dikiş payları içeride biye ile kapanır"),
     ]
     if lux:
-        strips.append(dict(name="Sap birleşim kuşağı", material="Suni deri, kahverengi", size="20 × 70 mm", qty=1,
+        strips.append(dict(name="Sap birleşim kuşağı", material="Vegan deri, gövde rengi", size="20 × 70 mm", qty=1,
                            note="İki sapı üstte bir arada tutar (fotoğraftaki deri halka)"))
-    hw = "altın" if lux else "nikel"
+    hw = "açık altın (mat)"
     hardware = [
         dict(name="Fermuar", spec=f"#5 spiral, sürekli, {zipper(info['zip_seam']):.0f} mm, 2 sürgü (kafa kafaya)",
              qty=1, note=f"Fermuarlı dikiş {info['zip_seam']:.0f} mm + 40 mm"),
         dict(name="D halka", spec=f"{'38' if lux else '25'} mm metal, {hw}", qty=2, note="Yan birleşimlerde"),
         dict(name="Fırdöndü kanca", spec=f"{'38' if lux else '25'} mm metal, {hw}", qty=2, note="Omuz askısının uçları"),
         dict(name="Tokalı ayar (slider)", spec=f"{'38' if lux else '25'} mm, {hw}", qty=1, note="Omuz askısı"),
-        dict(name="Cırt bant", spec="25 × 30 mm, erkek + dişi", qty=1, note="Kapak altı ve cep önü"),
-        dict(name="Marka etiketi", spec="Spacehugo dokuma/suni deri etiket 45 × 22 mm", qty=1, note="Cep sağ alt"),
+        dict(name="Mıknatıslı çıtçıt", spec="18 mm, gizli (kumaş içine)", qty=1, note="Kapak altı ve cep önü; cırt yerine"),
+        dict(name="Marka etiketi", spec="Spacehugo vegan deri etiket, renksiz kabartma, 45 × 22 mm", qty=1, note="Cep sağ alt"),
         dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe", qty=1, note="Alt körük iç dikişi"),
     ]
     pom = [
@@ -97,7 +99,7 @@ def build(lux=False):
         "ters yüzleri birbirine gelecek şekilde kenardan 5 mm teyelleyin; bundan sonra iki kat tek parça gibi dikilir.",
         "Ön cep: cep parçasını katlama çizgisinden katlayın, ağız kenarını 6 mm'den çıkın. Cırt bandın dişi tarafını "
         "cep önüne dikin. Cebi ön paneldeki işarete yerleştirip yan ve alt kenarından 3 mm'den dikin.",
-        "Kapak: iki katı ters ters üst üste koyun, cırtın erkek tarafını alt kata dikin. Yan ve alt kenarlara 20 mm "
+        "Kapak: iki katı ters ters üst üste koyun, mıknatısın bir yarısını alt kata gizli yerleştirin. Yan ve alt kenarlara 20 mm "
         "biye çekin. Kapağı ön paneldeki çizgiye ters çevirip dikin, aşağı katlayıp 6 mm'den çıkın.",
         "Marka etiketini cebin sağ alt köşesine dört kenardan dikin.",
         "Saplar: sap uçlarını ön ve arka panelin üst kenarındaki işaretlere 30 mm içeri girecek şekilde teyelleyin "
@@ -123,6 +125,9 @@ def build(lux=False):
         "Termal astar: folyolu EPE 5 mm. Eski ürünün astar kalınlığı bilinmiyor.",
         "İç dikiş paylarını biye ile kapatma yöntemi seçildi (termal çantalarda yaygın); atölye ayrı astar torbası "
         "da önerebilir, kalıp değişmez.",
-    ] + (["Sap yapısı (suni deri + kordon) ve 38 mm kolon fotoğraftan tahmin."] if lux else [])
-    return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
+    ] + (["Sap yapısı (vegan deri + kordon) ve 38 mm kolon fotoğraftan tahmin."] if lux else [])
+    assumptions.append("v2: siyah/zeytin biye yerine gövde rengi biye, cırt yerine gizli mıknatıs, açık altın donanım; "
+                       "Orbit renkleri 8 canlı renkten 4 sakin renge indirildi.")
+    data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
+    return signature.apply(data, "A", W, RB, D, lo, shell, kind="lunch", weight_g=420 if lux else 330, zips=2, H=H)

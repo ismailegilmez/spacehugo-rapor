@@ -1,36 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546.7 114.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 586.7 124.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,112.00 544.74,112.00 544.74,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,102.00 534.74,102.00 534.74,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="72.00,112.00 72.00,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="72.00,2.00 72.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="213.37,112.00 213.37,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="213.37,2.00 213.37,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="273.37,112.00 273.37,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="273.37,2.00 273.37,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="333.37,112.00 333.37,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="333.37,2.00 333.37,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="474.74,112.00 474.74,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="474.74,2.00 474.74,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<circle cx="72.00" cy="57.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
-<polyline points="69.00,57.00 75.00,57.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
-<polyline points="72.00,60.00 72.00,54.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
-<polygon points="32.00,63.00 57.00,63.00 57.00,51.00 32.00,51.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="44.50" y="58.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">USB yuvası (modüle göre)</text>
-<text x="273.37" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
-<text x="273.37" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
-<text x="42.00" y="58.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<text x="504.74" y="58.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<text x="72.00" y="70.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">kulaklık Ø8</text>
-<polyline points="123.37,79.00 423.37,79.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="123.37,79.00 129.01,81.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="123.37,79.00 129.01,76.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="423.37,79.00 417.74,76.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="423.37,79.00 417.74,81.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="273.37" y="44.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna · L3</text>
-<text x="273.37" y="49.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Üst körük (ana fermuar ön kenarda)</text>
-<text x="273.37" y="55.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
-<text x="273.37" y="61.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="273.37" y="66.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="273.37" y="72.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar dikilir, ön panel fermuarın öbür tarafına</text>
+<polygon points="2.00,122.00 584.74,122.00 584.74,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,112.00 574.74,112.00 574.74,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="92.00,122.00 92.00,117.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="92.00,2.00 92.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="233.37,122.00 233.37,117.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="233.37,2.00 233.37,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="293.37,122.00 293.37,117.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="293.37,2.00 293.37,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="353.37,122.00 353.37,117.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="353.37,2.00 353.37,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="494.74,122.00 494.74,117.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="494.74,2.00 494.74,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="52.00" cy="62.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="49.00,62.00 55.00,62.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="52.00,65.00 52.00,59.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<text x="293.37" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
+<text x="293.37" y="105.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
+<text x="52.00" y="63.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="534.74" y="63.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<text x="52.00" y="75.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">kablo çıkışı Ø10</text>
+<polyline points="143.37,84.00 443.37,84.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="143.37,84.00 149.01,86.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="143.37,84.00 149.01,81.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="443.37,84.00 437.74,81.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="443.37,84.00 437.74,86.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="293.37" y="49.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna · L3</text>
+<text x="293.37" y="54.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Üst körük (ana fermuar ön kenarda)</text>
+<text x="293.37" y="60.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="293.37" y="66.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="293.37" y="71.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="293.37" y="77.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ön kenara fermuar dikilir, ön panel fermuarın öbür tarafına</text>
 </svg>

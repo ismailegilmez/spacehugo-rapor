@@ -1,26 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398.2 174.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418.2 184.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,172.00 396.25,172.00 396.25,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,162.00 386.25,162.00 386.25,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="42.00,172.00 42.00,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="2.00,182.00 416.25,182.00 416.25,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,172.00 406.25,172.00 406.25,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="42.00,182.00 42.00,177.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="42.00,2.00 42.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="89.12,172.00 89.12,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="89.12,182.00 89.12,177.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="89.12,2.00 89.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="199.12,172.00 199.12,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="199.12,2.00 199.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="309.12,172.00 309.12,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="309.12,2.00 309.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="356.25,172.00 356.25,167.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="356.25,2.00 356.25,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<text x="199.12" y="100.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
-<polyline points="86.85,109.00 311.40,109.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="86.85,109.00 92.49,111.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="86.85,109.00 92.49,106.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="311.40,109.00 305.76,106.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="311.40,109.00 305.76,111.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="199.12" y="77.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N4</text>
-<text x="199.12" y="82.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
-<text x="199.12" y="88.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
-<text x="199.12" y="94.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="199.12" y="99.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polyline points="209.12,182.00 209.12,177.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="209.12,2.00 209.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="329.12,182.00 329.12,177.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="329.12,2.00 329.12,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="376.25,182.00 376.25,177.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="376.25,2.00 376.25,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="119.12" cy="142.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="116.12,142.00 122.12,142.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="119.12,145.00 119.12,139.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="119.12" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="116.12,42.00 122.12,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="119.12,45.00 119.12,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="299.12" cy="142.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="296.12,142.00 302.12,142.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="299.12,145.00 299.12,139.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="299.12" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="296.12,42.00 302.12,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="299.12,45.00 299.12,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polygon points="12.00,172.00 406.25,172.00 406.25,12.00 12.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="209.12" y="93.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">taban deri kaplaması</text>
+<text x="209.12" y="105.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
+<text x="209.12" y="27.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">4 metal ayak (Ø12)</text>
+<polyline points="90.85,114.00 327.40,114.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="90.85,114.00 96.49,116.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="90.85,114.00 96.49,111.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="327.40,114.00 321.76,111.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="327.40,114.00 321.76,116.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="209.12" y="82.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N4</text>
+<text x="209.12" y="87.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
+<text x="209.12" y="93.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="209.12" y="99.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="209.12" y="104.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
 </svg>

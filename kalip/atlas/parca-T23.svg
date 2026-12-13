@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584.0 324.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="32.00,322.00 552.00,322.00 555.14,321.84 558.24,321.34 561.27,320.53 564.20,319.41 567.00,317.98 569.63,316.27 572.07,314.29 574.29,312.07 576.27,309.63 577.98,307.00 579.41,304.20 580.53,301.27 581.34,298.24 581.84,295.14 582.00,292.00 582.00,32.00 581.84,28.86 581.34,25.76 580.53,22.73 579.41,19.80 577.98,17.00 576.27,14.37 574.29,11.93 572.07,9.71 569.63,7.73 567.00,6.02 564.20,4.59 561.27,3.47 558.24,2.66 555.14,2.16 552.00,2.00 32.00,2.00 28.86,2.16 25.76,2.66 22.73,3.47 19.80,4.59 17.00,6.02 14.37,7.73 11.93,9.71 9.71,11.93 7.73,14.37 6.02,17.00 4.59,19.80 3.47,22.73 2.66,25.76 2.16,28.86 2.00,32.00 2.00,292.00 2.16,295.14 2.66,298.24 3.47,301.27 4.59,304.20 6.02,307.00 7.73,309.63 9.71,312.07 11.93,314.29 14.37,316.27 17.00,317.98 19.80,319.41 22.73,320.53 25.76,321.34 28.86,321.84" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="317.00,258.00 317.00,66.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="317.00,258.00 319.06,252.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="317.00,258.00 314.94,252.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="317.00,66.00 314.94,71.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="317.00,66.00 319.06,71.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="282.00" y="152.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Atlas · T23</text>
+<text x="282.00" y="157.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt açma pedi dolgusu</text>
+<text x="282.00" y="163.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm × 1</text>
+<text x="282.00" y="169.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="282.00" y="174.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ped − 10 mm her kenardan; hafızalı köpük</text>
+</svg>

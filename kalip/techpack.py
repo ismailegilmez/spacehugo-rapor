@@ -53,7 +53,7 @@ STITCH = [
     ("Fermuar dikişi", "Tex 80 polyester", "3–4 mm", "Nm 100"),
     ("Astar", "Tex 60 polyester (etiket no 50)", "3 mm", "Nm 90"),
     ("Sap, askı, D halka bağlantıları", "Tex 80 bağlı naylon (Nylbond)", "3–4 mm + punteriz", "Nm 110"),
-    ("Suni deri görünür çıkma dikişi", "Tex 80 polyester, renge uygun", "3–3,5 mm", "Deri iğnesi Nm 100 (öneri)"),
+    ("Vegan deri görünür çıkma dikişi", "Tex 80 polyester, renge uygun", "3–3,5 mm", "Deri iğnesi Nm 100 (öneri)"),
 ]
 QC = [
     ("Örnekleme", "AQL 2,5 büyük kusur / 4,0 küçük kusur; kritik kusur kabul edilmez (ISO 2859-1)"),
@@ -62,7 +62,12 @@ QC = [
     ("Fermuar", "Çekecek bağlantısı 200 N, yanal 250 N (KS 2660/EAS 223); 500 açma-kapama (tedarikçi kuralı)"),
     ("Sürtme haslığı", "Kuru 3–4, yaş 4 (KS 2660)"),
     ("Su geçirmezlik", "Dış kumaş en az 150 cm su sütunu (ISO 811, KS 2660)"),
-    ("Kimyasal", "Ftalatlar < %0,1 (REACH); tedarikçiden test raporu istenir"),
+    ("Kimyasal", "REACH uyumu; azo boyar madde, ftalat (< %0,1), formaldehit, ağır metal ve DMF testleri; "
+                 "her malzeme partisi için tedarikçi test raporu istenir"),
+    ("Vegan deri dayanımı", "Soyulma ve çatlama: 20.000 çevrim esneme (öneri; tedarikçi test raporu); kenar boyası "
+                            "çatlamamalı"),
+    ("Metal donanım", "Kaplama aşınması ve nikel salımı testi; açık altın tonu partiden partiye aynı (renk numunesi "
+                      "onaylı)"),
     ("Ölçü", "Ölçü tablosundaki toleranslar; çelik cetvelle, düz zeminde, kırışık açılarak"),
 ]
 FOOD = ("Gıda teması (Orbit, Orbit Lux ve termal cepler)", "Gıdaya değen astar için AB 10/2011 ve Türk Gıda Kodeksi "
@@ -107,7 +112,7 @@ def techpack(meta, d):
     W, H = d["sheet"]
     page = f"""<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Spacehugo · {e(meta['name'])} · Teknik föy</title>
+<title>Spacehugo · {e(meta['name'])} · Teknik föy v2</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>{CSS}</style></head><body><main>
 <nav class="top"><a href="../">← Bütün kalıplar</a><a href="../../">Ana rapor</a></nav>
@@ -121,6 +126,13 @@ def techpack(meta, d):
 kenarlarda ve dolgu/levha parçalarında dikiş payı yoktur, parça üstünde yazar). Kalıplar dikiş çizgisi üzerinden
 çizildi; birleşen her dikişin boyu yazılımla karşılaştırıldı (aşağıda). Fotoğrafta görünmeyen ayrıntılar öneridir ve
 ilk numunede kontrol edilir: listesi en sonda. Plotter kâğıdı {W / 10:.0f} × {H / 10:.0f} cm.</div>
+
+<div class="box"><b>Spacehugo imzası (v2, bütün modellerde).</b> Tek renk gövde; bütün metaller fırçalanmış açık
+altın (mat); YKK metal dişli fermuarlar ve "spacehugo" gravürlü çekecekler (deri kuyruklu); dışarıda kontrast
+biye yok, biyeler gövde renginde; deri detaylarda kenar boyası ve 3,5 mm ton sür ton çıkma dikişi; içte açık yulaf
+rengi silinebilir imza astar, iç dikiş payları astar renginde biyeyle temiz; tabanda 4 metal ayak; cırt yerine
+gizli mıknatıs; toz torbası ve hediye kutusuyla teslim. Gerekçeler: rakip ve lüks marka araştırması
+(research/premium).</div>
 
 <h2>1. Teknik çizim</h2>
 <div class="flats">{''.join(views)}</div>
@@ -161,7 +173,9 @@ rehberi, KS 2660:2023. "Etiket no" ile Tex arasındaki dönüşümü iplik tedar
 <ul><li>Marka etiketi: aksesuar listesindeki yerde; dört kenardan dikili.</li>
 <li>Bakım ve içerik etiketi: Türkçe; malzeme yüzdeleri, bakım sembolleri (elde ya da silerek temizleme önerilir), yasal üretici/ithalatçı bilgisi.</li>
 <li>Her renk için ayrı barkod (GS1); barkod etiketi poşet üstünde.</li>
-<li>İçine şekil kâğıdı, şeffaf poşet; {"toz torbası (Lux modeller)" if "lux" in mid or mid == "vega" else "koli başına adet atölye ile belirlenir"}.</li></ul>
+<li>İçine şekil kâğıdı (asitsiz ipek kâğıt).</li></ul>
+<h3>Spacehugo kutu açılışı</h3>
+<ul>{''.join(f"<li>{e(x)}</li>" for x in d.get("packaging", []))}</ul>
 
 <h2>10. Dikiş boyu kontrolü (yazılım)</h2>
 {section_table(['Birleşen dikişler', 'A (mm)', 'B (mm)', 'Sonuç'], seams)}

@@ -1,16 +1,19 @@
-"""Nova (ex-Belem): diaper backpack that opens fully, 420 H x 280 W x 150 D (catalogue "42x28x15").
+"""Nova (ex-Belem): diaper backpack that opens fully, 420 H x 300 W x 160 D.
+v2 premium (2026-12-14): 2 cm wider and 1 cm deeper than the 2022 catalogue (42x28x15) for ~20 L; recycled
+nylon twill with konyak vegan-leather handles, wrap, tabs and pulls; signature oat lining.
 Construction from the catalogue and listing photos: box body; the main zipper runs in the seam between
 the front panel and the gusset from 60 mm above the bottom on each side over the top ("tam açılır
 kapak"); a zip-around front pocket with rounded corners; open side bottle pockets; two webbing top
 handles joined by a leather-look grip; D-rings at the sides for a shoulder strap; backpack straps.
 Inside (catalogue): 8 pockets, one hidden zip pocket, one thermal pocket."""
+import signature
 from core import Piece, rect
 from parts import (SA, Seams, boxed_body, box_pocket, self_lined_pocket, flat_piece, foam, zipper)
 
-W, H, D = 280, 420, 150
+W, H, D = 300, 420, 160
 RT, RB, HZ = 40, 30, 60
 PW, PH, PR, PD, PHZ = 230, 300, 30, 30, 40       # front pocket face, depth, zip down to 40 mm
-PX, PY = 25, 40
+PX, PY = 35, 40
 
 
 def build():
@@ -68,17 +71,18 @@ def build():
     pieces += [back_foam, strap, strap_foam, board, organiser, hidden, thermal, slip, inner_bottle]
 
     strips = [
-        dict(name="Sap", material="Kolon 38 mm, siyah", size="38 × 380 mm", qty=2,
+        dict(name="Sap", material="Konyak vegan deri, iki kat + 6 mm EVA, kenarları boyalı (bitmiş 30 mm)",
+             size="70 × 380 mm", qty=2,
              note="Arka sap uçları 30 mm arka panel üst dikişine; ön sap uçları ön panelin yüzüne, fermuarın 35 mm altına"),
-        dict(name="Sap tutamağı", material="Suni deri, taba", size="110 × 80 mm", qty=1,
+        dict(name="Sap tutamağı", material="Konyak vegan deri, kenarları boyalı", size="110 × 80 mm", qty=1,
              note="İki sapı sarar, 2 çıtçıtla kapanır"),
-        dict(name="D halka kulağı", material="Suni deri, taba (ya da kolon 25 mm)", size="25 × 80 mm", qty=2,
+        dict(name="D halka kulağı", material="Konyak vegan deri, kenarları boyalı", size="25 × 80 mm", qty=2,
              note="Körüğün iki yanında"),
-        dict(name="Omuz askısı", material="Kolon 38 mm, siyah; uçlarda suni deri", size="38 × 1350 mm", qty=1,
+        dict(name="Omuz askısı", material="Kolon 38 mm, gövde rengi; uçlarda konyak vegan deri", size="38 × 1350 mm", qty=1,
              note="Ayarlanabilir 750–1300 mm"),
         dict(name="Askı ayar kolonu", material="Kolon 25 mm", size="25 × 450 mm", qty=2, note=""),
         dict(name="Alt bağlantı kolonu", material="Kolon 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
-        dict(name="Fermuar çekeceği", material="Suni deri, taba", size="12 × 60 mm", qty=5,
+        dict(name="Fermuar çekeceği", material="Vegan deri, taba", size="12 × 60 mm", qty=5,
              note="Her sürgüye bir (ana 2, ön cep 2, gizli cep 1)"),
         dict(name="Yan cep lastiği", material="Lastik 20 mm", size="20 × 80 mm", qty=2, note="0,6 × 130 mm"),
         dict(name="Organizer lastiği", material="Lastik 20 mm", size="20 × 325 mm", qty=1, note="0,9 × 360 mm"),
@@ -128,5 +132,9 @@ def build():
         "Ön cep 230 × 300 × 30 mm fotoğraf oranından; arka yüz ve askılar fotoğrafta net görünmüyor.",
         "8 iç cebin dağılımı katalogdaki sayıya göre önerildi; eski ürünün iç düzeni bilinmiyor.",
     ]
-    return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
+    assumptions.append("v2: gövde 42 × 30 × 16 cm (2022 kataloğu 42 × 28 × 15); saplar dokuma kolon yerine "
+                       "dolgulu konyak vegan deri.")
+    data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
+    return signature.apply(data, "N", W, RB, D, lo, "shell", kind="backpack", base_trim=True, weight_g=1000,
+                           zips=5, H=H)

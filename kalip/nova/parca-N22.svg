@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604.0 344.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="42.00,342.00 562.00,342.00 565.14,341.88 568.26,341.51 571.34,340.89 574.36,340.04 577.31,338.96 580.16,337.64 582.90,336.11 585.51,334.36 587.98,332.42 590.28,330.28 592.42,327.98 594.36,325.51 596.11,322.90 597.64,320.16 598.96,317.31 600.04,314.36 600.89,311.34 601.51,308.26 601.88,305.14 602.00,302.00 602.00,42.00 601.88,38.86 601.51,35.74 600.89,32.66 600.04,29.64 598.96,26.69 597.64,23.84 596.11,21.10 594.36,18.49 592.42,16.02 590.28,13.72 587.98,11.58 585.51,9.64 582.90,7.89 580.16,6.36 577.31,5.04 574.36,3.96 571.34,3.11 568.26,2.49 565.14,2.12 562.00,2.00 42.00,2.00 38.86,2.12 35.74,2.49 32.66,3.11 29.64,3.96 26.69,5.04 23.84,6.36 21.10,7.89 18.49,9.64 16.02,11.58 13.72,13.72 11.58,16.02 9.64,18.49 7.89,21.10 6.36,23.84 5.04,26.69 3.96,29.64 3.11,32.66 2.49,35.74 2.12,38.86 2.00,42.00 2.00,302.00 2.12,305.14 2.49,308.26 3.11,311.34 3.96,314.36 5.04,317.31 6.36,320.16 7.89,322.90 9.64,325.51 11.58,327.98 13.72,330.28 16.02,332.42 18.49,334.36 21.10,336.11 23.84,337.64 26.69,338.96 29.64,340.04 32.66,340.89 35.74,341.51 38.86,341.88" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="2.00,142.00 342.00,142.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="6.00" y="140.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama (dikiş)</text>
+<polyline points="2.00,-58.00 342.00,-58.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="6.00" y="-59.88" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama (dikiş)</text>
+<polyline points="327.00,274.00 327.00,70.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="327.00,274.00 329.06,268.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="327.00,274.00 324.94,268.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="327.00,70.00 324.94,75.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="327.00,70.00 329.06,75.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="292.00" y="159.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N22</text>
+<text x="292.00" y="164.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt açma pedi</text>
+<text x="292.00" y="170.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="292.00" y="176.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Su geçirmez kumaş × 1</text>
+<text x="292.00" y="181.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="292.00" y="187.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Kenarlar 25 mm biye (gövde rengi); üst yüz silinebilir TPU; dikiş payı yok</text>
+</svg>
