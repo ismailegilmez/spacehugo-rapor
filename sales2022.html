@@ -1,0 +1,105 @@
+<h2 id="satis2022">Ocak 2022 satış raporunun analizi</h2>
+<p>Kaynak: arkadaşınızın hazırladığı “SATIŞ RAPORU_Ocak.xlsx” (01–31.01.2022). Dosyada üç sayfa var:</p>
+<ul>
+<li><b>Ocak:</b> 684 satış satırı ve kâr hesabı.</li>
+<li><b>Trendyol:</b> 13 Trendyol faturası.</li>
+<li><b>Ismail:</b> “Ismail subat alacak 7.157 TL” notu, tarih 25.02.2022.</li>
+</ul>
+<p>Dosyada müşteri adı ya da adresi yok. Model adları bugünkü yeni adlarla eşleştirildi (Belem → Nova gibi).</p>
+
+<div class="box warn"><b>Raporun en önemli sorunu:</b> Raporda net kâr 71.157 TL görünüyor, ama bunun yaklaşık 50 bin TL'si çanta satışından gelmiyor. Satış listesinde 8 adet “Yemek bedeli” satırı (100 TL ile 24.424 TL arası, toplam 70.854 TL), bir “Cüzdan Yemek Bedeli” satırı (3.592 TL) ve 47 koli krema (Danica cuisine, 2.204 TL) var. Bu satırların toplamı 76.650 TL; brüt satışın %41'i. Yemek bedeli satırlarının maliyeti her seferinde satışın tam üçte biri yazılmış, yani gerçek bir alış değil, formülle verilmiş bir oran. Bunlar çanta işine ait değil.</div>
+
+<h3>Raporun kendi hesabı ve düzeltilmiş hali</h3>
+<div class="tbl"><table>
+<thead><tr><th>Kalem (TL)</th><th class="n">Rapordaki</th><th class="n">Yalnız çanta işi</th><th class="n">Çanta işi, KDV düşülmüş</th></tr></thead>
+<tbody>
+<tr><td>Brüt satış</td><td class="n">185.886</td><td class="n">113.993</td><td class="n">96.604</td></tr>
+<tr><td>Ürün maliyeti</td><td class="n">81.108</td><td class="n">58.494</td><td class="n">58.494</td></tr>
+<tr><td>Brüt kâr</td><td class="n">104.778</td><td class="n">55.499</td><td class="n">38.110</td></tr>
+<tr><td>Trendyol komisyon, kargo, reklam</td><td class="n">16.580</td><td class="n">16.580</td><td class="n">14.051</td></tr>
+<tr><td>Site desteği</td><td class="n">3.250</td><td class="n">3.250</td><td class="n">3.250</td></tr>
+<tr><td>Facebook reklamları</td><td class="n">4.268</td><td class="n">4.268</td><td class="n">4.268</td></tr>
+<tr><td>Google reklamları</td><td class="n">3.750</td><td class="n">3.750</td><td class="n">3.750</td></tr>
+<tr><td>Bir personel + SGK</td><td class="n">5.773</td><td class="n">5.773</td><td class="n">5.773</td></tr>
+<tr class="tot"><td>Net kâr</td><td class="n">71.157</td><td class="n">21.878</td><td class="n">~7.000</td></tr>
+<tr><td>Net kâr / satış</td><td class="n">%38</td><td class="n">%19</td><td class="n">~%7</td></tr>
+</tbody></table></div>
+<p class="note">Sütunların hesabı:</p>
+<ul class="note">
+<li><b>Yalnız çanta işi:</b> çantalar, diğer anne-bebek ürünleri ve ücret satırları (hizmet bedeli, kapıda ödeme, vade farkı). Yemek, cüzdan yemek ve krema satırları çıkarıldı.</li>
+<li><b>KDV düşülmüş:</b> Satış fiyatları KDV dahil. 2022'de çantada KDV %18'di (genel oran Temmuz 2023'te %20'ye çıktı). Satıştan ve Trendyol faturalarından KDV ayrıldı.</li>
+<li>Ürün maliyetinin KDV dahil mi hariç mi olduğu dosyadan anlaşılmıyor. İsa faturalı çalışıyor idiyse indirilecek KDV kâra ~10 bin TL ekler. Bu durumda gerçek kâr 7 ile 17 bin TL arasında olur.</li>
+<li>Hesapta olmayanlar: ambalaj, iade, kira, sizin emeğiniz ve gelir vergisi.</li>
+</ul>
+
+<h3>Modele göre satışlar (yeni adlarla)</h3>
+<div class="tbl"><table>
+<thead><tr><th>Model (eski ad)</th><th class="n">Adet</th><th class="n">Ciro (KDV dahil)</th><th class="n">Ort. fiyat</th><th class="n">Alış maliyeti</th><th class="n">Adet başı brüt kâr (KDV hariç)</th><th class="n">Marj</th></tr></thead>
+<tbody>
+<tr><td>Orbit (Chef in the Bag)</td><td class="n">211</td><td class="n">25.914</td><td class="n">123</td><td class="n">50</td><td class="n">54</td><td class="n">%52</td></tr>
+<tr><td>Orbit Lux (Chef in the Bag Elegante)</td><td class="n">120</td><td class="n">16.010</td><td class="n">133</td><td class="n">50</td><td class="n">63</td><td class="n">%56</td></tr>
+<tr><td>Nova (Belem)</td><td class="n">102</td><td class="n">23.559</td><td class="n">231</td><td class="n">125</td><td class="n">71</td><td class="n">%36</td></tr>
+<tr><td>Luna Lux (Bosphore Elegante)</td><td class="n">91</td><td class="n">21.264</td><td class="n">234</td><td class="n">135</td><td class="n">63</td><td class="n">%32</td></tr>
+<tr><td>Luna (Bosphore)</td><td class="n">68</td><td class="n">14.745</td><td class="n">217</td><td class="n">134</td><td class="n">49</td><td class="n">%27</td></tr>
+<tr><td>“Poadas Bebek Bakım Çantası Siyah” (model belirsiz)</td><td class="n">13</td><td class="n">2.891</td><td class="n">222</td><td class="n">125</td><td class="n">63</td><td class="n">%34</td></tr>
+<tr><td>Vega (Mazarine)</td><td class="n">13</td><td class="n">3.760</td><td class="n">289</td><td class="n">150</td><td class="n">95</td><td class="n">%39</td></tr>
+<tr><td>Atlas (Po'Bag)</td><td class="n">9</td><td class="n">1.524</td><td class="n">169</td><td class="n">90</td><td class="n">54</td><td class="n">%37</td></tr>
+<tr><td>Dian bebek bakım çantası</td><td class="n">1</td><td class="n">170</td><td class="n">170</td><td class="n">100</td><td class="n">44</td><td class="n">%30</td></tr>
+<tr class="tot"><td>Toplam çanta</td><td class="n">628</td><td class="n">109.836</td><td class="n">175</td><td class="n">88</td><td class="n">60</td><td class="n">%41</td></tr>
+</tbody></table></div>
+<p class="note">Marj = (KDV hariç fiyat − alış) / KDV hariç fiyat. Çanta dışındaki anne-bebek ürünleri 41 adet ve 3.577 TL: emzirme sütyeni, hamilelik günlüğü, kolye, mama tabağı. Önemli değil.</p>
+
+<h3>Ne gösteriyor</h3>
+<ul>
+<li><b>Hacmi termal yemek çantası taşıyordu.</b> Orbit ve Orbit Lux 331 adetle çanta adedinin %53'ü, cironun %38'i. 2022'de en kârlı ürünlerdi: 50 TL'ye alınıp 123–133 TL'ye satılıyordu. Bugünkü maliyet tahminimizde Orbit zarar ediyor. Bu yüzden İsa'nın bugünkü Orbit fiyatı çok önemli.</li>
+<li><b>Bebek bakım çantaları ciroyu taşıyordu.</b> Nova, Luna Lux ve Luna 261 adetle 59.568 TL getirdi. Marjları %27–36 ile termal çantanın yarısı kadardı.</li>
+<li><b>Vega en pahalı ve en kârlı çantaydı ama az sattı:</b> 13 adet, adet başı 95 TL.</li>
+<li><b>Fiyatlar dalgalı.</b> Nova (Belem) aynı ay içinde 175 ile 250 TL arasında satıldı: 31 adet 222 TL'den, 25 adet 250 TL'den. Kampanya ve indirimler fiyatı %30'a kadar düşürmüş.</li>
+<li><b>Bir çantaya düşen gider kârın neredeyse tamamı.</b> Komisyon, kargo, reklam, site ve personel toplamı 33.621 TL, yani çanta başına ~54 TL. Ortalama brüt kâr çanta başına ~60 TL. Bu yüzden düzeltilmiş net kâr çok ince.</li>
+<li><b>Reklam:</b> Trendyol 3.000, Facebook 4.268, Google 3.750 TL. Toplam 11.018 TL, cironun %10'u, satılan çanta başına ~18 TL.</li>
+</ul>
+
+<h3>Satış kanalları</h3>
+<p>Dosya kanalı ayrı yazmıyor; ancak iki ipucu var:</p>
+<ul>
+<li>16 “kapıda ödeme”, 7 “vade farkı” ve bir “6 taksit vade komisyonu” satırı, kendi sitede de satış yapıldığını gösteriyor.</li>
+<li>Trendyol'un Ocak komisyonu, Aralık'a ait 794 TL hariç, 9.227 TL. O dönemin çanta komisyonu %18–21 alınırsa Trendyol satışları yaklaşık 44–51 bin TL eder. Bu, çanta cirosunun %40–45'i demek.</li>
+</ul>
+<p>Yani satışların yarısından fazlası büyük ihtimalle kendi siteden geliyordu (tahmin).</p>
+<div class="tbl"><table>
+<thead><tr><th>Trendyol faturaları (Ocak 2022)</th><th class="n">Tutar (TL)</th></tr></thead>
+<tbody>
+<tr><td>Komisyon (4 haftalık fatura)</td><td class="n">9.227</td></tr>
+<tr><td>Komisyon, 31.12.2021 tarihli (Aralık'a ait)</td><td class="n">794</td></tr>
+<tr><td>Kargo (4 fatura)</td><td class="n">3.534</td></tr>
+<tr><td>Reklam (3 × 1.000)</td><td class="n">3.000</td></tr>
+<tr><td>Termin gecikme bedeli</td><td class="n">25</td></tr>
+<tr class="tot"><td>Toplam</td><td class="n">16.579</td></tr>
+</tbody></table></div>
+<p class="note">Termin gecikme bedeli bir siparişin geç kargolandığını gösteriyor: küçük ama stok ve hazırlık disiplini için bir uyarı.</p>
+
+<h3>Günlere ve renklere göre</h3>
+<p>Satışlar 25 iş gününe yayılmış; pazar günü kayıt yok. Günde ortalama 25 çanta.</p>
+<ul>
+<li>Pazartesi en yoğun gün: 172 adet, %27. Hafta sonu siparişleri pazartesi faturalanıyor.</li>
+<li>Ayın en yüksek günü 14 Ocak (47), en düşük günler 6, 8 ve 15 Ocak (12'şer).</li>
+<li>5 Ocak'ta görünen 276 adetlik sıçrama yanıltıcı: 201'i 1 TL'lik “hizmet bedeli”, 47'si krema satırı. O gün gerçekte 23 çanta satılmış.</li>
+</ul>
+<div class="bar"><span>Siyah · 285 (%45)</span><i style="width:45%"></i></div>
+<div class="bar"><span>Kahverengi · 83 (%13)</span><i style="width:13%"></i></div>
+<div class="bar"><span>Gri · 54 (%9)</span><i style="width:9%"></i></div>
+<div class="bar"><span>Pudra · 46 (%7)</span><i style="width:7%"></i></div>
+<div class="bar"><span>Turuncu · 36 (%6)</span><i style="width:6%"></i></div>
+<div class="bar"><span>Mor · 26 (%4)</span><i style="width:4%"></i></div>
+<div class="bar"><span>Altın, vizon, bakır · 37 (%6)</span><i class="c" style="width:6%"></i></div>
+<div class="bar"><span>Diğer renkler ve belirsiz · 61 (%10)</span><i style="width:10%"></i></div>
+<p>Siyah tek başına neredeyse yarı. İlk partide her modelin siyahı en derin stokla tutulmalı. Orbit'in sekiz renginden mavi, yeşil, kırmızı, pembe ve sarının her biri ayda 10 adet ya da daha az sattı; renk sayısı azaltılabilir.</p>
+
+<h3>Bugüne dersler</h3>
+<ol>
+<li><b>Fiyat çok düşüktü.</b> Nova 2022'de 231 TL'ye satılıyordu. Bugün benzer kumaş çantalar 650–800 TL, önerdiğimiz premium fiyat 2.490 TL. Eski marka kitle segmentinde, düşük marjla satıyordu. Spacehugo'nun premium konumu bu yüzden doğru yön.</li>
+<li><b>Fiyat/alış oranı yetmezdi.</b> Bebek bakım çantaları alış fiyatının ~1,7–1,9 katına satılıyordu. Bugün Trendyol'un komisyon, kargo ve hizmet bedeliyle kâr için en az ~2,5–3 kat gerekiyor.</li>
+<li><b>İsa'dan bugünkü fiyatı alın.</b> 2022'de Nova 125, Luna Lux 135, Vega 150, Orbit 50 TL'ydi. Aynı modellerin bugünkü fiyatı, maliyet tahminimizi kesinleştirmenin en hızlı yolu.</li>
+<li><b>Muhasebeyi ayırın.</b> Çanta işinin defteri başka işlerden (yemek, gıda) ayrı tutulmalı ve KDV hariç hesaplanmalı. Aksi halde kâr olduğundan büyük görünür.</li>
+<li><b>“Ismail Şubat alacak 7.157 TL”</b> satırının ne olduğu dosyadan anlaşılmıyor: kâr payı, avans ya da başka bir şey olabilir. Arkadaşınıza sorun.</li>
+</ol>

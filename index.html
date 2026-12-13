@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spacehugo · Tüm raporlar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
+<style>:root{color-scheme:light;--linen:#F7F5F1;--paper:#FFFFFF;--oat:#E9E2D6;--sand:#D8CBB8;--stone:#E4DFD6;--ink:#2C2A27;--muted:#6F6A62;--sage:#5E6B63;--clay:#A9805F;--neg:#9A3B2E;--pos:#3F6B4E}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--linen);color:var(--ink);font:16px/1.6 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 20px 96px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.12;margin:0}
+h1{font-size:clamp(36px,5.5vw,56px)}
+h2{font-size:clamp(28px,3.4vw,36px);margin:64px 0 12px;padding-top:26px;border-top:1px solid var(--sand)}
+h3{font-size:22px;margin:30px 0 10px}
+p,ul,ol{max-width:820px}
+li{margin:5px 0}
+a{color:var(--sage)}
+.toc{position:sticky;top:0;z-index:5;display:flex;gap:20px;overflow-x:auto;padding:14px 20px;background:var(--linen);border-bottom:1px solid var(--stone);font-size:14px}
+.toc a{flex:none;text-decoration:none;color:var(--muted)}.toc a:hover{color:var(--ink)}
+.logo{width:min(220px,55%);display:block;margin-bottom:22px}
+.lead{font-size:18px;color:var(--muted);margin:12px 0 0}
+.meta,.note,.src{font-size:13px;color:var(--muted)}
+.kicker{font-size:13px;color:var(--muted)}
+nav:not(.toc){display:flex;gap:16px;flex-wrap:wrap;margin:16px 0 0;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:24px 0 0}
+.card{background:var(--paper);border:1px solid var(--stone);padding:16px 18px}
+.card b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:500;margin-bottom:2px}
+.card span{font-size:14px;color:var(--muted)}
+.tbl,.scroll{overflow-x:auto;background:var(--paper);border:1px solid var(--stone);margin:12px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 11px;text-align:left;border-bottom:1px solid var(--stone);vertical-align:top}
+th{font-weight:500;background:var(--oat);font-size:13px;white-space:nowrap}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+tr.tot td{font-weight:600;background:var(--linen)}
+tr.grp td{background:var(--linen);font-weight:600;color:var(--sage)}
+.neg{color:var(--neg)}.pos{color:var(--pos)}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border:1px solid var(--sand);color:var(--muted);margin-left:4px;vertical-align:middle}
+.box{background:var(--paper);border-left:3px solid var(--clay);padding:14px 18px;margin:16px 0;max-width:860px}
+.box.warn{border-left-color:var(--neg)}
+.bar{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+.bar i{display:block;height:14px;background:var(--sage)}.bar i.c{background:var(--clay)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.cols>div{background:var(--paper);border:1px solid var(--stone);padding:16px 18px}
+.cols h3{margin-top:0}.cols ul{padding-left:18px;margin:0}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+.sw div{padding:52px 12px 10px;font-size:13px;border:1px solid var(--stone)}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:120px 1fr}}
+code{font-size:13px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<nav class="toc" aria-label="Bölümler"><a href="#ozet">Özet</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
+<div class="wrap">
+<section id="ozet">
+<img class="logo" src="spacehugo-logotype.svg" alt="spacehugo">
+<p class="kicker">İç rapor · son güncelleme 14 Aralık 2026 · gizli, paylaşmayın</p>
+<h1>Spacehugo: bütün raporlar tek yerde</h1>
+<p class="lead">Ocak 2022 satışları gösteriyor ki çanta işi tek başına ayda yaklaşık 20 bin TL kâr bırakıyordu, raporda yazan 71 bin TL değil. Bugün aynı çantaları üç-dört katı fiyatla, premium marka olarak satmak mümkün. Ama bu ancak seri üretim, doğru atölye ve tam bir özellik paketiyle kârlı olur.</p>
+
+<div class="cards">
+<div class="card"><b>628 çanta</b><span>Ocak 2022'de bir ayda satılan çanta adedi: iş gününe yaklaşık 25. Yarısından fazlası termal yemek çantası.</span></div>
+<div class="card"><b>~22 bin TL</b><span>2022 raporundaki 71 bin TL net kârın çanta işine ait kısmı. Kalan ~50 bin TL çantayla ilgisi olmayan “yemek bedeli” satırlarından geliyor.</span></div>
+<div class="card"><b>2.200–3.000 TL</b><span>Bugün sırt çantaları için önerilen fiyat bandı. Rakiplerde yerli premium tavan 2.600 TL, ithal markalar 10.000 TL üstü.</span></div>
+<div class="card"><b>300+ adet</b><span>Kâr için gereken parti büyüklüğü. Küçük partide (50–100 adet) maliyet, kârı sıfıra indiriyor.</span></div>
+</div>
+
+<h2>Özet: bilmeniz gerekenler</h2>
+<ol>
+<li><b>Marka hazır.</b> Ad, slogan (“Stil sahibi anneler, mutlu bebekler”), logo, renk, yazı tipi ve fotoğraf dili belirlendi. Yedi model yeniden adlandırıldı: Luna, Luna Lux, Nova, Vega, Orbit, Orbit Lux, Atlas. Hepsinin fotoğraf seti var. Site yayında: <a href="https://ismailegilmez.github.io/spacehugo/">ismailegilmez.github.io/spacehugo</a>.</li>
+<li><b>2022'de ne satıyordu?</b> Bir ayda 628 çanta. En çok termal yemek çantası (bugünkü Orbit ve Orbit Lux) ve bebek bakım çantaları satıldı. Ortalama fiyatlar 123–289 TL'ydi; ürün maliyetleri 50–150 TL. Siyah satışların %45'i.</li>
+<li><b>2022 raporunda üç hata var.</b> Çantayla ilgisiz satırlar (yemek bedeli, krema) satışa karışmış. KDV düşülmemiş. İade ve ambalaj gibi giderler yok. Düzeltilmiş çanta kârı ayda yaklaşık 7–22 bin TL.</li>
+<li><b>Pazar:</b> Trendyol'da çok satanlar 500–1.700 TL bandında. Yerli premium lider Lucina 2.000–2.600 TL'de. 2.600–10.000 TL arası boş. On ana rakip markanın toplamı ayda kaba tahminle 6–14 bin çanta.</li>
+<li><b>Maliyet:</b> Sırt çantası, seri üretimde (300+ adet) tanesi 760–980 TL. Küçük partide 1.100–1.460 TL. 2.990 TL'lik bir çantanın KDV hariç gelirinin yaklaşık %36'sı komisyon, kargo, reklam ve vergiye gidiyor.</li>
+<li><b>Üretici:</b> Önce beş atölyeyle konuşulmalı: Zanat Çanta, Bagworld, Viora, Chepni (İstanbul) ve PromosyonÇantam (Ankara). Orbit için Mega Everest.</li>
+<li><b>Atölyeye gitmeden önce:</b> marka ve tasarım tescili, gizlilik sözleşmesi ve her model için teknik dosya hazırlanmalı. Hazır hobi kalıpları seri üretime izin vermiyor; kalıp sıfırdan çizdirilmeli.</li>
+<li><b>En önemli bilinmeyen:</b> İsa'nın bugünkü fiyatları. 2022'de Nova (Belem) 125 TL'ye, Orbit 50 TL'ye alınıyordu. İsa'dan aynı modeller için güncel fiyat almak, bu rapordaki bütün maliyet tahminlerinden daha değerli.</li>
+</ol>
+</section>
+
+<h2 id="marka">Marka</h2>
+<p>Spacehugo, Poadas'ın devralınan anne-bebek çantalarının yeni adı. Satış Trendyol'dan yapılacak.</p>
+<div class="cols">
+<div><h3>Öz</h3><ul>
+<li><b>Söz:</b> Stil sahibi anneler, mutlu bebekler.</li>
+<li><b>Kime:</b> 28–40 yaş, orta-üst gelirli, şehirli, ilk ya da ikinci bebeğini büyüten anne. Kaliteyi fark eder, ürünü önerirken “şık ama pratik” der.</li>
+<li><b>Neden biz:</b> Düzen (her şeyin bir gözü var), sakin şıklık (sezonluk değil, yıllarca taşınan biçim), dokunulduğunda hissedilen özen.</li>
+<li><b>Kişilik:</b> sakin, sıcak, özenli, sade, güven veren. Asla telaşlı, cıvıl cıvıl, indirimci ya da abartılı değil.</li>
+</ul></div>
+<div><h3>Ses ve dil</h3><ul>
+<li>Bir arkadaşın sakin, bilen sesi: kısa cümle, somut fayda, ünlem yok. Hitap “sen”.</li>
+<li>Örnek: “Biberon gözü sıcağı saatlerce korur.” Yazılmayacak: “SÜPER termal göz!!!”</li>
+<li>Üretim yeri, üretici, atölye, adet anlatısı hiçbir yerde yazılmaz.</li>
+<li>Belge olmadan “çevre dostu” ya da “sürdürülebilir” denmez (1 Temmuz 2026 reklam yönetmeliği).</li>
+<li>Poadas'ın metinleri ve fotoğrafları birebir kullanılmaz; her metin sıfırdan yazılır.</li>
+<li>İndirim dili yalnızca Trendyol'un kendi kampanya alanında kalır.</li>
+</ul></div>
+<div><h3>Logo ve görünüm</h3><ul>
+<li>Ana logo küçük harf “spacehugo” yazısı, koyu kömür renkte. Hugo mührü yalnızca küçük imza olarak kullanılır: ambalaj, profil fotoğrafı, site altlığı.</li>
+<li>Ürün üzerinde krem deri üzerine renksiz kabartma “spacehugo”. Metal plaka ya da renkli baskı yok.</li>
+<li>Başlıklar Cormorant Garamond, metin Jost. Köşeler keskin, gölge yok, bol boşluk.</li>
+</ul></div>
+</div>
+<h3>Renk paleti</h3>
+<p class="note">Oran: %70 kırık beyaz, %20 yulaf/kum/taş tonları, %8 koyu kömür, %2 adaçayı ve kil. Karamel yalnızca Hugo mührü için.</p>
+<div class="sw">
+<div style="background:#F7F5F1">Linen · #F7F5F1</div>
+<div style="background:#E9E2D6">Oat · #E9E2D6</div>
+<div style="background:#D8CBB8">Sand · #D8CBB8</div>
+<div style="background:#2C2A27;color:#F7F5F1">Charcoal · #2C2A27</div>
+<div style="background:#5E6B63;color:#fff">Sage · #5E6B63</div>
+<div style="background:#A9805F;color:#fff">Clay · #A9805F</div>
+<div style="background:#E29840">Hugo karameli · #E29840</div>
+</div>
+<h3>Fotoğraf dili</h3>
+<p>Sabah gün ışığı, soldan yumuşak ışık, keten ve açık meşe, sakin nötr renkler; kalabalık ve yazı yok. Her ürünün dört konsepti var:</p>
+<ol>
+<li><b>Paket:</b> ön, arka, sol, sağ; kırık beyaz zemin.</li>
+<li><b>Detay:</b> tek bir özelliği çalışırken gösteren yakın plan.</li>
+<li><b>Ortam:</b> sıcak bir evde sergilenen ürün.</li>
+<li><b>Kullanım:</b> anne, bebek ve çanta, kameraya bakmayan gerçek anlar.</li>
+</ol>
+<p>Trendyol'da ana görsel her zaman gerçek ürünün fotoğrafı olmalı: yapay zekâ dikiş ve fermuar gibi ince ayrıntıları değiştirebiliyor.</p>
+
+<h2 id="urunler">Ürünler</h2>
+<p>Eski Poadas modelleri yeni adlarıyla. Ölçüler ve özellikler, arkadaşınızın 2022 kataloğundan (“Poadas-Çantalar_220630”, 4 sayfa: Belem, Mazarine, Chef in the Bag Elegante, Bosphore) ve sitedeki ürün bilgilerinden alındı.</p>
+<div class="tbl"><table>
+<thead><tr><th>Yeni ad</th><th>Eski ad</th><th>Tür</th><th>Malzeme ve öne çıkanlar</th><th>Ölçü / ağırlık</th><th>Renkler</th></tr></thead>
+<tbody>
+<tr><td>Luna Lux</td><td>Bosphore Elegante</td><td>Bebek bakım sırt çantası</td><td>Altın tonlu suni deri; ön bölmede ısı yalıtımlı biberon gözleri, USB şarj girişi, kulaklık çıkışı, bebek arabası askıları</td><td>35 × 30 × 16 cm (Luna ile aynı gövde)</td><td>Altın, bakır, pudra, siyah</td></tr>
+<tr><td>Luna</td><td>Bosphore</td><td>Bebek bakım sırt çantası</td><td>Tekstil; ayrılabilen termal biberon taşıyıcı, USB girişi, kulaklık çıkışı, araba askıları</td><td>35 × 30 × 16 cm</td><td>Siyah, lacivert, gri melanj, taş bej, bordo</td></tr>
+<tr><td>Nova</td><td>Belem</td><td>Bebek bakım sırt çantası</td><td>Su geçirmez ithal kumaş; tam açılır kapak, 1 termal göz, 8 iç göz (1'i fermuarlı gizli), deri detaylı sap, çıkarılabilir omuz askısı</td><td>42 × 28 × 15 cm</td><td>Gri-mavi, siyah, kahverengi, antrasit</td></tr>
+<tr><td>Vega</td><td>Mazarine</td><td>Bebek bakım sırt çantası</td><td>Suni deri; altın fermuarlar, yan cepler. Sette: alt açma pedi (73 × 34 cm), mini el çantası (16 × 13 cm), kirli çantası (27 × 19 cm). Termal göz yok.</td><td>30 × 42 × 17 cm</td><td>Taba, krem, siyah, çikolata</td></tr>
+<tr><td>Orbit</td><td>Chef in the Bag</td><td>Termal yemek çantası</td><td>Kumaş; termal astar, 4–6 saat sıcak/soğuk</td><td>29 × 21 × 14 cm, 294 g</td><td>8 renk (2022 kataloğunda 10: yeşil, kahverengi, siyah, siyah deri, pembe, mor, kırmızı, turuncu, sarı, mavi)</td></tr>
+<tr><td>Orbit Lux</td><td>Chef in the Bag Elegante</td><td>Termal yemek çantası</td><td>Vegan deri; termal kaplama, su geçirmez, ayarlanabilir uzun sap, içte ve dışta ekstra iki göz</td><td>14 × 29 × 21 cm</td><td>Pudra, taba, kahverengi, siyah</td></tr>
+<tr><td>Atlas</td><td>Po'Bag</td><td>Laptop sırt çantası</td><td>Suya dayanıklı kumaş; 15,6" süngerli bölme, termal matara gözü</td><td>42 × 35 × 14 cm, 666 g</td><td>5 renk</td></tr>
+</tbody></table></div>
+
+<div class="box"><b>2022 kataloğundan çıkanlar:</b>
+<ul>
+<li><b>Ölçüler doğruladı:</b> Maliyet hesabında sırt çantaları için varsaydığımız ~40 × 28 × 18 cm ölçü, gerçek ölçülere yakın (Nova 42 × 28 × 15, Vega 30 × 42 × 17, Luna 35 × 30 × 16 cm). Kutulu gönderide sırt çantaları 7–8 desi, Orbit 3–4 desi; kargo varsayımları geçerli.</li>
+<li><b>Vega aslında bir set.</b> Alt açma pedi, mini el çantası ve kirli çantasıyla geliyor. Rakiplerin standart paketini (alt açma minderi) karşılıyor. Sitedeki Vega açıklamasında bu set içeriği eksik; eklenmeli. Maliyete de pedin ve iki küçük çantanın malzemesi eklenmeli.</li>
+<li><b>Luna ve Luna Lux aynı gövde.</b> Bosphore kumaş ya da vegan deri seçenekliydi. Kalıp tek, malzeme iki. Bu, kalıp ve numune maliyetini düşürür.</li>
+<li><b>Kulaklık çıkışı.</b> Bosphore'da USB'nin yanında kulaklık çıkışı da vardı; sitede yazmıyor.</li>
+<li><b>Kendi sitede satış.</b> Katalogda “kapıda kredi kartı ve nakit ödeme” yazıyor. 2022'de kendi sitede satış yapıldığını doğruluyor.</li>
+</ul>
+<p class="note">Katalogdaki Poadas fotoğrafları marka kuralı gereği Spacehugo'da kullanılmaz; yalnızca ölçü ve özellik bilgisi alındı. Word dosyası PDF ile aynı katalog; yazı tipi kodlaması bozuk olduğu için metin PDF'ten çözüldü.</p></div>
+
+<h3>Şimdiye kadar yapılanlar</h3>
+<ul>
+<li><b>Website:</b> 7 ürünlü Türkçe site yayında: <a href="https://ismailegilmez.github.io/spacehugo/">ismailegilmez.github.io/spacehugo</a>.</li>
+<li><b>Fotoğraflar:</b> her model için dört konseptin hepsinde fotoğraf seti üretildi.</li>
+<li><b>Ana sayfa videosu:</b> 15 saniyelik Luna Lux reklam filmi. Anne çantayı hazırlıyor, termal biberon gözü gösteriliyor, çanta bebek arabasına asılıyor.</li>
+<li><b>Henüz yapılmadı:</b>
+  <ul>
+    <li>Sitede kendi alan adı yok (spacehugo.com ya da .com.tr).</li>
+    <li>Trendyol ilanları açılmadı.</li>
+    <li>Marka başvurusu yapılmadı.</li>
+  </ul></li>
+</ul>
+
+<h2 id="satis2022">Ocak 2022 satış raporunun analizi</h2>
+<p>Kaynak: arkadaşınızın hazırladığı “SATIŞ RAPORU_Ocak.xlsx” (01–31.01.2022). Dosyada üç sayfa var:</p>
+<ul>
+<li><b>Ocak:</b> 684 satış satırı ve kâr hesabı.</li>
+<li><b>Trendyol:</b> 13 Trendyol faturası.</li>
+<li><b>Ismail:</b> “Ismail subat alacak 7.157 TL” notu, tarih 25.02.2022.</li>
+</ul>
+<p>Dosyada müşteri adı ya da adresi yok. Model adları bugünkü yeni adlarla eşleştirildi (Belem → Nova gibi).</p>
+
+<div class="box warn"><b>Raporun en önemli sorunu:</b> Raporda net kâr 71.157 TL görünüyor, ama bunun yaklaşık 50 bin TL'si çanta satışından gelmiyor. Satış listesinde 8 adet “Yemek bedeli” satırı (100 TL ile 24.424 TL arası, toplam 70.854 TL), bir “Cüzdan Yemek Bedeli” satırı (3.592 TL) ve 47 koli krema (Danica cuisine, 2.204 TL) var. Bu satırların toplamı 76.650 TL; brüt satışın %41'i. Yemek bedeli satırlarının maliyeti her seferinde satışın tam üçte biri yazılmış, yani gerçek bir alış değil, formülle verilmiş bir oran. Bunlar çanta işine ait değil.</div>
+
+<h3>Raporun kendi hesabı ve düzeltilmiş hali</h3>
+<div class="tbl"><table>
+<thead><tr><th>Kalem (TL)</th><th class="n">Rapordaki</th><th class="n">Yalnız çanta işi</th><th class="n">Çanta işi, KDV düşülmüş</th></tr></thead>
+<tbody>
+<tr><td>Brüt satış</td><td class="n">185.886</td><td class="n">113.993</td><td class="n">96.604</td></tr>
+<tr><td>Ürün maliyeti</td><td class="n">81.108</td><td class="n">58.494</td><td class="n">58.494</td></tr>
+<tr><td>Brüt kâr</td><td class="n">104.778</td><td class="n">55.499</td><td class="n">38.110</td></tr>
+<tr><td>Trendyol komisyon, kargo, reklam</td><td class="n">16.580</td><td class="n">16.580</td><td class="n">14.051</td></tr>
+<tr><td>Site desteği</td><td class="n">3.250</td><td class="n">3.250</td><td class="n">3.250</td></tr>
+<tr><td>Facebook reklamları</td><td class="n">4.268</td><td class="n">4.268</td><td class="n">4.268</td></tr>
+<tr><td>Google reklamları</td><td class="n">3.750</td><td class="n">3.750</td><td class="n">3.750</td></tr>
+<tr><td>Bir personel + SGK</td><td class="n">5.773</td><td class="n">5.773</td><td class="n">5.773</td></tr>
+<tr class="tot"><td>Net kâr</td><td class="n">71.157</td><td class="n">21.878</td><td class="n">~7.000</td></tr>
+<tr><td>Net kâr / satış</td><td class="n">%38</td><td class="n">%19</td><td class="n">~%7</td></tr>
+</tbody></table></div>
+<p class="note">Sütunların hesabı:</p>
+<ul class="note">
+<li><b>Yalnız çanta işi:</b> çantalar, diğer anne-bebek ürünleri ve ücret satırları (hizmet bedeli, kapıda ödeme, vade farkı). Yemek, cüzdan yemek ve krema satırları çıkarıldı.</li>
+<li><b>KDV düşülmüş:</b> Satış fiyatları KDV dahil. 2022'de çantada KDV %18'di (genel oran Temmuz 2023'te %20'ye çıktı). Satıştan ve Trendyol faturalarından KDV ayrıldı.</li>
+<li>Ürün maliyetinin KDV dahil mi hariç mi olduğu dosyadan anlaşılmıyor. İsa faturalı çalışıyor idiyse indirilecek KDV kâra ~10 bin TL ekler. Bu durumda gerçek kâr 7 ile 17 bin TL arasında olur.</li>
+<li>Hesapta olmayanlar: ambalaj, iade, kira, sizin emeğiniz ve gelir vergisi.</li>
+</ul>
+
+<h3>Modele göre satışlar (yeni adlarla)</h3>
+<div class="tbl"><table>
+<thead><tr><th>Model (eski ad)</th><th class="n">Adet</th><th class="n">Ciro (KDV dahil)</th><th class="n">Ort. fiyat</th><th class="n">Alış maliyeti</th><th class="n">Adet başı brüt kâr (KDV hariç)</th><th class="n">Marj</th></tr></thead>
+<tbody>
+<tr><td>Orbit (Chef in the Bag)</td><td class="n">211</td><td class="n">25.914</td><td class="n">123</td><td class="n">50</td><td class="n">54</td><td class="n">%52</td></tr>
+<tr><td>Orbit Lux (Chef in the Bag Elegante)</td><td class="n">120</td><td class="n">16.010</td><td class="n">133</td><td class="n">50</td><td class="n">63</td><td class="n">%56</td></tr>
+<tr><td>Nova (Belem)</td><td class="n">102</td><td class="n">23.559</td><td class="n">231</td><td class="n">125</td><td class="n">71</td><td class="n">%36</td></tr>
+<tr><td>Luna Lux (Bosphore Elegante)</td><td class="n">91</td><td class="n">21.264</td><td class="n">234</td><td class="n">135</td><td class="n">63</td><td class="n">%32</td></tr>
+<tr><td>Luna (Bosphore)</td><td class="n">68</td><td class="n">14.745</td><td class="n">217</td><td class="n">134</td><td class="n">49</td><td class="n">%27</td></tr>
+<tr><td>“Poadas Bebek Bakım Çantası Siyah” (model belirsiz)</td><td class="n">13</td><td class="n">2.891</td><td class="n">222</td><td class="n">125</td><td class="n">63</td><td class="n">%34</td></tr>
+<tr><td>Vega (Mazarine)</td><td class="n">13</td><td class="n">3.760</td><td class="n">289</td><td class="n">150</td><td class="n">95</td><td class="n">%39</td></tr>
+<tr><td>Atlas (Po'Bag)</td><td class="n">9</td><td class="n">1.524</td><td class="n">169</td><td class="n">90</td><td class="n">54</td><td class="n">%37</td></tr>
+<tr><td>Dian bebek bakım çantası</td><td class="n">1</td><td class="n">170</td><td class="n">170</td><td class="n">100</td><td class="n">44</td><td class="n">%30</td></tr>
+<tr class="tot"><td>Toplam çanta</td><td class="n">628</td><td class="n">109.836</td><td class="n">175</td><td class="n">88</td><td class="n">60</td><td class="n">%41</td></tr>
+</tbody></table></div>
+<p class="note">Marj = (KDV hariç fiyat − alış) / KDV hariç fiyat. Çanta dışındaki anne-bebek ürünleri 41 adet ve 3.577 TL: emzirme sütyeni, hamilelik günlüğü, kolye, mama tabağı. Önemli değil.</p>
+
+<h3>Ne gösteriyor</h3>
+<ul>
+<li><b>Hacmi termal yemek çantası taşıyordu.</b> Orbit ve Orbit Lux 331 adetle çanta adedinin %53'ü, cironun %38'i. 2022'de en kârlı ürünlerdi: 50 TL'ye alınıp 123–133 TL'ye satılıyordu. Bugünkü maliyet tahminimizde Orbit zarar ediyor. Bu yüzden İsa'nın bugünkü Orbit fiyatı çok önemli.</li>
+<li><b>Bebek bakım çantaları ciroyu taşıyordu.</b> Nova, Luna Lux ve Luna 261 adetle 59.568 TL getirdi. Marjları %27–36 ile termal çantanın yarısı kadardı.</li>
+<li><b>Vega en pahalı ve en kârlı çantaydı ama az sattı:</b> 13 adet, adet başı 95 TL.</li>
+<li><b>Fiyatlar dalgalı.</b> Nova (Belem) aynı ay içinde 175 ile 250 TL arasında satıldı: 31 adet 222 TL'den, 25 adet 250 TL'den. Kampanya ve indirimler fiyatı %30'a kadar düşürmüş.</li>
+<li><b>Bir çantaya düşen gider kârın neredeyse tamamı.</b> Komisyon, kargo, reklam, site ve personel toplamı 33.621 TL, yani çanta başına ~54 TL. Ortalama brüt kâr çanta başına ~60 TL. Bu yüzden düzeltilmiş net kâr çok ince.</li>
+<li><b>Reklam:</b> Trendyol 3.000, Facebook 4.268, Google 3.750 TL. Toplam 11.018 TL, cironun %10'u, satılan çanta başına ~18 TL.</li>
+</ul>
+
+<h3>Satış kanalları</h3>
+<p>Dosya kanalı ayrı yazmıyor; ancak iki ipucu var:</p>
+<ul>
+<li>16 “kapıda ödeme”, 7 “vade farkı” ve bir “6 taksit vade komisyonu” satırı, kendi sitede de satış yapıldığını gösteriyor.</li>
+<li>Trendyol'un Ocak komisyonu, Aralık'a ait 794 TL hariç, 9.227 TL. O dönemin çanta komisyonu %18–21 alınırsa Trendyol satışları yaklaşık 44–51 bin TL eder. Bu, çanta cirosunun %40–45'i demek.</li>
+</ul>
+<p>Yani satışların yarısından fazlası büyük ihtimalle kendi siteden geliyordu (tahmin).</p>
+<div class="tbl"><table>
+<thead><tr><th>Trendyol faturaları (Ocak 2022)</th><th class="n">Tutar (TL)</th></tr></thead>
+<tbody>
+<tr><td>Komisyon (4 haftalık fatura)</td><td class="n">9.227</td></tr>
+<tr><td>Komisyon, 31.12.2021 tarihli (Aralık'a ait)</td><td class="n">794</td></tr>
+<tr><td>Kargo (4 fatura)</td><td class="n">3.534</td></tr>
+<tr><td>Reklam (3 × 1.000)</td><td class="n">3.000</td></tr>
+<tr><td>Termin gecikme bedeli</td><td class="n">25</td></tr>
+<tr class="tot"><td>Toplam</td><td class="n">16.579</td></tr>
+</tbody></table></div>
+<p class="note">Termin gecikme bedeli bir siparişin geç kargolandığını gösteriyor: küçük ama stok ve hazırlık disiplini için bir uyarı.</p>
+
+<h3>Günlere ve renklere göre</h3>
+<p>Satışlar 25 iş gününe yayılmış; pazar günü kayıt yok. Günde ortalama 25 çanta.</p>
+<ul>
+<li>Pazartesi en yoğun gün: 172 adet, %27. Hafta sonu siparişleri pazartesi faturalanıyor.</li>
+<li>Ayın en yüksek günü 14 Ocak (47), en düşük günler 6, 8 ve 15 Ocak (12'şer).</li>
+<li>5 Ocak'ta görünen 276 adetlik sıçrama yanıltıcı: 201'i 1 TL'lik “hizmet bedeli”, 47'si krema satırı. O gün gerçekte 23 çanta satılmış.</li>
+</ul>
+<div class="bar"><span>Siyah · 285 (%45)</span><i style="width:45%"></i></div>
+<div class="bar"><span>Kahverengi · 83 (%13)</span><i style="width:13%"></i></div>
+<div class="bar"><span>Gri · 54 (%9)</span><i style="width:9%"></i></div>
+<div class="bar"><span>Pudra · 46 (%7)</span><i style="width:7%"></i></div>
+<div class="bar"><span>Turuncu · 36 (%6)</span><i style="width:6%"></i></div>
+<div class="bar"><span>Mor · 26 (%4)</span><i style="width:4%"></i></div>
+<div class="bar"><span>Altın, vizon, bakır · 37 (%6)</span><i class="c" style="width:6%"></i></div>
+<div class="bar"><span>Diğer renkler ve belirsiz · 61 (%10)</span><i style="width:10%"></i></div>
+<p>Siyah tek başına neredeyse yarı. İlk partide her modelin siyahı en derin stokla tutulmalı. Orbit'in sekiz renginden mavi, yeşil, kırmızı, pembe ve sarının her biri ayda 10 adet ya da daha az sattı; renk sayısı azaltılabilir.</p>
+
+<h3>Bugüne dersler</h3>
+<ol>
+<li><b>Fiyat çok düşüktü.</b> Nova 2022'de 231 TL'ye satılıyordu. Bugün benzer kumaş çantalar 650–800 TL, önerdiğimiz premium fiyat 2.490 TL. Eski marka kitle segmentinde, düşük marjla satıyordu. Spacehugo'nun premium konumu bu yüzden doğru yön.</li>
+<li><b>Fiyat/alış oranı yetmezdi.</b> Bebek bakım çantaları alış fiyatının ~1,7–1,9 katına satılıyordu. Bugün Trendyol'un komisyon, kargo ve hizmet bedeliyle kâr için en az ~2,5–3 kat gerekiyor.</li>
+<li><b>İsa'dan bugünkü fiyatı alın.</b> 2022'de Nova 125, Luna Lux 135, Vega 150, Orbit 50 TL'ydi. Aynı modellerin bugünkü fiyatı, maliyet tahminimizi kesinleştirmenin en hızlı yolu.</li>
+<li><b>Muhasebeyi ayırın.</b> Çanta işinin defteri başka işlerden (yemek, gıda) ayrı tutulmalı ve KDV hariç hesaplanmalı. Aksi halde kâr olduğundan büyük görünür.</li>
+<li><b>“Ismail Şubat alacak 7.157 TL”</b> satırının ne olduğu dosyadan anlaşılmıyor: kâr payı, avans ya da başka bir şey olabilir. Arkadaşınıza sorun.</li>
+</ol>
+
+<section id="pazar-maliyet">
+<div id="pazar"></div>
+<h2>Pazar haritası (Trendyol, 13.12.2026)</h2>
+<p>Dört aramada 362 ilan tarandı: “anne bebek bakım çantası” (en çok satan), “deri bebek bakım sırt çantası”, “termal mama çantası” ve “bebek bakım çantası” (en pahalıdan).</p>
+<div class="tbl"><table>
+<tr><th>Segment</th><th class="n">Fiyat (KDV dahil)</th><th>Örnekler</th><th>Not</th></tr>
+<tr><td>Keçe organizer (karşılaştırılamaz)</td><td class="n">112–400 TL</td><td>mordesign, Hamur, Jasper, Yunusoğlu</td><td>Yorum sayısı en yüksek segment (mordesign 9.384 yorum), ama sırt çantası değil</td></tr>
+<tr><td>Kitle: kumaş sırt çantası</td><td class="n">530–1.200 TL</td><td>Lui Baby, Little Baby Marla, Focux, Elite Seal Luna, USF</td><td>Çok satanların çoğu burada. Lui Baby iki ilanda 7.500'ü aşkın yorum</td></tr>
+<tr><td>Orta: kumaş/PU, özellikli</td><td class="n">1.100–1.800 TL</td><td>northern fashion, Kinder Baby Merlin, Focux Premium, Disanuva (PU), Elele Venice 3in1, Baby Home Urban (PU)</td><td>Disanuva PU sırt çantası: 54,3 bin favori</td></tr>
+<tr><td>Üst: yerli premium</td><td class="n">2.000–2.600 TL</td><td>Lucina Days, Lucina Lily, Özgün Baby</td><td><b>Spacehugo'nun hedef bandı</b></td></tr>
+<tr><td>Boşluk</td><td class="n">2.600–10.000 TL</td><td>Neredeyse hiç ilan yok</td><td>Premium yerli marka için fırsat; ama talebi kanıtlanmış değil</td></tr>
+<tr><td>İthal premium</td><td class="n">10.000–20.300 TL</td><td>Lässig, Skip Hop, Kipling, Pasito a Pasito, Childhome, Maxi-Cosi, Nubo Baby</td><td>Yorum sayısı çok az; satış hacmi düşük</td></tr>
+</table></div>
+
+<h2>Rakipler ve özellikleri</h2>
+<div class="tbl"><table>
+<tr><th>Marka / ürün</th><th class="n">Fiyat</th><th class="n">Puan (yorum)</th><th>Malzeme</th><th>Öne çıkan özellikler (ilan başlığı ve sayfasından)</th></tr>
+<tr><td>Lui Baby · Bebek bakım sırt çantası</td><td class="n">782 TL</td><td class="n">4,4 (4.190)</td><td>Tekstil</td><td>Termal biberonluk, bebek arabası askı aparatı hediye</td></tr>
+<tr><td>Lui Baby · Askı aparatlı + Mommy Bag omuz çantası</td><td class="n">1.188 TL</td><td class="n">4,6 (3.372)</td><td>Tekstil</td><td>İkili set (sırt + omuz), anahtarlık hediye</td></tr>
+<tr><td>Little Baby · Marla</td><td class="n">652–655 TL</td><td class="n">4,5–4,6 (2.739)</td><td>Tekstil</td><td>Klasik sırt çantası, çok göz</td></tr>
+<tr><td>Focux · -05 / Nil</td><td class="n">669 TL</td><td class="n">4,5–4,7 (520)</td><td>Tekstil</td><td>Sırt çantası, renk seçenekleri</td></tr>
+<tr><td>Elite Seal · Luna</td><td class="n">782 TL</td><td class="n">4,7 (817)</td><td>Tekstil</td><td>Pastel renkler (su yeşili)</td></tr>
+<tr><td>northern fashion · Yataklı</td><td class="n">1.099 TL</td><td class="n">3,9 (1.564)</td><td>Su geçirmez kumaş</td><td>Açılır yatak, termal biberon cebi, araba askısı</td></tr>
+<tr><td>Focux Premium Kumaş (byhakan)</td><td class="n">1.263–1.335 TL</td><td class="n">4,6–4,9 (43)</td><td>Premium kumaş</td><td>Vizon/siyah, sade premium görünüm</td></tr>
+<tr><td>Disanuva · Sırt-omuz çantası</td><td class="n">1.409–1.596 TL</td><td class="n">4,4–4,6 (274)</td><td>Suni deri</td><td>Su geçirmez, termal biberon bölmesi, puset askısı hediye; 54,3 bin favori</td></tr>
+<tr><td>Kinder Baby · Merlin</td><td class="n">1.479 TL</td><td class="n">4,6 (383)</td><td>Tekstil</td><td>Termal göz</td></tr>
+<tr><td>Elele Life · Venice 3in1</td><td class="n">1.638 TL</td><td class="n">4,7 (995)</td><td>Tekstil</td><td>3'ü 1 arada set</td></tr>
+<tr><td>Baby Home · Urban</td><td class="n">1.799 TL</td><td class="n">—</td><td>Suni deri</td><td>Geniş hacim, çok cep, biberon bölmesi, arabaya takılır</td></tr>
+<tr><td>Özgün Baby · 1. Sınıf / Jumbo</td><td class="n">2.103–2.405 TL</td><td class="n">3,0–4,5 (66)</td><td>Sıvı geçirmez</td><td>Termal göz, büyük boy</td></tr>
+<tr><td>Lucina · Days (Trendyol / Hepsiburada)</td><td class="n">2.500 / 2.600 TL</td><td class="n">4,8 (433) / 4,7 (194)</td><td>Su geçirmez kumaş</td><td>Termal bakım çantası, yerli premium görünüm</td></tr>
+<tr><td>Lucina · Lily (Hepsiburada)</td><td class="n">2.000 TL</td><td class="n">4,4 (172)</td><td>Su geçirmez kumaş</td><td>15 litre, termal</td></tr>
+<tr><td>Lässig · Minoa / Rolltop / Tidy Talent</td><td class="n">10.184–12.999 TL</td><td class="n">—</td><td>Geri dönüştürülmüş PET</td><td>Avrupa markası, sürdürülebilirlik vurgusu</td></tr>
+<tr><td>Skip Hop · Forma / Main Frame</td><td class="n">10.330–17.670 TL</td><td class="n">5,0 (15)</td><td>Kumaş</td><td>Çok bölmeli organizer, ABD markası</td></tr>
+<tr><td>Kipling · Art M Baby Bag</td><td class="n">10.465–20.279 TL</td><td class="n">—</td><td>Naylon</td><td>Alt değiştirme şilteli, biberon ve emzik tutuculu</td></tr>
+</table></div>
+<p class="note">Rakip ürün açıklamalarının tamamı sayfadan okunamadı; özellikler ilan başlıkları, ürün özellikleri ve kampanya satırlarından alındı. Rakiplerin ölçü ve ağırlık bilgisi çoğu ilanda yok.</p>
+
+<h3>Standart özellik paketi (rakiplerin çoğunda var)</h3>
+<ul>
+<li>Termal (ısı yalıtımlı) biberon gözü: neredeyse her ilanda</li>
+<li>Bebek arabası askı aparatı: çoğu zaman “hediye” olarak</li>
+<li>Su/sıvı geçirmez kumaş</li>
+<li>Alt açma minderi (portatif değiştirme örtüsü), bazılarında açılır yatak</li>
+<li>Set satış: sırt + omuz çantası, anahtarlık, organizer</li>
+</ul>
+<p>Luna Lux ve Luna bu paketi zaten karşılıyor (termal biberon gözü, USB, araba askısı). Nova'da termal kese var. Vega'da termal göz yok; o fiyat bandında eksik görünebilir.</p>
+
+<h3>Termal yemek çantası pazarı (Orbit / Orbit Lux)</h3>
+<div class="tbl"><table>
+<tr><th>Ürün</th><th class="n">Fiyat</th><th class="n">Puan (yorum)</th></tr>
+<tr><td>DysCase 8–10 L yemek taşıma çantası</td><td class="n">220–322 TL</td><td class="n">4,7 (6.500+)</td></tr>
+<tr><td>estrella paris Mila 7 L</td><td class="n">400 TL</td><td class="n">4,7 (1.752)</td></tr>
+<tr><td>USF termal mama/beslenme çantası</td><td class="n">320–542 TL</td><td class="n">4,5–4,7</td></tr>
+<tr><td>bb beautiful bag termal çanta</td><td class="n">650 TL</td><td class="n">4,8–4,9 (1.400+)</td></tr>
+<tr><td>BAHELS termal çanta</td><td class="n">800–900 TL</td><td class="n">5,0 (9)</td></tr>
+<tr><td>peppythings Space / City (premium)</td><td class="n">2.500 TL</td><td class="n">5,0 (13)</td></tr>
+</table></div>
+<p>Kitle 220–650 TL'de. 2.500 TL'lik peppythings, premium termal çantanın da satılabildiğini gösteriyor, ama yorum sayısı çok düşük.</p>
+
+<h2 id="maliyet">Üretim maliyeti tahmini</h2>
+<div class="box"><b>Önemli:</b> Türkiye'deki toptan çanta malzemesi fiyatları internette çok az yayımlanıyor. Fiyatlar üç kaynaktan geldi:
+<ul>
+<li>kumasci.com'daki PU suni deri fiyatları;</li>
+<li>Trendyol'daki tek adetlik malzeme ilanları (kumaş, fermuar, kolon, D-halka, karabina, tela, ambalaj);</li>
+<li>bulunamayan kalemler için açıkça işaretlenmiş varsayımlar.</li>
+</ul>
+Bu yüzden maliyetler aralık olarak verildi. Kesin rakam için Siteler/Ulus'taki toptancılardan yazılı teklif ve İsa'nın bir prototipte ölçtüğü dikim süresi gerekiyor.</div>
+
+<h3>Varsayılan ölçüler ve sarfiyat</h3>
+<ul>
+<li><b>Orbit / Orbit Lux:</b> 29 × 21 × 14 cm (ürün bilgisinden). Dış kumaş ~0,30 m, termal astar ~0,30 m.</li>
+<li><b>Atlas:</b> 42 × 35 × 14 cm (ürün bilgisinden). Dış kumaş ~0,80 m, astar ~0,80 m, laptop süngeri.</li>
+<li><b>Luna, Luna Lux, Nova, Vega:</b> hesapta ~40 × 28 × 18 cm varsayıldı; 2022 kataloğundaki gerçek ölçüler buna yakın (Luna 35 × 30 × 16, Nova 42 × 28 × 15, Vega 30 × 42 × 17 cm). Vega'nın setindeki alt açma pedi ve iki küçük çanta hesaba henüz eklenmedi. Gövde ve cepler ~0,8 m², 140 cm enli kumaştan fireyle ~0,6–0,75 m.</li>
+<li>Kesim firesi ve hatalı ürün payı: malzemenin %8'i <span class="tag">varsayım</span>.</li>
+</ul>
+
+<h3>Örnek malzeme listesi: Luna Lux (bir çanta)</h3>
+<div class="tbl"><table>
+<tr><th>Kalem</th><th class="n">Miktar</th><th class="n">Birim fiyat (orta)</th><th class="n">Küçük parti</th><th class="n">Seri</th><th>Kaynak</th></tr>
+<tr><td>Dış yüzey: metalik PU suni deri</td><td class="n">0,70 m</td><td class="n">472 TL/m</td><td class="n">264</td><td class="n">182</td><td>kumasci.com aynalı altın 472 TL/m</td></tr>
+<tr><td>Astar kumaşı</td><td class="n">0,70 m</td><td class="n">120 TL/m</td><td class="n">67</td><td class="n">46</td><td>Bulunamadı; çanta telası 100–185 TL/m vekil <span class="tag">varsayım</span></td></tr>
+<tr><td>Tela (gövde sertliği)</td><td class="n">0,40 m</td><td class="n">140 TL/m</td><td class="n">45</td><td class="n">31</td><td>Trendyol: seyranat, Dünya Sünger 100–185 TL/m</td></tr>
+<tr><td>Termal biberon gözü astarı</td><td class="n">0,12 m</td><td class="n">250 TL/m</td><td class="n">24</td><td class="n">16</td><td>Folyo+EPE lamine bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>Sırt ve askı süngeri</td><td class="n">0,25 m²</td><td class="n">120 TL/m²</td><td class="n">24</td><td class="n">16</td><td>Bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>Metal fermuar No.5 (5–6 adet, çekicili)</td><td class="n">1,9 m</td><td class="n">70 TL/m</td><td class="n">106</td><td class="n">73</td><td>Trendyol: 30–45 cm hazır metal fermuar 42–75 TL</td></tr>
+<tr><td>Askı ve kolon şeridi</td><td class="n">3,0 m</td><td class="n">28 TL/m</td><td class="n">67</td><td class="n">46</td><td>Trendyol: polyester 4 cm 28 TL/m; pamuklu 42–55 TL/m</td></tr>
+<tr><td>Metal klips, D-halka, toka seti</td><td class="n">1 set</td><td class="n">140 TL</td><td class="n">112</td><td class="n">77</td><td>D-halka 3–8 TL/adet, karabina 12–50 TL, metal toka 3–18 TL</td></tr>
+<tr><td>USB şarj modülü</td><td class="n">1 adet</td><td class="n">100 TL</td><td class="n">80</td><td class="n">55</td><td>Bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>Logolu etiket (patch)</td><td class="n">1 adet</td><td class="n">25 TL</td><td class="n">20</td><td class="n">14</td><td>Bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>İplik, yapıştırıcı, kenar boyası, dokuma etiket</td><td class="n">1 set</td><td class="n">30 TL</td><td class="n">24</td><td class="n">16</td><td><span class="tag">varsayım</span></td></tr>
+<tr class="tot"><td>Malzeme toplamı</td><td></td><td></td><td class="n">834</td><td class="n">573</td><td></td></tr>
+</table></div>
+<p class="note">Küçük parti = tek adetlik Trendyol fiyatının ~%20 altı. Seri = rulo/kutu alımla ~%45 altı. Seri için dayanak: ithal 600D kumaşın 1–2,6 USD/m toptan fiyatı. Her iki oran da varsayım; tedarikçi teklifiyle değiştirilmeli. Tabloda KDV hariç TL.</p>
+
+<h3>İşçilik</h3>
+<ul>
+<li>2026 asgari ücret: brüt 33.030 TL, net 28.075,50 TL. İşverene maliyeti ayda ~39.200–40.900 TL, yani dakikada ~3,4 TL.</li>
+<li>Fason dikim: tek bulunan kaynak Armut'taki 2024–25 teklifleri, 500 adetlik sırt çantası işinde adet başı ~150–525 TL.</li>
+<li>Kullanılan aralık <span class="tag">varsayım</span>: çok gözlü bebek bakım sırt çantası küçük partide 350–700 TL, seride 220–450 TL; termal yemek çantası küçük partide 120–260 TL, seride 70–160 TL. Kesim, dikim, kalite kontrol ve paketleme dahil.</li>
+<li>Bebek bakım çantası ve termal çanta için yayımlanmış fason fiyatı bulunamadı. İsa'dan model başına teklif alınmalı.</li>
+</ul>
+
+<h3>Model başına toplam üretim maliyeti (KDV hariç, TL)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th>Dış malzeme</th><th class="n">Küçük parti (düşük / orta / yüksek)</th><th class="n">Seri (düşük / orta / yüksek)</th></tr>
+<tr><td>Luna Lux</td><td>Metalik PU, USB, metal aksesuar</td><td class="n">993 / <b>1.457</b> / 2.084</td><td class="n">662 / <b>978</b> / 1.402</td></tr>
+<tr><td>Luna</td><td>600D kumaş, USB, plastik aksesuar</td><td class="n">805 / <b>1.193</b> / 1.758</td><td class="n">533 / <b>796</b> / 1.177</td></tr>
+<tr><td>Nova</td><td>600D su itici kumaş, deri detay</td><td class="n">815 / <b>1.211</b> / 1.795</td><td class="n">539 / <b>809</b> / 1.203</td></tr>
+<tr><td>Vega</td><td>PU suni deri, altın fermuar</td><td class="n">772 / <b>1.143</b> / 1.684</td><td class="n">510 / <b>762</b> / 1.126</td></tr>
+<tr><td>Orbit</td><td>Kumaş + termal astar</td><td class="n">353 / <b>538</b> / 822</td><td class="n">230 / <b>356</b> / 546</td></tr>
+<tr><td>Orbit Lux</td><td>Süet görünümlü PU + termal astar</td><td class="n">452 / <b>690</b> / 1.038</td><td class="n">298 / <b>461</b> / 695</td></tr>
+<tr><td>Atlas</td><td>600D kumaş, laptop bölmesi, USB</td><td class="n">762 / <b>1.117</b> / 1.655</td><td class="n">518 / <b>759</b> / 1.126</td></tr>
+</table></div>
+<p class="note">Malzeme, %8 fire, işçilik ve ambalaj (toz torbası, kraft kutu, poşet) dahil. Kira, elektrik, numune ve fotoğraf gibi sabit giderler dahil değil.</p>
+<div class="box"><b>Pazar kontrolü:</b> Rakipler termal yemek çantasını 220–650 TL'ye ücretsiz kargoyla satıyor. Demek ki onların maliyeti bizim tahminimizin çok altında; büyük ihtimalle ithal ve büyük hacimli üretim. Aynı fiyattan rekabet etmek mümkün değil. Bu tablo bize nerede yarışabileceğimizi gösteriyor.</div>
+
+<h2>Bir satışın bütün giderleri (Trendyol)</h2>
+<div class="tbl"><table>
+<tr><th>Gider</th><th>Tutar</th><th>Not / kaynak</th></tr>
+<tr><td>KDV</td><td>%20</td><td>Çanta genel oranda (Gümrükler GM yazısı, 17.02.2026). Malzeme, komisyon ve kargo faturalarındaki KDV indirilir.</td></tr>
+<tr><td>Komisyon</td><td>%21,36 (KDV dahil) ≈ satış fiyatının %17,8'i net</td><td>“Çanta” oranı (ideasoft, 12.10.2026). Bebek ürünleri oranı %16,5. “Bebek Bakım Çantası” kategorisinin oranı bulunamadı; <b>panelden bakılmalı</b>.</td></tr>
+<tr><td>Hizmet bedeli</td><td>10,99 TL + KDV / sipariş</td><td>15.06.2026'dan beri; aynı gün kargoda 4,99 TL + KDV. İadelerde alınmıyor.</td></tr>
+<tr><td>Kargo (Trendyol Express, KDV hariç)</td><td>4 desi 107,20 · 6 desi 125,60 · 8 desi 142,32 TL</td><td>5.10.2026 tablosu. Desi = (en × boy × yükseklik) / 3000. Sırt çantaları ~8 desi, Orbit ~4 desi. 350 TL üstü siparişlerde “kargo bedava” satıcıya yazılıyor.</td></tr>
+<tr><td>İade</td><td>Satışların %8'i <span class="tag">varsayım</span> × (gidiş + dönüş kargosu)</td><td>Çantaya özel iade oranı bulunamadı; e-ticaret ortalaması %20–30, ama çantada beden sorunu yok.</td></tr>
+<tr><td>E-ticaret stopajı</td><td>KDV hariç tutarın %1'i</td><td>1.1.2025'ten beri; yıl sonunda gelir/kurumlar vergisinden mahsup edilir. Nakit akışı gideri.</td></tr>
+<tr><td>Reklam</td><td>KDV hariç satışın %10'u <span class="tag">varsayım</span></td><td>Trendyol resmî tıklama fiyatı yayımlamıyor. Yeni marka için başlangıç varsayımı.</td></tr>
+<tr><td>Ödeme vadesi</td><td>Pazartesi ve perşembe ödeme günleri</td><td>Teslimattan sonra kaç gün olduğu kaynaklarda tutarsız. Erken ödeme günlük ~%0,10–0,16 (resmî değil).</td></tr>
+</table></div>
+<p class="note">Karşılaştırma: Hepsiburada çanta komisyonu %18 + KDV, hizmet bedeli 8 TL + KDV (tarihsiz). Amazon.com.tr çanta %15, bebek %11,5; aylık 99 TL + KDV. Yeni satıcılara 31.12.2026'ya kadar 2 milyon TL'ye kadar satışta %1 komisyon kampanyası var.</p>
+
+<h2>Birim ekonomi: önerilen fiyatlarda adet başı kâr</h2>
+<p>Varsayımlar: orta maliyet, %17,8 net komisyon, %10 reklam, %8 iade. Fiyatlar KDV dahil. Tutarlar TL.</p>
+<h3>Seri üretim (300+ adet)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th class="n">Fiyat</th><th class="n">Net satış</th><th class="n">Ürün</th><th class="n">Komisyon</th><th class="n">Kargo</th><th class="n">İade</th><th class="n">Reklam</th><th class="n">Stopaj + hizmet</th><th class="n">Kâr / adet</th><th class="n">Kâr / net</th></tr>
+<tr><td>Luna Lux</td><td class="n">2.990</td><td class="n">2.492</td><td class="n">978</td><td class="n">532</td><td class="n">142</td><td class="n">23</td><td class="n">249</td><td class="n">36</td><td class="n pos">532</td><td class="n pos">%21</td></tr>
+<tr><td>Vega</td><td class="n">2.690</td><td class="n">2.242</td><td class="n">762</td><td class="n">479</td><td class="n">126</td><td class="n">20</td><td class="n">224</td><td class="n">33</td><td class="n pos">598</td><td class="n pos">%27</td></tr>
+<tr><td>Nova</td><td class="n">2.490</td><td class="n">2.075</td><td class="n">809</td><td class="n">443</td><td class="n">142</td><td class="n">23</td><td class="n">208</td><td class="n">32</td><td class="n pos">418</td><td class="n pos">%20</td></tr>
+<tr><td>Luna</td><td class="n">2.190</td><td class="n">1.825</td><td class="n">796</td><td class="n">390</td><td class="n">142</td><td class="n">23</td><td class="n">182</td><td class="n">29</td><td class="n pos">262</td><td class="n pos">%14</td></tr>
+<tr><td>Atlas</td><td class="n">1.990</td><td class="n">1.658</td><td class="n">759</td><td class="n">354</td><td class="n">142</td><td class="n">23</td><td class="n">166</td><td class="n">28</td><td class="n pos">186</td><td class="n pos">%11</td></tr>
+<tr><td>Orbit Lux</td><td class="n">1.290</td><td class="n">1.075</td><td class="n">461</td><td class="n">230</td><td class="n">107</td><td class="n">17</td><td class="n">108</td><td class="n">22</td><td class="n pos">131</td><td class="n pos">%12</td></tr>
+<tr><td>Orbit</td><td class="n">790</td><td class="n">658</td><td class="n">356</td><td class="n">141</td><td class="n">107</td><td class="n">17</td><td class="n">66</td><td class="n">18</td><td class="n neg">−46</td><td class="n neg">−%7</td></tr>
+</table></div>
+<h3>Küçük parti (50–100 adet)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th class="n">Fiyat</th><th class="n">Ürün</th><th class="n">Kâr / adet</th><th class="n">Kâr / net</th></tr>
+<tr><td>Luna Lux</td><td class="n">2.990</td><td class="n">1.457</td><td class="n pos">53</td><td class="n">%2</td></tr>
+<tr><td>Vega</td><td class="n">2.690</td><td class="n">1.143</td><td class="n pos">217</td><td class="n">%10</td></tr>
+<tr><td>Nova</td><td class="n">2.490</td><td class="n">1.211</td><td class="n pos">16</td><td class="n">%1</td></tr>
+<tr><td>Luna</td><td class="n">2.190</td><td class="n">1.193</td><td class="n neg">−134</td><td class="n neg">−%7</td></tr>
+<tr><td>Atlas</td><td class="n">1.990</td><td class="n">1.117</td><td class="n neg">−171</td><td class="n neg">−%10</td></tr>
+<tr><td>Orbit Lux</td><td class="n">1.290</td><td class="n">690</td><td class="n neg">−99</td><td class="n neg">−%9</td></tr>
+<tr><td>Orbit</td><td class="n">790</td><td class="n">538</td><td class="n neg">−228</td><td class="n neg">−%35</td></tr>
+</table></div>
+
+<h3>Başa baş fiyatları (KDV dahil)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th class="n">Küçük parti</th><th class="n">Seri</th></tr>
+<tr><td>Luna Lux</td><td class="n">2.900</td><td class="n">2.050</td></tr>
+<tr><td>Luna</td><td class="n">2.430</td><td class="n">1.730</td></tr>
+<tr><td>Nova</td><td class="n">2.470</td><td class="n">1.750</td></tr>
+<tr><td>Vega</td><td class="n">2.310</td><td class="n">1.630</td></tr>
+<tr><td>Atlas</td><td class="n">2.300</td><td class="n">1.660</td></tr>
+<tr><td>Orbit Lux</td><td class="n">1.470</td><td class="n">1.060</td></tr>
+<tr><td>Orbit</td><td class="n">1.200</td><td class="n">880</td></tr>
+</table></div>
+
+<h3>2.990 TL'lik Luna Lux'un parası nereye gidiyor (seri)</h3>
+<div class="bar"><span>Ürün maliyeti 978</span><i class="c" style="width:39%"></i></div>
+<div class="bar"><span>Komisyon 532</span><i style="width:21%"></i></div>
+<div class="bar"><span>Reklam 249</span><i style="width:10%"></i></div>
+<div class="bar"><span>Kargo + iade 165</span><i style="width:7%"></i></div>
+<div class="bar"><span>Stopaj + hizmet 36</span><i style="width:1.5%"></i></div>
+<div class="bar"><span>Kâr 532</span><i class="c" style="width:21%;background:var(--pos)"></i></div>
+<p class="note">Yüzdeler KDV hariç net satışa (2.492 TL) göredir. Satış fiyatındaki 498 TL KDV, malzeme ve fatura KDV'leri düşüldükten sonra devlete ödenir.</p>
+
+<h2>Öneriler</h2>
+<ul>
+<li><b>Fiyat bandı:</b> sırt çantaları 2.200–3.000 TL. Luna Lux 2.990, Vega 2.690, Nova 2.490, Luna 2.190–2.390, Atlas 1.990–2.190. Lucina'nın (2.000–2.600) biraz üstünde ve ithal markaların çok altında.</li>
+<li><b>Seri üretimsiz kârlılık yok.</b> İlk partide en az 300 adet için kumaşı rulo, fermuarı metre, aksesuarı kutu olarak almak gerekiyor. Az model ve çok adetle başlamak daha güvenli: örneğin Luna Lux + Vega + Nova.</li>
+<li><b>Orbit:</b> tek başına 790 TL'de zarar ediyor ve 650 TL'nin altında satılan ithal ürünlerle yarışıyor. Üç seçenek var:
+  <ul>
+    <li>sırt çantasının yanına “set” olarak eklemek (tek kargo, tek komisyon tabanı);</li>
+    <li>yalnızca Orbit Lux'u 1.290 TL'den satmak;</li>
+    <li>portföyden çıkarmak.</li>
+  </ul></li>
+<li><b>Vega'ya termal biberon gözü eklemek</b> rakip standardıyla aynı seviyeye getirir ve maliyeti ~20–30 TL artırır.</li>
+<li><b>Askı aparatı ve alt açma minderini ürünle birlikte vermek</b> rakiplerin ana satış argümanı. Maliyeti küçük, dönüşüme etkisi büyük olabilir. Etkisi ölçülmedi.</li>
+<li><b>İlk 3 ay:</b> reklam payını %10 yerine %15–20 planlayın; yorum sayısı sıfırken dönüşüm düşük olur. Kâr ilk partide düşük çıkar.</li>
+</ul>
+
+<h2>Kesinleştirilmesi gerekenler</h2>
+<ul>
+<li>Trendyol satıcı panelinde “Bebek Bakım Çantası” kategorisinin komisyon oranı ve tabanı (KDV dahil mi hariç mi).</li>
+<li>İsa'dan model başına fason dikim teklifi. Ya da bir prototipte kesim + dikim süresinin dakika olarak ölçülmesi.</li>
+<li>Siteler/Ulus toptancılarından yazılı fiyat:
+  <ul>
+    <li>Kumaş: metalik ve sedefli PU suni deri, süet görünümlü PU, 600D su itici kumaş, astar.</li>
+    <li>Yalıtım ve dolgu: folyo+EPE termal astar, sünger.</li>
+    <li>Aksesuar: metre fermuar (YKK ve yerli), kolon, metal aksesuar seti, USB modülü, logolu deri etiket (minimum sipariş miktarıyla).</li>
+  </ul></li>
+<li>Vega setinin (alt açma pedi, mini el çantası, kirli çantası) malzeme ve işçilik maliyeti.</li>
+<li>Gerçek paket ölçüsüyle desi (8 desi varsayıldı; 6 desiye inerse adet başı ~17 TL kazanç).</li>
+<li>Mali müşavirle KDV oranı (genel %20 mi, bazı kaynaklardaki %10 mu) ve stopaj mahsubu.</li>
+</ul>
+
+<h2>Kaynaklar</h2>
+<div class="src">
+<p><b>Pazar verisi:</b> Trendyol arama sonuçları, 13.12.2026: “anne bebek bakım çantası” (en çok satan, 120 ilan), “deri bebek bakım sırt çantası” (81), “termal mama çantası” (73), “bebek bakım çantası” fiyata göre azalan (88). Hepsiburada “anne bebek bakım çantası” çok satanlar, 13.12.2026. Disanuva ürün sayfası (favori sayısı).</p>
+<p><b>Malzeme:</b> Trendyol malzeme ilanları, 13.12.2026 (suni deri döşemelik 144–807 TL/m; tela 100–185 TL/m; hazır metal fermuar 30–45 cm 42–75 TL; polyester kolon 4 cm 28 TL/m; D-halka 3–8 TL; karabina 37–200 TL; toz torbası 35–90 TL; koli 40×30×15 ~66–75 TL/adet). kumasci.com PU suni deri 354–708 TL/m. Asgari ücret 2026. Armut fason dikim teklifleri. Ayrıntı: <code>research/costs/materials-labor.md</code>.</p>
+<p><b>Pazaryeri giderleri:</b></p>
+<ul>
+<li><a href="https://www.ideasoft.com.tr/trendyol-komisyon-oranlari/">ideasoft: Trendyol komisyon oranları</a> (12.10.2026)</li>
+<li><a href="https://www.parasut.com/blog/trendyol-kargo-ucretleri">Paraşüt: Trendyol kargo ücretleri</a> (desi tablosu 5.10.2026)</li>
+<li><a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt: komisyon ve hizmet bedeli</a></li>
+<li><a href="https://orgtr.org/alisveris-cantasi-kdv-orani-ggm/">Gümrükler GM: çanta KDV oranı</a></li>
+<li><a href="https://webrazzi.com/2024/12/23/e-ticarette-stopaj-orani-yuzde-1-olarak-belirlendi/">Webrazzi: e-ticaret stopajı %1</a></li>
+<li><a href="https://www.ideasoft.com.tr/hepsiburada-komisyon-oranlari/">ideasoft: Hepsiburada komisyon oranları</a></li>
+<li><a href="https://www.ideasoft.com.tr/amazon-komisyon-oranlari/">ideasoft: Amazon komisyon oranları</a></li>
+</ul>
+<p>Ayrıntı: <code>research/costs/marketplace-fees.md</code>. Trendyol'un kendi satıcı sayfalarına erişilemedi; rakamlar üçüncü taraf kaynaklardandır.</p>
+<p><b>Hesap modeli:</b> <code>research/costs/model.py</code> (her varsayım tek satırda değiştirilebilir).</p>
+</div>
+
+
+</section>
+<section id="tedarik">
+<h2 id="ureticiler">Fason üreticiler</h2>
+<p>İletişim bilgileri yalnızca firmaların kendi sayfalarında görülenlerdir. Görülmeyenler “bulunamadı” diye yazıldı. MOQ, kapasite ve “kendi üretimimiz” ifadeleri firma beyanıdır, doğrulanmadı. Kimseyle iletişime geçilmedi.</p>
+<div class="scroll"><table>
+<thead><tr><th>Firma</th><th>Şehir · adres</th><th>Telefon</th><th>E-posta</th><th>Web / Instagram</th><th>Ne üretiyor</th><th>Fason / MOQ</th><th>Not</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="8">Önce bunlar</td></tr>
+<tr><td>Zanat Çanta</td><td>İstanbul · Bayrampaşa, Altıntepsi Mah. Ardaturan Cad. No 48-50A</td><td>+90 535 686 89 99 (WhatsApp)</td><td>alpergursoz@zanatcanta.com</td><td>zanatcanta.com · @zanatcanta</td><td>Suni/gerçek deri kadın çantası, sırt, bebek bakım çantası</td><td>Evet, yalnızca fason: tasarım, numune, seri · MOQ 500/model (renklere bölünebilir)</td><td>Bebek çantası + suni deri; en uygun profil</td></tr>
+<tr><td>Bagworld Saraciye</td><td>İstanbul · Küçükçekmece, Kemalpaşa Mah. Bağlar Cad. 3. Can Sok. No 10-12B</td><td>+90 212 909 42 04</td><td>info@bagworld.com.tr</td><td>bagworld.com.tr</td><td>600D anne bebek çantası, laptop, termal</td><td>Özel üretim (ölçü, malzeme, logo) · MOQ 200 adet, 15–20 gün</td><td>Numune ücreti siparişte iade (beyan)</td></tr>
+<tr><td>Viora Bags</td><td>İstanbul · Zeytinburnu, Çırpıcı Mah. Modabağ A Sok. No 7/A</td><td>0 553 019 58 01</td><td>bagsviora@gmail.com</td><td>cantaimalatci.com</td><td>Anne-bebek, sırt, laptop, termal</td><td>Evet, markalara fason</td><td>Ürün yelpazesi çok geniş</td></tr>
+<tr><td>Chepni Tekstil Tasarım</td><td>İstanbul · Avcılar, Gümüşpala Mah. Kaynata Sok. No 5/1</td><td>0212 671 61 33 · 0 532 067 32 81</td><td>info@chepni.com.tr</td><td>chepni.com.tr</td><td>Anne-bebek, sırt, laptop, taktik</td><td>Özel tasarım</td><td>Sırt çantası dikim tecrübesi</td></tr>
+<tr><td>PromosyonÇantam</td><td>Ankara · Ulus, Hisarparkı Cad. Çantacılar Sok. Kılıçay İş Hanı No 3-136</td><td>+90 553 324 35 86 (WhatsApp)</td><td>bulunamadı</td><td>promosyoncantam.com.tr</td><td>Sırt, termal, bez, fuar çantası</td><td>Evet: kalıp, numune, seri; sizin kumaşınızla da · MOQ 100 (özel üretimde daha az), 7–15 iş günü</td><td>Ankara&#x27;daki en net fason teklifi; numune ücreti siparişte iade</td></tr>
+<tr><td>Mega Everest (Uçar Tekstil)</td><td>İstanbul · Zeytinburnu, Sümer Mah. 3. Sok. No 10</td><td>0 535 568 48 63 (WhatsApp)</td><td>mega.everest.@gmail.com (sayfada böyle)</td><td>megaeverest.com</td><td>Termal/soğutucu çanta, sırt, laptop</td><td>Evet, şartnameye göre</td><td>Orbit için en uygun aday</td></tr>
+<tr><td>Akgül Çanta (Woys Bags)</td><td>Adana (bölge dışı) · Seyhan, Kocavezir Mah. Karacaoğlan Cad. Kocavezir İşhanı No 5/1002</td><td>+90 543 695 11 31</td><td>marketing@akgulcanta.com.tr</td><td>akgulcanta.com.tr · @akgultoptancanta</td><td>Anne-bebek çantası 630/670D, termal folyo, 24 renk</td><td>Evet, fason + ihracat · MOQ Teklifle</td><td>Bebek çantasında en uzman; referans</td></tr>
+<tr class="grp"><td colspan="8">İkinci tur</td></tr>
+<tr><td>Oceans Bag</td><td>İstanbul · Adres bulunamadı</td><td>bulunamadı</td><td>bulunamadı</td><td>europages kaydı</td><td>Suni/gerçek deri el ve sırt çantası</td><td>Evet, private label</td><td>1973&#x27;ten beri, 7.000 çanta/ay (beyan)</td></tr>
+<tr><td>Yedideri</td><td>İstanbul · İkitelli OSB, Aykosan 4&#x27;lü B Blok No 1 B Kat 2 İç Kapı 163</td><td>+90 552 626 88 07</td><td>bulunamadı</td><td>yedideri.com · @yedideri</td><td>Hakiki deri çanta, cüzdan, deri etiket</td><td>Evet, fason + private label · MOQ 50+</td><td>Düşük MOQ; logolu deri etiket için de aday</td></tr>
+<tr><td>Gençler Çanta</td><td>İstanbul · Bayrampaşa, Terazidere Mah. Filiz Sok. No 195/A (197/A da geçiyor)</td><td>+90 212 567 92 65</td><td>gencler@genclercanta.com</td><td>genclercanta.com · @genclercanta</td><td>Promosyon anne-bebek, sırt, termal, laptop</td><td>Özel tasarım · MOQ 200–500, 3–6 hafta</td><td>Promosyon ağırlıklı</td></tr>
+<tr><td>Net Bilişim</td><td>İstanbul · Adres bulunamadı</td><td>0850 259 41 01</td><td>bulunamadı (form)</td><td>netbilisim-tr.com</td><td>Sırt, laptop, evrak</td><td>Evet, markalara fason · MOQ “Düşük” (rakam yok)</td><td>Promosyon ağırlıklı</td></tr>
+<tr><td>Çanta Shop (EYE)</td><td>İstanbul · Zeytinburnu, Sümer Mah. Adnan Kahveci Sok. No 75/A</td><td>0212 529 23 24 · 0532 055 07 25</td><td>sayfada gizli</td><td>cantashop.net · @cantashopnet_</td><td>Sırt, laptop, termos, deri, seyahat</td><td>Evet, fason; Pantone eşleme</td><td>50.000/ay (beyan)</td></tr>
+<tr><td>Okyanus Çanta</td><td>İstanbul · Adres bulunamadı</td><td>0212 582 59 99 · 0553 853 24 33</td><td>okyanus@promosyoncantaimalati.com</td><td>promosyoncantaimalati.com</td><td>Sırt, laptop, termal, suni deri, anne-bebek</td><td>Evet, marka etiketi, gizlilik · MOQ “Esnek”</td><td>20+ yıl (beyan)</td></tr>
+<tr><td>Aras Çanta</td><td>İstanbul · Zeytinburnu, Sümer Mah. 9/2 Sok. No 4/A</td><td>0212 664 51 30</td><td>info@arascanta.com</td><td>arascanta.com</td><td>Sırt, laptop, anne-bebek, termal, öğle yemeği</td><td>Özel logo ve tasarım</td><td>1995&#x27;ten beri</td></tr>
+<tr><td>M&amp;W (Marka Teknoloji)</td><td>İstanbul · Adres bulunamadı (0216 hattı)</td><td>0 554 542 24 25 · 0216 370 91 54</td><td>info@markateknoloji.com.tr</td><td>mw.com.tr</td><td>Anne-bebek el/sırt çantası, organizer</td><td>Özel üretim · MOQ 1.000</td><td>MOQ yüksek</td></tr>
+<tr><td>Moye Çanta</td><td>Ankara · Altındağ, Zübeyde Hanım 643. Sok. No 6/G</td><td>0507 715 45 83 · 0530 579 45 83</td><td>sayfada gizli</td><td>moyecanta.com · @moyecanta</td><td>27 anne-bebek modeli (termo astarlı), sırt, termal</td><td>Fason belirtilmemiş; logo baskı</td><td>Ankara&#x27;da bebek çantası listeleyen tek firma</td></tr>
+<tr><td>Çanta Grup Deri (CantaCenter)</td><td>Ankara · Ulus, Hisarparkı Cad. Çantacılar Sok. 4/A</td><td>0312 310 56 76 · 0532 203 78 44</td><td>cantacenter@hotmail.com</td><td>cantacenter.com.tr</td><td>İş, kadın, sırt, laptop çantası</td><td>Belirtilmemiş</td><td>1992&#x27;den beri</td></tr>
+<tr class="grp"><td colspan="8">Düşük öncelik / yalnız belirli iş</td></tr>
+<tr><td>Bumink Çanta</td><td>İstanbul · Zeytinburnu, Çırpıcı Mah. Modabağ 1. Sok. No 37</td><td>+90 536 375 92 71</td><td>bulunamadı</td><td>cantaimalatcisi.com</td><td>Promosyon bebek bakım çantası</td><td>Belirtilmemiş</td><td>Toptan</td></tr>
+<tr><td>Anka Çanta</td><td>İstanbul · Esenler, Oruçreis Mah. Tekstilkent Cad. 10AK B03 Blok 105-52</td><td>0553 466 63 86</td><td>info@ankacanta.com.tr</td><td>ankacanta.com.tr · @ankacantatoptan</td><td>Bez, sırt, laptop, anne-bebek</td><td>Belirtilmemiş</td><td>Toptancı mı üretici mi belirsiz</td></tr>
+<tr><td>Nezni Tekstil</td><td>İstanbul · Bayrampaşa, İsmetpaşa Mah. Hisar Sok. Üstün İş Hanı No 20 D 7</td><td>+90 554 226 35 38</td><td>sales@nezni.com</td><td>nezni.com.tr</td><td>Termal/soğutucu çanta, bez, sırt</td><td>Özel üretim</td><td>Termal yedek aday</td></tr>
+<tr><td>TermBag</td><td>İstanbul · Ümraniye, Yukarı Dudullu Mah. 18 Mart Cad. No 9/13A</td><td>+90 216 208 44 32</td><td>info@termalcanta.com</td><td>termalcanta.com</td><td>20–52 L termal çanta</td><td>Belirtilmemiş</td><td>Büyük hacimli</td></tr>
+<tr><td>Acil Çanta</td><td>İstanbul · Zeytinburnu, Veliefendi 74/B Çıkmaz Sok. 5A</td><td>0212 664 99 10 · 0530 880 99 11</td><td>sayfada gizli</td><td>acilcanta.com · @acilcanta</td><td>Promosyon sırt, laptop, bez</td><td>Belirtilmemiş</td><td>Promosyon</td></tr>
+<tr><td>Glowleather Atelier</td><td>İstanbul · Adres bulunamadı</td><td>bulunamadı</td><td>bulunamadı (form)</td><td>glowleatheratelier.com</td><td>Hakiki deri çanta</td><td>Evet, numune + seri · MOQ Rakam yok</td><td>Yalnızca deri</td></tr>
+<tr><td>Hibo Çanta</td><td>İstanbul · Fatih, Aydın Saray İş Hanı 6/Z-23, Tiyatro Cd.</td><td>0 552 361 15 08</td><td>bulunamadı</td><td>hibocanta.com · @cantahibo</td><td>Suni deri kadın çantası</td><td>Fason yok, toptan · MOQ 15</td><td>Toptancı</td></tr>
+<tr><td>Naturel Çanta</td><td>Ankara · Ulus, Çantacılar Sok. Kılıç Ay Çarşısı Alt Kat No 159</td><td>0507 735 01 40</td><td>bulunamadı</td><td>naturelcantatamiri.com</td><td>Teknik/özel üretim çanta, termal</td><td>Özel üretim</td><td>Teknik çanta ağırlıklı</td></tr>
+<tr><td>Kenan Çanta</td><td>Ankara · Ulus, Çantacılar Sok. No 12/1</td><td>+90 312 311 09 31</td><td>sayfada gizli</td><td>kenancanta.com.tr</td><td>Sırt, evrak, laptop</td><td>Belirtilmemiş</td><td>Üretici mi satıcı mı belirsiz</td></tr>
+<tr><td>Ankara Bez Çanta</td><td>Ankara · İvedik OSB, Matbaacılar Sit. 1515. Sok. No 22</td><td>0312 394 58 09 · 0532 386 86 29</td><td>info@ankarabezcanta.com</td><td>ankarabezcanta.com</td><td>Bez/kanvas çanta</td><td>Belirtilmemiş</td><td>Yalnızca toz torbası/bez için</td></tr>
+<tr><td>Başkent Çanta</td><td>Ankara · Hacıbayram (açık adres doğrulanamadı)</td><td>0312 311 91 35 (yalnız arama özetinde)</td><td>bulunamadı</td><td>baskentcanta.com</td><td>Perakende deri çanta, valiz</td><td>Yok</td><td>Düşük öncelik</td></tr>
+<tr><td>Mert Çanta</td><td>İstanbul · Güngören, Ahmet Kutsi Tecer Cad. No 8/B (dizin)</td><td>bulunamadı</td><td>bulunamadı</td><td>bulunamadı</td><td>Deri çanta, bavul (dizin)</td><td>Belirtilmemiş</td><td>Yalnızca dizin kaydı</td></tr>
+</tbody></table></div>
+<div class="box"><b>Ankara notu:</b> Ulus Çantacılar Sokağı'nda 300–400 firma olduğu yazılıyor (TRT Haber, 2023), ama çoğunun web sitesi yok. İnternette Ankara'da premium PU bebek çantası yapan bir atölye bulunamadı. En iyi yol, İsa ile birlikte Ulus'u yerinde gezmek ya da Ankara Ayakkabıcılar ve Çantacılar Esnaf Odası'ndan üye listesi istemek. Google Maps, Instagram, Armut ve ITO/ATO dizinleri bu araştırmada okunamadı; oradaki atölyeler listede yok.</div>
+
+<h3>Atölyeye sorulacak sekiz soru</h3>
+<ol>
+<li>Son 12 ayda ürettikleri bebek çantalarının fotoğrafları ve malzemesi (PU, metalik PU, 600D).</li>
+<li>Malzemeyi kendileri mi alıyor, yoksa bizim getirdiğimiz kumaşla mı dikiyor (sadece dikim)? Hangi fermuar markası (YKK mı)?</li>
+<li>Model ve renk başına MOQ. Adet renklere bölünebiliyor mu?</li>
+<li>Kalıp, numune, logo ve etiket ücretleri ayrı mı? Siparişte düşülüyor mu? Kalıbın sahibi kim?</li>
+<li>Numune süresi, seri üretim süresi, kapora oranı, hatalı ürünün iadesi.</li>
+<li>Termal göz: yalıtım malzemesi (alüminyum folyo, PEVA), dikiş, test raporu (nikel, azo, ftalat).</li>
+<li>Gizlilik sözleşmesi ve tasarımın başkasına üretilmemesi.</li>
+<li>Atölye ziyareti ve aynı anda çalıştığı marka sayısı.</li>
+</ol>
+<p>Bulunan süreler:</p>
+<ul>
+<li>PromosyonÇantam: numune onayından sonra 7–15 iş günü.</li>
+<li>Bagworld: 200 adette 15–20 gün.</li>
+<li>Gençler Çanta: onaydan sonra 3–6 hafta.</li>
+</ul>
+<p>Numune ve kalıp ücreti için hiçbir sayfada TL rakamı bulunamadı; teklif almadan bilinemez.</p>
+
+<h2 id="tedarikciler">Malzeme tedarikçileri</h2>
+<div class="scroll"><table>
+<thead><tr><th>Firma</th><th>Yer</th><th>Telefon</th><th>E-posta</th><th>Web</th><th>Ne satıyor</th></tr></thead>
+<tbody>
+<tr><td>Pala Suni Dericilik</td><td>İstanbul · Bayrampaşa</td><td>+90 212 674 01 07 · +90 533 020 83 48</td><td>international@palasunideri.com</td><td>palasunideri.com</td><td>Çantalık suni deri</td></tr>
+<tr><td>Şahin Suni Deri</td><td>İstanbul</td><td>0212 771 41 40 · 0212 517 11 85</td><td>info@sahinsunideri.com</td><td>sahinsunideri.com</td><td>Suni deri imalat + toptan (metalik PU sorulmalı)</td></tr>
+<tr><td>Sefa Fermuar (YKK bayii)</td><td>İstanbul · Merter</td><td>0212 637 44 70 · 0212 637 65 66</td><td>info@sefafermuar.com.tr</td><td>sefafermuar.com.tr · @sefa.fermuar</td><td>YKK metal/spiral fermuar, çıtçıt, perçin</td></tr>
+<tr><td>Ferpa Fermuar</td><td>İstanbul · Fatih (randevuyla)</td><td>+90 536 776 54 45 (WhatsApp)</td><td>form</td><td>ferpa.net</td><td>Fermuar, halka, toka, kanca, tela, astar</td></tr>
+<tr><td>VİP Çanta Aksesuar</td><td>İstanbul · Beyazıt, Tiyatro Cad. No 38</td><td>0541 654 06 89 · 0212 517 17 37</td><td>info@vipcantaksesuar.com</td><td>vipcantaksesuar.com</td><td>Kilit, halka, toka, zincir, fermuar, mıknatıs</td></tr>
+<tr><td>PNR Çanta &amp; Aksesuar</td><td>İstanbul · Beylikdüzü</td><td>+90 553 344 00 09</td><td>bulunamadı</td><td>pnrcantaksesuar.com · @pnrcantaksesuar</td><td>Metal aksesuar, kulp, kordon, taban</td></tr>
+<tr><td>Erdal Dericilik</td><td>Ankara (0312 hattı; şehir sayfada yok)</td><td>0312 311 67 11</td><td>bulunamadı</td><td>cantamalzemeleri.com</td><td>Suni deri, tela, fermuar, metal/plastik aksesuar</td></tr>
+<tr><td>Çantayap</td><td>İzmir · Kemeraltı (yedek)</td><td>+90 533 595 54 84</td><td>bulunamadı</td><td>cantayap.com.tr</td><td>Suni deri, fermuar, kulp, zincir, toka</td></tr>
+</tbody></table></div>
+<p class="note">Semt rehberi (Hibo Çanta ve Adapte Dijital yazıları):</p>
+<ul class="note">
+<li>Deri ve suni deri kesim: Zeytinburnu, Kazlıçeşme, Merkezefendi.</li>
+<li>Kumaş ve kanvas atölyeleri: Merter, Güngören.</li>
+<li>Toka ve fermuar: Tahtakale, Eminönü, Laleli, Beyazıt.</li>
+</ul>
+
+<h2 id="teknik">Üreticiye verilecekler: teknik dosya ve kalıp</h2>
+<div class="box"><b>Kalıp şablonu konusunda önemli:</b> İnternetteki bebek çantası kalıpları (Sew4Home, ByAnnie, Sew Much Ado, CrazyPatterns ve benzerleri) hobi içindir. Çoğu seri üretimi yasaklıyor ya da ayrı lisans istiyor. Laptop sırt çantası ve termal yemek çantası için ticari lisanslı, ölçülü kalıp, çanta için de hazır DXF dosyası bulunamadı. Bu yüzden doğru yol, fotoğraflardan ve ölçülerden <b>kendi kalıbımızı bir modeliste ya da atölyeye çizdirmek</b> ve mülkiyetini sözleşmeyle almak. Hazır kalıplar yalnızca ölçü fikri vermek için kullanılabilir.</div>
+<h3>Kalıp nasıl yaptırılır</h3>
+<ul>
+<li>Ankara ve İstanbul'da Armut'ta modelist ilanları var: Mamak, Keçiören, Kızılay, Ataşehir, Şişli, Tuzla. Gerber AccuMark ve NOVOCUT kullananlar var, e-postayla teslim ediyorlar. Ancak ilanlar giyim ağırlıklı; çanta kalıbı fiyatı bulunamadı.</li>
+<li>Teklif isterken sorulacaklar: çanta deneyimi, DXF ve 1:1 PDF çıktı, mulaj (kâğıt ya da Amerikan bezi deneme), prototip dahil mi.</li>
+<li>Pratik yol: Zanat Çanta ve PromosyonÇantam gibi atölyeler kalıp ve numuneyi kendileri yapıyor. Sözleşmeye “kalıp Spacehugo'nundur, dijital kopyası teslim edilir” maddesi yazılmalı.</li>
+</ul>
+
+<h3>Teknik dosyada (tech pack) olması gereken 15 belge, her model için</h3>
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Belge</th><th>İçerik</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Kapak</td><td>Model adı ve kodu, sürüm, tarih, ölçü, renk seçenekleri</td></tr>
+<tr><td>2</td><td>Teknik çizim</td><td>Ön, arka, yan, üst ve iç görünüm; cep ve bölme yerleri, ölçü okları</td></tr>
+<tr><td>3</td><td>Ölçü tablosu</td><td>En, boy, derinlik, askı uzunluğu ve eni, cep ölçüleri, her ölçüye tolerans (± cm)</td></tr>
+<tr><td>4</td><td>Malzeme listesi (BOM)</td><td>Dış yüzey, astar, tela, sünger, termal astar, fermuar, aksesuar, etiket, ambalaj; birim sarfiyat ve tedarikçi</td></tr>
+<tr><td>5</td><td>Renk ve malzeme numuneleri</td><td>Kumaş ve PU parçaları, Pantone kodları, doku</td></tr>
+<tr><td>6</td><td>Aksesuar şartnamesi</td><td>Fermuar no ve marka, çekici, toka, halka, karabina, USB modülü, askı bağlantısı; renk ve kaplama</td></tr>
+<tr><td>7</td><td>Dikiş ve yapı</td><td>Dikiş tipi, cm başına dikiş sayısı, iplik no ve rengi, punteriz (takviye) yerleri, kenar bitimi (boya, katlama, biye)</td></tr>
+<tr><td>8</td><td>Logo ve marka</td><td>Yeri, ölçüsü, yöntemi (kabartma, metal plaka, dokuma etiket, baskı), vektör dosya</td></tr>
+<tr><td>9</td><td>Etiketler</td><td>Malzeme ve bakım etiketi, üretici ve marka bilgisi, yeri</td></tr>
+<tr><td>10</td><td>Ambalaj</td><td>Toz torbası, kutu, katlama, barkod yeri, koli adedi ve ölçüsü</td></tr>
+<tr><td>11</td><td>Kalite kontrol</td><td>Kabul kriteri (AQL), fermuar, USB ve taşıma yükü testleri</td></tr>
+<tr><td>12</td><td>Maliyet sayfası</td><td>İşçilik, malzeme, aksesuar, ambalaj, fire (bizde: <code>research/costs/model.py</code>)</td></tr>
+<tr><td>13</td><td>Numune planı</td><td>Prototip, prova, üretim öncesi numune; her tur için yazılı onay</td></tr>
+<tr><td>14</td><td>Ticari şartlar</td><td>Termin, kapora ve bakiye, MOQ, fire payı, kusurlu ürün</td></tr>
+<tr><td>15</td><td>Gizlilik ve mülkiyet</td><td>Gizlilik sözleşmesi, kalıp ve tasarımın mülkiyeti, rakibe aynı modelin yapılmaması</td></tr>
+</tbody></table></div>
+<p class="note">Kaynaklar: <a href="https://techpacker.com/blog/design/how-to-create-a-tech-pack-for-a-handbag/">Techpacker</a>, <a href="https://www.onbrandplm.com/blog/handbag-tech-pack">OnbrandPLM</a>, <a href="https://www.bommestudio.com/blog/tech-pack-vs-spec-sheet">Bomme Studio</a>. Dikiş sayısı ve AQL değerleri (ör. majör 2,5 / minör 4,0) yaygın uygulamadır, çantaya özel kaynak bulunamadı.</p>
+
+<h3>Fason sözleşmesinde olması gerekenler</h3>
+<ul>
+<li>Taraflar ve ürün listesi; teknik dosyalar ek olarak.</li>
+<li>Fiyat ve KDV, kapora ve bakiye.</li>
+<li>Termin ve gecikme cezası.</li>
+<li>Numune onay süreci; kalite, AQL ve ret hakkı; fire payı.</li>
+<li>Malzemeyi kim alıyor.</li>
+<li>Kalıp ve tasarımın mülkiyeti; gizlilik.</li>
+<li>Depolama ve sigorta; fesih.</li>
+</ul>
+<p>Bu liste genel uygulamadan derlendi; bir avukata baktırılmalı.</p>
+
+<h3>Sizin henüz bilmediğiniz ama gereken diğer şeyler</h3>
+<div class="cols">
+<div><h3>Hukuki koruma</h3><ul>
+<li><b>Marka tescili</b> (TÜRKPATENT, 2026): 1. sınıf başvuru 2.820 TL, her ek sınıf 3.150 TL, tescil 7.010 TL. Bu ücretlere harç ve KDV dahil değil. Çanta sınıfı Nice 18.</li>
+<li>Trendyol, kendi markayla satış için tescil belgesi istiyor. Belge yoksa ilanlar kapatılabiliyor (üçüncü taraf blog).</li>
+<li><b>Tasarım tescili</b>: tek tasarım yaklaşık 1.730 TL. Bu rakam resmî tablodan okunamadı. Atölyeye teknik dosya vermeden önce yapılmalı.</li>
+</ul></div>
+<div><h3>Barkod ve ilan</h3><ul>
+<li>Trendyol'da her renk ve varyant için ayrı barkod şart.</li>
+<li>GS1 Türkiye barkodu zorunlu görünmüyor, ama bazı kanallar onu istiyor. 2026 ücreti bulunamadı.</li>
+<li>“Bebek Bakım Çantası” kategorisinin zorunlu alanları satıcı panelinde görülmeli. Bebek ürünlerinde ek belge istenebiliyor.</li>
+</ul></div>
+<div><h3>Malzeme güvenliği</h3><ul>
+<li>PU, astar ve fermuar tedarikçilerinden azo boya, ftalat ve KKDİK (REACH) test raporu istenmeli. Bebek ürünü olduğu için iade ve şikâyet riskini azaltır.</li>
+<li>Termal yemek çantasının (Orbit) astarı gıdaya temas eder. Türk Gıda Kodeksi 2019/44 kapsamında tedarikçiden gıda ile temas uygunluk beyanı ve migrasyon raporu istenmeli.</li>
+</ul></div>
+<div><h3>Etiket</h3><ul>
+<li>Türkçe ürün etiketi gerekli: marka, üretici bilgisi, malzeme, bakım talimatı.</li>
+<li>Elyaf Yönetmeliği'nin çantayı kapsayıp kapsamadığı doğrulanamadı; güvenli yol malzeme oranını yazmak.</li>
+<li>Çantanın zorunlu garanti belgesi listesinde olup olmadığı bulunamadı. Yasal 2 yıllık ayıp sorumluluğu her durumda geçerli.</li>
+</ul></div>
+</div>
+
+<h2 id="mevzuat">Mevzuatta doğrulanamayanlar</h2>
+<ul>
+<li>2026/17 sayılı Anne ve Bebek Ürünleri tebliği “çocuk bakım ürünleri”ni kapsıyor, ama çantanın kapsamda olup olmadığı bulunamadı. Tebliğ ithal ürünler içindir; yerli üretimi doğrudan bağlamaz.</li>
+<li>Çanta için CE işareti gerektiğine dair bir şey bulunamadı.</li>
+<li>Bu üç konu bir mali müşavir ya da Ticaret Bakanlığı ile teyit edilmeli.</li>
+</ul>
+
+<h2 id="rakipler">Rakip analizi (Trendyol, 14.12.2026)</h2>
+<p>Yöntem: Trendyol'da 24 aramada 174 ürün sayfası okundu. Her sayfadan şunlar alındı:</p>
+<ul>
+<li>favori sayısı;</li>
+<li>sepetindeki kişi sayısı;</li>
+<li>Trendyol'un gösterdiği “son 24 saatte X kişi görüntüledi” sayısı (yalnızca popüler ilanlarda çıkıyor);</li>
+<li>puan sayısı ve satıcı adı.</li>
+</ul>
+<p>“3 günde X ürün satıldı” rozeti bebek bezi ve ıslak mendil gibi ürünlerde görünüyor, hiçbir çantada görünmüyor. Çanta ilanları bu rozetin eşiğinin altında satıyor; eşik bilinmiyor.</p>
+<div class="scroll"><table>
+<thead><tr><th>Marka</th><th>Satıcı</th><th>Fiyat (TL)</th><th>Puan</th><th>Puan sayısı</th><th>Tahmini satış (adet/ay)</th><th>Tahmini ciro (TL/ay)</th><th>Avantajları</th><th>Dezavantajları</th></tr></thead>
+<tbody>
+<tr><td>Lui Baby (+ alt marka Elite Seal Luna)</td><td>Lui Baby (kendi mağazası)</td><td>530–1.190</td><td>4,4–4,8</td><td>14.256</td><td>1.000–2.700</td><td>0,9–2,3 M</td><td>Pazarın en çok yorumlu markası; askı aparatı, alt açma matı, anahtarlık hediyeli setler; 15+ ilan, çok renk; düşük fiyat</td><td>Kumaş, sıradan görünüm; marka hikâyesi yok; düşük fiyat premium algıyı engelliyor</td></tr>
+<tr><td>Little Baby (Marla, Oysbella, Elsa, Style)</td><td>Miniş Bebe</td><td>550–2.110</td><td>4,3–4,7</td><td>4.707</td><td>1.000–2.800</td><td>0,9–2,4 M</td><td>Geniş fiyat merdiveni (550&#x27;den 2.100&#x27;e); termal model Oysbella; yüksek puan</td><td>Satış bayi mağazasından; marka kimliği zayıf; kumaş</td></tr>
+<tr><td>Northern Fashion (TİRVEM, Ksburda, Genel Markalar)</td><td>Northern Fashion, TİRVEM</td><td>385–1.100</td><td>3,2–3,9</td><td>4.774</td><td>1.000–2.700</td><td>0,6–1,7 M</td><td>En ucuz; yataklı model 1.563 puan; çok satıcı üzerinden yayılım</td><td>Pazarın en düşük puanları (3,2–3,9): kalite şikâyeti; ucuz görünüm</td></tr>
+<tr><td>Lucina (Days, Lily)</td><td>LUCINA (kendi mağazası); Hepsiburada&#x27;da da</td><td>2.000–2.600</td><td>4,5–4,8</td><td>1.124</td><td>~470–3.200 (iki yöntem çok farklı)</td><td>1,2–8,0 M</td><td>Premium bandın lideri; 5 ilanda günde ~3.400 görüntülenme; termal, su geçirmez; HB&#x27;de de güçlü</td><td>Tek ana model; kumaş, deri görünümü yok; fiyat tavanı 2.600</td></tr>
+<tr><td>Elele (Venice 3in1, Flora 2 4in1)</td><td>Elelebaby</td><td>1.640–2.000</td><td>4,7–4,8</td><td>1.393</td><td>470–1.270</td><td>0,8–2,2 M</td><td>3&#x27;ü/4&#x27;ü 1 arada setler; yüksek puan; bebek ürünleri markası güveni</td><td>Kumaş, bebeksi desen; anne stili zayıf</td></tr>
+<tr><td>Özgün Baby / Disanuva</td><td>Avşar Baby, Özgün Baby</td><td>500–2.550</td><td>3,0–4,7</td><td>419</td><td>~90–175 (puana göre); sepet sayıları çok yüksek</td><td>0,1–0,3 M</td><td>Suni deri, deri detay: bize en yakın görünüm; 107 bin favori, 15 bin sepet (Jumbo)</td><td>Puan sayısı az, fiyatlar tutarsız (500 ile 2.550 arası); sepet/favori ile satış arasında büyük fark</td></tr>
+<tr><td>Focux / byhakan</td><td>byHAKAN</td><td>650–1.335</td><td>4,3–4,9</td><td>945</td><td>200–400</td><td>0,1–0,3 M</td><td>Premium kumaş serisi (vizon, krem) sade ve şık</td><td>Düşük hacim; görünürlük az</td></tr>
+<tr><td>Kinder Baby Merlin</td><td>MINIMODA</td><td>1.479</td><td>4,0–4,8</td><td>727</td><td>150–300</td><td>0,2–0,45 M</td><td>Termal, orta-üst fiyat</td><td>Tek model; 5 renk ilanına bölünmüş</td></tr>
+<tr><td>Baby Home Urban</td><td>Ayhan Çocuk</td><td>1.799–1.999</td><td>—</td><td>0</td><td>bulunamadı</td><td>—</td><td>Suni deri, geniş hacim, çok cep: doğrudan Vega/Luna Lux rakibi</td><td>Hiç yorum yok, yeni</td></tr>
+<tr><td>USF</td><td>USF</td><td>732</td><td>4,4</td><td>36</td><td>100–280</td><td>0,1–0,2 M</td><td>Termal biberon gözlü el+sırt çantası</td><td>Az yorum</td></tr>
+<tr><td>Skip Hop (Forma)</td><td>MINIMODA, Minimoon, Minycenter, Yuumi</td><td>3.850–6.900</td><td>4,7–4,9</td><td>436</td><td>90–180</td><td>0,5–1,0 M</td><td>Uluslararası marka, organizer tasarımı, yüksek puan</td><td>Pahalı; distribütör mağazalarında; Türk annesine özel değil</td></tr>
+<tr><td>Lässig</td><td>Welcome Baby, Lamina Baby</td><td>4.000–13.000</td><td>—</td><td>0</td><td>bulunamadı (puan yok)</td><td>—</td><td>Avrupa markası, sürdürülebilir malzeme</td><td>Fiyat çok yüksek; Trendyol&#x27;da neredeyse satış yok</td></tr>
+<tr><td>Keçe organizer (mordesign, Babyjem, Hamur, Yunusoğlu, Evsella)</td><td>çeşitli</td><td>130–690</td><td>4,3–4,8</td><td>~6.500 (mordesign 5.805)</td><td>mordesign tek ilanda günde 964 görüntülenme</td><td>—</td><td>Çok satıyor, ucuz; hediye kategorisi</td><td>Doğrudan rakip değil: çanta içi düzenleyici. Bizim için set/aksesuar fırsatı</td></tr>
+</tbody></table></div>
+
+<h3 id="satis">Satış tahminleri nasıl yapıldı</h3>
+<p>Trendyol satış adedini açıklamıyor. Bu yüzden iki kaba yöntem kullanıldı, ikisi de varsayıma dayanıyor:</p>
+<ul>
+<li><b>A, görüntülenmeden:</b> günlük görüntülenme × 30 × dönüşüm oranı (%1–2,7). ECDB, Trendyol'un genel dönüşüm oranını %2,7 olarak tahmin ediyor. 800–2.500 TL'lik bir çantanın büyük ihtimalle daha düşük dönüştüğünü varsaydım. Görüntülenme yalnızca popüler ilanlarda göründüğü için sonuç, markanın toplam puan sayısına oranlanarak bütün ilanlarına ölçeklendi.</li>
+<li><b>B, puan sayısından:</b> alıcıların %10–20'sinin puan verdiği ve ilanın 24 aydır satışta olduğu varsayıldı. Görüntülenme verisi olmayan markalarda kullanıldı.</li>
+</ul>
+<p>Lucina'da iki yöntem çok farklı sonuç veriyor:</p>
+<ul>
+<li>Görüntülenmeye göre ayda 1.200–3.200 adet.</li>
+<li>Puan sayısına göre (1.124 puan) ayda 470–940 adet.</li>
+</ul>
+<p>Görüntülenmenin bir kısmı reklamdan geliyor olabilir; gerçek rakam büyük ihtimalle bu aralığın alt yarısında. Özgün Baby / Disanuva'da 15.200 kişinin sepetinde olan bir ilanın yalnızca 65 puanı var. Bu, indirim kampanyası ya da sepette bekleme davranışından kaynaklanıyor olabilir; satışa çevirmek için güvenilir değil.</p>
+<p class="note">Kaynak: <a href="https://ecdb.com/resources/sample-data/retailer/trendyol/transaction-kpis">ECDB, Trendyol dönüşüm oranı</a>. Puan oranı için kaynak bulunamadı; varsayımdır. Hesap: <code>research/market/sales_estimate.py</code>.</p>
+
+<h3>Pazar boşlukları ve Spacehugo'nun konumu</h3>
+<div class="cols">
+<div><h3>Fırsatlar</h3><ul>
+<li>Deri görünümlü ve şık bebek çantası pazarında güçlü bir marka yok. Özgün Baby/Disanuva ve Baby Home Urban bu alanda, ama puan sayıları ya çok düşük ya hiç yok.</li>
+<li>2.600–4.000 TL arası neredeyse boş. Lucina 2.600'de bitiyor, Skip Hop ise 3.850'den başlıyor.</li>
+<li>Ucuz segmentte puanlar düşük (Northern Fashion 3,2–3,9). Kalite şikâyeti olan bir pazarda “sağlam ve şık” mesajı işe yarar.</li>
+<li>Keçe organizer'lar çok satıyor (mordesign 133 bin favori). Çantanın içine uyumlu bir organizer, sete eklenecek ucuz bir değer olabilir.</li>
+</ul></div>
+<div><h3>Riskler</h3><ul>
+<li>Sıfır yorumla başlıyoruz. Lui Baby'nin 14 bin puanı var; ilk 100 yorum için reklam ve hediye bütçesi gerekecek.</li>
+<li>Rakiplerin standart paketi var: termal biberon gözü, askı aparatı, alt açma minderi. Bunlar olmazsa ürün eksik görünür.</li>
+<li>Lucina premium bantta hem Trendyol'da hem Hepsiburada'da yerleşik.</li>
+<li>Fiyatımız kitle segmentinin 2–4 katı. Fotoğraf, marka dili ve malzeme bu farkı haklı çıkarmalı.</li>
+</ul></div>
+</div>
+
+<h2>Sonraki adımlar</h2>
+<ol>
+<li>Zanat Çanta, Bagworld, Chepni, Viora ve PromosyonÇantam'a aynı soru listesiyle yazılı teklif isteyin. Orbit için Mega Everest'e ayrıca sorun. Ankara'da İsa ile Ulus'u yerinde gezin.</li>
+<li>Atölyeyle konuşmadan önce marka (Nice 18) ve tasarım başvurusunu yapın; gizlilik sözleşmesini hazırlayın.</li>
+<li>Seçilen model için teknik dosyayı hazırlayın: 15 belge, ilk iş Luna Lux. İsterseniz taslağını ben çıkarabilirim.</li>
+<li>Suni deri (Pala, Şahin) ve fermuar (Sefa, Ferpa) tedarikçilerinden numune kartelası ve test raporu isteyin.</li>
+</ol>
+<p class="note">Ayrıntılı kaynak dosyaları: <code>research/suppliers/manufacturers.md</code>, <code>research/suppliers/techpack-and-compliance.md</code>. Bütün üretici bilgileri firma sayfalarından okundu; arayıp teyit etmeden sipariş vermeyin.</p>
+
+</section>
+<h2 id="plan">Açılacak hesaplar ve iş planı</h2>
+<p>Hesapların hepsi sizin adınıza açılmalı; şifreler ve doğrulama kodları sizde kalır. Kullanıcı adı her yerde aynı olsun: spacehugo.</p>
+<div class="tbl"><table>
+<thead><tr><th>Hesap / kayıt</th><th>Ne için</th><th>Ne zaman</th></tr></thead>
+<tbody>
+<tr><td>Vergi kaydı / şirket</td><td>Trendyol'da satış ve fatura</td><td>Hemen, mali müşavirle</td></tr>
+<tr><td>TÜRKPATENT marka başvurusu</td><td>“spacehugo” adı ve logosu; sınıf 18 (çanta), isteğe bağlı 35</td><td>Hemen, atölyeye gitmeden önce</td></tr>
+<tr><td>Tasarım tescili</td><td>Modellerin biçimini korumak</td><td>Teknik dosya atölyeye gitmeden önce</td></tr>
+<tr><td>Alan adı: spacehugo.com ve .com.tr</td><td>Site ve e-posta</td><td>Hemen</td></tr>
+<tr><td>Kurumsal e-posta</td><td>merhaba@ ve destek@ adresleri</td><td>Hemen</td></tr>
+<tr><td>Instagram işletme hesabı, Facebook sayfası, Meta Business Suite</td><td>Vitrin, mesajlar, reklam</td><td>Hemen</td></tr>
+<tr><td>TikTok, Pinterest, YouTube</td><td>Kullanıcı adını ayırmak, kısa video</td><td>İlk hafta</td></tr>
+<tr><td>Trendyol satıcı hesabı</td><td>İlk satış kanalı; marka tescil belgesi isteniyor</td><td>İlk hafta</td></tr>
+<tr><td>E-fatura / e-arşiv entegratörü</td><td>Pazaryeri faturaları</td><td>Trendyol öncesi</td></tr>
+<tr><td>Barkod (GS1 Türkiye önerilir)</td><td>Her renk için ayrı barkod</td><td>Trendyol öncesi</td></tr>
+<tr><td>Ödeme altyapısı (iyzico, PayTR), ETBİS ve KEP</td><td>Kendi sitede satış; ETBİS kaydı zorunlu</td><td>Kendi site satışı açılmadan</td></tr>
+<tr><td>Hepsiburada, Amazon Türkiye</td><td>Yeni pazaryerleri</td><td>Ay 4–6</td></tr>
+</tbody></table></div>
+
+<h3>Sıradaki adımlar</h3>
+<ol>
+<li><b>Bu hafta:</b>
+  <ul>
+    <li>İsa'dan yedi modelin bugünkü alış fiyatını isteyin.</li>
+    <li>Arkadaşınıza 2022 raporundaki “yemek bedeli” satırlarını ve “Ismail Şubat alacak” notunu sorun.</li>
+    <li>Trendyol satıcı panelinde “Bebek Bakım Çantası” komisyon oranına bakın.</li>
+  </ul></li>
+<li><b>Hafta 1–2:</b> Marka ve tasarım başvurusu, gizlilik sözleşmesi, alan adı, sosyal medya hesapları.</li>
+<li><b>Hafta 2–4:</b> Beş atölyeye aynı soru listesiyle yazılı teklif, Ankara Ulus'ta yerinde gezi, ilk model için teknik dosya (Luna Lux), malzeme kartelaları ve test raporları.</li>
+<li><b>Hafta 4–8:</b> Numune turları (prototip, prova, üretim öncesi), gerçek ürünle beyaz zemin fotoğrafları, Trendyol ilanları.</li>
+<li><b>Ay 2–3:</b> İlk seri parti: az model, çok adet. Önerilen başlangıç Luna Lux, Vega ve Nova; ağırlık siyahta. Ardından reklam, ilk yorumlar ve anne mikro-yaratıcılar.</li>
+<li><b>Ay 4–6:</b> Satışa göre renk ve model genişletme, set ürünler (çanta + organizer), Hepsiburada ve Amazon.</li>
+</ol>
+
+<h2 id="acik">Açık konular ve bilinmeyenler</h2>
+<div class="tbl"><table>
+<thead><tr><th>Konu</th><th>Neden önemli</th><th>Kimden / nereden</th></tr></thead>
+<tbody>
+<tr><td>İsa'nın bugünkü fiyatları</td><td>Bütün maliyet ve kâr hesabının temeli</td><td>İsa</td></tr>
+<tr><td>Bebek Bakım Çantası komisyon oranı (%16,5 mi, %21,4 mü)</td><td>Çanta başına ~120 TL fark</td><td>Trendyol satıcı paneli</td></tr>
+<tr><td>Orbit ve Atlas dışındaki modellerin ağırlıkları</td><td>Kargo desisi ve ürün sayfası</td><td>Elinizdeki numuneler</td></tr>
+<tr><td>2022 raporundaki “yemek bedeli” satırları ve 7.157 TL alacak</td><td>Gerçek geçmiş kârlılık</td><td>Arkadaşınız</td></tr>
+<tr><td>Atölye numune ve kalıp ücretleri</td><td>Başlangıç bütçesi</td><td>Atölye teklifleri</td></tr>
+<tr><td>Çantanın Anne-Bebek tebliği, CE ve garanti belgesi kapsamı</td><td>Trendyol belge talebi, yasal uyum</td><td>Mali müşavir / Ticaret Bakanlığı</td></tr>
+<tr><td>GS1 barkod ücreti</td><td>Başlangıç bütçesi</td><td>GS1 Türkiye</td></tr>
+</tbody></table></div>
+
+<h2>Bu rapor hakkında</h2>
+<p class="note">Bu sayfa 12–14 Aralık 2026 arasında hazırlanan bütün çalışmaları birleştirir: marka kitabı, lansman kiti, website, pazar ve maliyet analizi, üretici-teknik dosya-rakip analizi ve Ocak 2022 satış raporunun analizi. Rakamlar ilgili bölümlerdeki tarihlerde okundu. Tahminler “varsayım” diye işaretlidir; bulunamayan bilgiler “bulunamadı” diye yazılmıştır. Üretici iletişim bilgileri firmaların kendi sayfalarından alındı, hiçbiri aranıp teyit edilmedi.</p>
+
+</div>
+</body>
+</html>
