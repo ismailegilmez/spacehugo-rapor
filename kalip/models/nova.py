@@ -33,16 +33,18 @@ def build():
     up.box_mark("yan cep (sol)", info["upper"] - 160, 0, 160, 100)
     # D-ring tabs on both sides, 330 mm above the bottom -> 270 mm along the upper gusset from each end
     for x in (270, info["upper"] - 270):
-        up.box_mark("D halka tablası", x - 12.5, D / 2 - 15, 25, 30)
+        up.box_mark("D halka kulağı", x - 12.5, D / 2 - 15, 25, 30)
     pieces.append(side)
 
-    for p in (front, back):
-        for x in (W / 2 - 50, W / 2 + 50):
-            p.box_mark("sap", x - 19, H - 30, 38, 30)
+    # the main zipper runs in the front panel's top seam, so the front handle is box-X stitched onto the
+    # front panel face below it; the back handle goes into the back panel's top seam
+    for x in (W / 2 - 50, W / 2 + 50):
+        front.box_mark("ön sap (yüzeye kutu-çarpı)", x - 19, H - 75, 38, 30)
+        back.box_mark("arka sap", x - 19, H - 30, 38, 30)
     for x in (W / 2 - 55, W / 2 + 55):
         back.box_mark("askı üst", x - 12.5, H - 60, 25, 30)
     for x in (25, W - 50):
-        back.box_mark("alt tabla", x, 0, 25, 30)
+        back.box_mark("alt bağlantı", x, 0, 25, 30)
 
     back_foam = foam("N6", "Sırt dolgusu", back, [("foam5", 1)])
     strap = Piece("N7", "Sırt askısı", rect(65, 400, rb=30, rt=10), [("shell", 4)], SA, mirror=True,
@@ -57,7 +59,7 @@ def build():
     for x in (120, 240):
         organiser.mark("bölme dikişi", [(x, 0), (x, 180)], closed=False)
     hidden = self_lined_pocket("N11", "Gizli fermuarlı cep torbası", 220, 160, [("lining", 1)],
-                               note="Arka astarın üstünde, 200 mm #3 fermuar")
+                               note="Arka astarın üstünde, 200 mm #3 fermuar", zip_bag=True)
     thermal = flat_piece("N12", "Termal cep", 200, 180, [("lining", 1), ("foil", 1)],
                          note="Ön astara; folyo kat içte, üstte lastik")
     slip = self_lined_pocket("N13", "Ön astar düz cep", 200, 160, [("lining", 1)])
@@ -67,17 +69,17 @@ def build():
 
     strips = [
         dict(name="Sap", material="Kolon 38 mm, siyah", size="38 × 380 mm", qty=2,
-             note="Uçları 30 mm ön ve arka panel üst kenarına"),
+             note="Arka sap uçları 30 mm arka panel üst dikişine; ön sap uçları ön panelin yüzüne, fermuarın 35 mm altına"),
         dict(name="Sap tutamağı", material="Suni deri, taba", size="110 × 80 mm", qty=1,
              note="İki sapı sarar, 2 çıtçıtla kapanır"),
-        dict(name="D halka tablası", material="Suni deri, taba (ya da kolon 25 mm)", size="25 × 80 mm", qty=2,
+        dict(name="D halka kulağı", material="Suni deri, taba (ya da kolon 25 mm)", size="25 × 80 mm", qty=2,
              note="Körüğün iki yanında"),
         dict(name="Omuz askısı", material="Kolon 38 mm, siyah; uçlarda suni deri", size="38 × 1350 mm", qty=1,
              note="Ayarlanabilir 750–1300 mm"),
         dict(name="Askı ayar kolonu", material="Kolon 25 mm", size="25 × 450 mm", qty=2, note=""),
-        dict(name="Alt tabla", material="Kolon 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
-        dict(name="Fermuar çekeceği", material="Suni deri, taba", size="12 × 60 mm", qty=4,
-             note="Fotoğraftaki deri çekecekler"),
+        dict(name="Alt bağlantı kolonu", material="Kolon 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
+        dict(name="Fermuar çekeceği", material="Suni deri, taba", size="12 × 60 mm", qty=5,
+             note="Her sürgüye bir (ana 2, ön cep 2, gizli cep 1)"),
         dict(name="Yan cep lastiği", material="Lastik 20 mm", size="20 × 80 mm", qty=2, note="0,6 × 130 mm"),
         dict(name="Organizer lastiği", material="Lastik 20 mm", size="20 × 325 mm", qty=1, note="0,9 × 360 mm"),
     ]
@@ -110,9 +112,10 @@ def build():
         "Kesim ve tela: ön panele tela; çıtları açın.",
         "Ön cep: ön yüze etiketi dikin; fermuarlı körüğe fermuarı, körükleri halkaya, halkayı ön yüze dikin; "
         "körüğün arka kenarını ön paneldeki yerleşime çevirme dikişle (6 mm) dikin. Ön cep astarını kapatın.",
-        "Yan cepler: lastik kanalı, pliler; üst körükteki işaretlere teyel. D halka tablalarını işaretlere dikin.",
-        "Saplar: uçları ön ve arka panel üst kenarına teyel; tutamak sonradan takılır.",
-        "Arka panel: askı üst uçları ve alt tablalar; sırt dolgusu astar ile panel arasına.",
+        "Yan cepler: lastik kanalı, pliler; üst körükteki işaretlere teyel. D halka kulaklarını işaretlere dikin.",
+        "Saplar: ön sabın uçlarını ön panelin yüzündeki işaretlere kutu-çarpı dikişle dikin (fermuar dikişine "
+        "girmez); arka sabın uçlarını arka panel üst kenarına teyelleyin. Tutamak sonradan takılır.",
+        "Arka panel: askı üst uçları ve alt bağlantı kolonları; sırt dolgusu astar ile panel arasına.",
         "Askılar: iki kat + EVA, çevre dikişi, ortada iki sıra dikiş, ayar kolonu, punteriz.",
         "Ana fermuar: üst körüğün ön kenarına ve ön panelin üst bölgesine dikin (60 mm'den 60 mm'ye).",
         "Körük halkası: üst ve alt körüğü birleştirip arka panele, sonra ön panele (alt bölge) dikin.",

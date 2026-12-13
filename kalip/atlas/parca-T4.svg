@@ -12,10 +12,10 @@
 <polyline points="524.83,2.00 524.83,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="587.66,162.00 587.66,157.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="587.66,2.00 587.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="12.00,152.00 172.00,152.00 172.00,12.00 12.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="92.00" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
-<polygon points="607.66,152.00 767.66,152.00 767.66,12.00 607.66,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="687.66" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<polygon points="24.00,152.00 184.00,152.00 184.00,12.00 24.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="104.00" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
+<polygon points="595.66,152.00 755.66,152.00 755.66,12.00 595.66,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="675.66" y="83.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">yan cep</text>
 <text x="102.00" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
 <text x="389.83" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
 <text x="677.66" y="95.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>

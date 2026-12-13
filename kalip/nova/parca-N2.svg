@@ -15,17 +15,17 @@
 <polyline points="262.00,442.00 262.00,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="302.00,402.00 297.00,402.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polygon points="83.00,42.00 121.00,42.00 121.00,12.00 83.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="102.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<text x="102.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">arka sap</text>
 <polygon points="183.00,42.00 221.00,42.00 221.00,12.00 183.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="202.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<text x="202.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">arka sap</text>
 <polygon points="84.50,72.00 109.50,72.00 109.50,42.00 84.50,42.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="97.00" y="58.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
 <polygon points="194.50,72.00 219.50,72.00 219.50,42.00 194.50,42.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="207.00" y="58.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
 <polygon points="37.00,432.00 62.00,432.00 62.00,402.00 37.00,402.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="49.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="49.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polygon points="242.00,432.00 267.00,432.00 267.00,402.00 242.00,402.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="254.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="254.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polyline points="177.00,348.00 177.00,96.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="177.00,348.00 179.06,342.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="177.00,348.00 174.94,342.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>

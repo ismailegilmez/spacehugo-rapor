@@ -15,7 +15,7 @@ def build():
     s = Seams()
     pieces, info = boxed_body("V", W, H, D, RT, RB, HZ, "split",
                               [("pu", 1), ("lining", 1), ("tela", 1)], [("pu", 1), ("lining", 1)],
-                              [("pu", 2), ("lining", 2)], s)
+                              [("pu", 2), ("lining", 2)], s, chain=6.5)   # #5 metal chain
     front, back, up, lo = pieces
     lo.cuts = [("pu", 1), ("lining", 1)]
 
@@ -35,14 +35,16 @@ def build():
     side = self_lined_pocket("V6", "Yan cep", 150, 160, [("pu", 2)], pleat=15,
                              note="PU: ağız kenarı katlanıp 6 mm'den dikilir; lastik yok")
     side_len = HZ - RB
-    lo.box_mark("yan cep", 0, 10, 160, 150)
-    lo.box_mark("yan cep", info["lower"] - 160, 10, 160, 150)
-    up.box_mark("kanca tablası (sağ)", 70, 10, 25, 30)
+    lo.box_mark("yan cep", 12, 10, 160, 150)       # mouth 12 mm below the zip-gusset seam
+    lo.box_mark("yan cep", info["lower"] - 172, 10, 160, 150)
+    for x in (W / 2 - 35, W / 2 + 15):
+        back.box_mark("üst sap", x, H - 30, 20, 30)
+    up.box_mark("kanca kulağı (sağ)", 70, 10, 25, 30)
 
     for x in (W / 2 - 55, W / 2 + 55):
         back.box_mark("askı üst", x - 12.5, H - 70, 25, 30)
     for x in (30, W - 55):
-        back.box_mark("alt tabla", x, 0, 25, 30)
+        back.box_mark("alt bağlantı", x, 0, 25, 30)
     back_foam = foam("V7", "Sırt dolgusu", back, [("foam5", 1)])
     strap = Piece("V8", "Sırt askısı", rect(60, 380, rb=25, rt=10), [("pu", 4)], SA, mirror=True,
                   note="Her askı için iki kat")
@@ -54,7 +56,7 @@ def build():
     for x in (127, 253):
         organiser.mark("bölme dikişi", [(x, 0), (x, 170)], closed=False)
     zip_bag = self_lined_pocket("V12", "İç fermuarlı cep torbası", 220, 150, [("lining", 1)],
-                                note="Ön astara; 200 mm #3 fermuar")
+                                note="Ön astara; 200 mm #3 fermuar", zip_bag=True)
     pieces += [pocket, side, back_foam, strap, strap_foam, board, organiser, zip_bag]
 
     # the set
@@ -72,13 +74,16 @@ def build():
 
     pad_bind = binding_length(pad.outline.length())
     strips = [
-        dict(name="Üst sap", material="Suni deri şerit, içi Ø8 kordon", size="50 × 300 mm", qty=1, note="Bitmiş Ø ~13 mm"),
+        dict(name="Üst sap", material="Suni deri şerit, içi Ø8 kordon", size="50 × 300 mm", qty=1,
+             note="Bitmiş Ø ~13 mm; uçları arka panelin tepesine, ortanın 25 mm iki yanına"),
+        dict(name="Mini el çantası kulağı", material="Suni deri", size="20 × 50 mm", qty=1,
+             note="D halkadan geçip katlanır, mini el çantasının yan dikişine girer"),
         dict(name="Askı üst kolonu", material="Kolon 25 mm", size="25 × 120 mm", qty=2, note=""),
         dict(name="Askı ayar kolonu", material="Kolon 25 mm", size="25 × 450 mm", qty=2, note=""),
-        dict(name="Alt tabla", material="Suni deri 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
-        dict(name="Kanca tablası", material="Suni deri", size="25 × 80 mm", qty=1, note="Sağ körükte, mini el çantası için"),
-        dict(name="Püskül", material="Suni deri, ince kesilmiş", size="100 × 120 mm", qty=3,
-             note="Ön cep, ana fermuar ve mini el çantası çekecekleri"),
+        dict(name="Alt bağlantı kolonu", material="Suni deri 25 mm", size="25 × 80 mm", qty=2, note="Taban dikişine"),
+        dict(name="Kanca kulağı", material="Suni deri", size="25 × 80 mm", qty=1, note="Sağ körükte, mini el çantası için"),
+        dict(name="Püskül", material="Suni deri, ince kesilmiş", size="100 × 120 mm", qty=4,
+             note="Ana fermuar 2, ön cep 1, mini el çantası 1"),
         dict(name="Ped biyesi", material="Biye 25 mm, suni deri ya da kumaş", size=f"25 × {pad_bind:.0f} mm", qty=1,
              note="Alt açma pedi çevresi"),
         dict(name="Ped kapama", material="Lastik halka + düğme ya da cırt", size="—", qty=1,
@@ -91,10 +96,11 @@ def build():
         dict(name="İç cep fermuarı", spec="#3 spiral, 240 mm", qty=1, note=""),
         dict(name="Mini el çantası fermuarı", spec="#3 metal, altın, 200 mm", qty=1, note=""),
         dict(name="Kirli çantası fermuarı", spec="#5 spiral, 310 mm", qty=1, note=""),
-        dict(name="Fırdöndü kanca", spec="20 mm, altın", qty=1, note="Mini el çantası körük tablasına takılır"),
+        dict(name="Fırdöndü kanca", spec="20 mm, altın", qty=1, note="Mini el çantası körük kulağına takılır"),
+        dict(name="D halka", spec="20 mm, altın", qty=1, note="Mini el çantası kulağında; kanca buna takılır"),
         dict(name="Ayar tokası", spec="25 mm metal, altın", qty=2, note="Sırt askıları"),
         dict(name="Marka", spec="Kabartma logo (sıcak baskı), ön panel üst", qty=1, note="Eski üründe de kabartma vardı"),
-        dict(name="Kenar boyası", spec="PU kenar boyası, renge uygun", qty=1, note="Askı ve tabla kenarları"),
+        dict(name="Kenar boyası", spec="PU kenar boyası, renge uygun", qty=1, note="Askı ve kulak kenarları"),
         dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe", qty=1, note=""),
     ]
     pom = [
@@ -108,16 +114,17 @@ def build():
         ("Kirli çantası", "270 × 190", 3),
     ]
     sequence = [
-        "Kesim: PU parçaları tek kat kesilir (desen yönü aynı); ön panele tela. Askı ve tabla kenarlarına kenar boyası.",
+        "Kesim: PU parçaları tek kat kesilir (desen yönü aynı); ön panele tela. Askı ve kulak kenarlarına kenar boyası.",
         "Ön panel: kabartma logo; ön cep fermuarını ön cep panelinin üst kenarına ve ön paneldeki çizgiye dikin, "
         "cep astarını arkadan kapatın. Cep paneli yan ve alt kenarından ön panele teyellenir.",
         "Yan cepler: ağız kenarı katlanıp dikilir, pliler bastırılır, alt körükteki işaretlere teyellenir.",
-        "Fermuar körüğü: metal fermuarı iki yarım arasına dikin; kanca tablasını sağ işarete.",
+        "Fermuar körüğü: metal fermuarı iki yarım arasına dikin; kanca kulağını sağ işarete.",
         "Körük halkası: fermuar körüğü ile alt körüğü uçlardan birleştirin.",
-        "Arka panel: askı üst uçları, alt tablalar, sırt dolgusu; askıları ayrıca hazırlayın (PU + EVA).",
+        "Arka panel: askı üst uçları, alt bağlantı kolonları, sırt dolgusu; askıları ayrıca hazırlayın (PU + EVA).",
+        "Üst sap: uçlarını arka panelin tepesindeki işaretlere teyelleyin, punteriz.",
         "Gövde: halkayı ön panele (cep paneliyle birlikte), sonra arka panele dikin; köşe çıtlarını eşleyin.",
         "Astar: organizer ve iç fermuarlı cep; astar gövdeyi dikip fermuar kenarından kapatın.",
-        "Set: alt açma pedi (TPU + köpük + PU, çevresi biye); mini el çantası ve kirli çantası fermuarlı torba.",
+        "Set: alt açma pedi (TPU + köpük + PU, çevresi biye); mini el çantası (yan dikişe D halka kulağı alınır) ve kirli çantası fermuarlı torba.",
         "Kontrol: ölçüler, fermuar, punterizler, PU yüzeyde iz ve çizik.",
     ]
     assumptions = [

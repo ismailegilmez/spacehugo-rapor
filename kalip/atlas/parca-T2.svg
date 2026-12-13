@@ -14,14 +14,14 @@
 <polyline points="52.00,442.00 52.00,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="322.00,442.00 322.00,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="372.00,392.00 367.00,392.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="114.50,62.00 139.50,62.00 139.50,32.00 114.50,32.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="127.00" y="48.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
-<polygon points="234.50,62.00 259.50,62.00 259.50,32.00 234.50,32.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="247.00" y="48.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
+<polygon points="108.00,62.00 146.00,62.00 146.00,32.00 108.00,32.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="127.00" y="48.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst (38 mm kolon)</text>
+<polygon points="228.00,62.00 266.00,62.00 266.00,32.00 228.00,32.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="247.00" y="48.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst (38 mm kolon)</text>
 <polygon points="47.00,432.00 72.00,432.00 72.00,402.00 47.00,402.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="59.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="59.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polygon points="302.00,432.00 327.00,432.00 327.00,402.00 302.00,402.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="314.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="314.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polygon points="12.00,232.00 362.00,232.00 362.00,194.00 12.00,194.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="187.00" y="214.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sırt kolonu bandı</text>
 <polygon points="137.00,32.00 237.00,32.00 237.00,12.00 137.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>

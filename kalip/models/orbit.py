@@ -18,7 +18,12 @@ def build(lux=False):
                               front_name="Ön panel", back_name="Arka panel")
     # the lower gusset is cut once per material, the zip gusset halves twice
     pieces[3].cuts = [(shell, 1), ("foil", 1)]
-    front, back = pieces[0], pieces[1]
+    front, back, lo = pieces[0], pieces[1], pieces[3]
+    # D-ring tabs sit on the face of the lower gusset 15 mm below each junction seam, not in it
+    # (the zipper ends, foil and both gussets are already in that seam)
+    tab_w = 38 if lux else 25
+    lo.box_mark("D halka kulağı", 15, (D - tab_w) / 2, 30, tab_w)
+    lo.box_mark("D halka kulağı", info["lower"] - 45, (D - tab_w) / 2, 30, tab_w)
 
     pw, ph, pb = POCKET
     px = (W - pw) / 2
@@ -50,9 +55,9 @@ def build(lux=False):
              size=(f"50 × {handle_len} mm" if lux else f"25 × {handle_len} mm"), qty=2,
              note="Uçları 30 mm panelin üst kenarına girer; sap boşluğu ~125 mm" + (
                  "; suni deri kordon üstüne sarılıp alttan dikilir" if lux else "")),
-        dict(name="D halka tablası", material="Kolon 25 mm" if not lux else "Kolon 38 mm",
+        dict(name="D halka kulağı", material="Kolon 25 mm" if not lux else "Kolon 38 mm",
              size="25 × 70 mm" if not lux else "38 × 80 mm", qty=2,
-             note="Halkadan geçip ikiye katlanır; fermuar körüğü ile alt körük birleşimine dikilir"),
+             note="Halkadan geçip ikiye katlanır; alt körüğün yüzüne, birleşim dikişinin 15 mm altına kutu-çarpı dikişle"),
         dict(name="Omuz askısı", material="Kolon 25 mm, siyah" if not lux else "Kolon 38 mm, zeytin yeşili",
              size="25 × 1300 mm" if not lux else "38 × 1300 mm", qty=1, note="Ayarlanabilir 700–1250 mm"),
         dict(name="Kapak biyesi", material="Biye 20 mm (bitmiş 10 mm), siyah" if not lux else "Biye 20 mm, zeytin yeşili",
@@ -98,8 +103,10 @@ def build(lux=False):
         "Saplar: sap uçlarını ön ve arka panelin üst kenarındaki işaretlere 30 mm içeri girecek şekilde teyelleyin "
         "(sap ters yöne, panelin üstüne bakar).",
         "Fermuar körüğü: fermuarı iki yarım körük arasına dikin, iki kenarından 3 mm'den çıkın.",
-        "Halka: fermuar körüğünün iki ucunu alt körüğün uçlarına dikin; bu dikişlere D halka tablalarını katlayıp "
-        "araya alın ve punteriz atın. Körük bir halka oldu.",
+        "D halkalar: kulakları halkadan geçirip ikiye katlayın, alt körüğün iki ucundaki işaretlere (birleşim "
+        "dikişinin 15 mm altı) kutu-çarpı dikişle dikin.",
+        "Halka: fermuar körüğünün iki ucunu alt körüğün uçlarına dikin; fermuar uçlarını dikişe alın, punteriz "
+        "atın. Körük bir halka oldu.",
         "Halkayı ön panele dikin: önce orta çıtları, sonra köşe çıtlarını eşleyin; kavislerde körüğün dikiş payına "
         "5 mm çentik atın. Fermuarı yarıya kadar açıp arka paneli aynı şekilde dikin.",
         "İçteki tüm birleşim dikiş paylarını 20 mm biye ile kapatın. Taban levhasını termal astar parçasıyla "
@@ -107,6 +114,9 @@ def build(lux=False):
         "Ters çevirin, ütü yok (folyo ve PU ısıya dayanıksız); köşeleri elle şekillendirin. Omuz askısını takın.",
         "Kontrol: ölçü tablosu, fermuar akışı, sap ve D halka dikişlerinde punteriz, iplik uçları.",
     ]
+    if lux:
+        sequence.insert(1, "İç cep (A8): katlama çizgisinden katlayın, ağzı 6 mm'den çıkın; arka panelin termal astar "
+                           "parçasına işaretteki yere yan ve alt kenarından dikin. Sonra dış parça ile teyelleyin.")
     assumptions = [
         "Köşe yarıçapları (üst 50 mm, alt 15 mm) fotoğraftan tahmin; numunede kontrol edin.",
         f"Fermuarın yanlarda inebileceği yer tabandan {HZ} mm (fotoğrafta yarı yükseklik civarı).",

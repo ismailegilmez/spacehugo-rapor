@@ -23,9 +23,13 @@
 <polygon points="209.50,42.00 234.50,42.00 234.50,12.00 209.50,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="222.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
 <polygon points="42.00,362.00 67.00,362.00 67.00,332.00 42.00,332.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="54.50" y="348.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="54.50" y="348.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polygon points="257.00,362.00 282.00,362.00 282.00,332.00 257.00,332.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="269.50" y="348.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="269.50" y="348.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
+<polygon points="122.00,42.00 147.00,42.00 147.00,12.00 122.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="134.50" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst sap</text>
+<polygon points="177.00,42.00 202.00,42.00 202.00,12.00 177.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="189.50" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst sap</text>
 <polyline points="187.00,292.00 187.00,82.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="187.00,292.00 189.06,286.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="187.00,292.00 184.94,286.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>

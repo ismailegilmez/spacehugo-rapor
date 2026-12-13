@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234.0 264.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234.0 214.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,262.00 232.00,262.00 232.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,252.00 222.00,252.00 222.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="2.00,132.00 7.00,132.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="232.00,132.00 227.00,132.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="12.00,132.00 222.00,132.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="16.00" y="130.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
-<polyline points="142.00,204.00 142.00,60.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="142.00,204.00 144.06,198.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="142.00,204.00 139.94,198.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="142.00,60.00 139.94,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="142.00,60.00 144.06,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="107.00" y="122.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L5</text>
-<text x="107.00" y="127.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön yüz fermuarlı cep torbası</text>
-<text x="107.00" y="133.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="107.00" y="139.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="107.00" y="144.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Fermuar ağzının arkasına; 180 mm #3 fermuar</text>
+<polygon points="2.00,212.00 232.00,212.00 232.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,202.00 222.00,202.00 222.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="2.00,107.00 7.00,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="232.00,107.00 227.00,107.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="12.00,107.00 222.00,107.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="16.00" y="105.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
+<polyline points="142.00,164.00 142.00,50.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,164.00 144.06,158.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,164.00 139.94,158.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,50.00 139.94,55.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,50.00 144.06,55.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="107.00" y="97.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Luna Lux · L5</text>
+<text x="107.00" y="102.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön yüz fermuarlı cep torbası</text>
+<text x="107.00" y="108.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="107.00" y="114.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="107.00" y="119.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Fermuar ağzının arkasına; 180 mm #3 fermuar</text>
 </svg>

@@ -68,7 +68,7 @@ def gusset_strip(code, name, L, w, events, cuts, notch_edges=("bottom", "top"), 
 
 
 def boxed_body(prefix, W, H, D, rt, rb, hz, zip_mode, cuts_panel_front, cuts_panel_back, cuts_gusset,
-               seams, front_name="Ön panel", back_name="Arka panel"):
+               seams, front_name="Ön panel", back_name="Arka panel", chain=CHAIN):
     """Front and back panel joined by a gusset loop: an upper (zip) part over the top down to hz and a
     lower part under the bottom.
       zip_mode "split": zipper in the middle of the upper gusset (two halves).
@@ -81,7 +81,7 @@ def boxed_body(prefix, W, H, D, rt, rb, hz, zip_mode, cuts_panel_front, cuts_pan
     pieces.append(panel(f"{prefix}2", back_name, W, H, rt, rb, hz, cuts_panel_back))
     info = dict(upper=Lu, lower=Ll, perimeter=Lu + Ll)
     if zip_mode == "split":
-        hw = (D - CHAIN) / 2
+        hw = (D - chain) / 2      # chain = zipper chain width (#5 spiral 5, #5 metal 6.5, #8 spiral 9 mm)
         pieces.append(gusset_strip(f"{prefix}3", "Fermuar körüğü (yarım)", Lu, hw, up_ev, cuts_gusset,
                                    notch_edges=("bottom",),
                                    note="Üst kenar fermuara dikilir; iki yarım arasında #5 fermuar"))
@@ -116,11 +116,14 @@ def boxed_body(prefix, W, H, D, rt, rb, hz, zip_mode, cuts_panel_front, cuts_pan
 
 # ---------- pockets and small parts -------------------------------------------------------------------
 
-def self_lined_pocket(code, name, w, h, cuts, note="", pleat=0.0):
-    """Pocket cut double height and folded at the top (no separate lining). pleat = extra width per side."""
+def self_lined_pocket(code, name, w, h, cuts, note="", pleat=0.0, zip_bag=False):
+    """Pocket cut double height, no separate lining. pleat = extra width per side.
+    Open pocket: the fold is the finished mouth, the two raw ends go into the seam below.
+    Zip pocket bag (zip_bag): the two ends are sewn to the two zipper tapes, so the fold is the bag bottom."""
     W = w + 2 * pleat
     p = Piece(code, name, rect(W, 2 * h), cuts, SA, note=note)
-    p.mark("katlama çizgisi (cep ağzı)", [(0, h), (W, h)], closed=False)
+    fold = "katlama çizgisi (torba dibi); iki uç fermuar şeritlerine" if zip_bag else "katlama çizgisi (cep ağzı)"
+    p.mark(fold, [(0, h), (W, h)], closed=False)
     if pleat:
         for x in (pleat, W - pleat):
             p.mark("pli", [(x, 0), (x, 2 * h)], closed=False)

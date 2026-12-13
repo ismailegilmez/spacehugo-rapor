@@ -108,6 +108,10 @@
 <polyline points="724.56,286.00 724.56,291.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="748.12,446.00 748.12,441.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="748.12,286.00 748.12,291.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="371.00,385.00 401.00,385.00 401.00,347.00 371.00,347.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="386.00" y="367.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">D halka kulağı</text>
+<polygon points="788.12,385.00 818.12,385.00 818.12,347.00 788.12,347.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="803.12" y="367.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">D halka kulağı</text>
 <text x="398.50" y="379.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
 <text x="594.56" y="379.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
 <text x="790.62" y="379.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>

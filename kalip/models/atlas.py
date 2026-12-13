@@ -2,7 +2,7 @@
 narrower (about 1.45 high to wide), so width is the first number to measure on a sample.
 Construction from the listing photos: rounded box body with a split zip gusset; a horizontal zip pocket
 across the upper front with reflective piping; a lower patch pocket with a bound flap; side bottle pockets
-with bound tops (one insulated); a padded 15.6" laptop sleeve with a hook-and-loop strap inside against
+with bound tops (one insulated); a padded laptop sleeve (14" at this width; 15.6" needs W >= 400) with a hook-and-loop strap inside against
 the back; padded straps with ladder locks; a padded grab handle; a webbing band on the back."""
 from core import Piece, rect
 from parts import (SA, Seams, boxed_body, self_lined_pocket, bound_flap, flat_piece, foam, binding_length, zipper)
@@ -16,14 +16,14 @@ def build():
     s = Seams()
     pieces, info = boxed_body("T", W, H, D, RT, RB, HZ, "split",
                               [("shell", 1), ("lining", 1), ("tela", 1)], [("shell", 1), ("lining", 1)],
-                              [("shell", 2), ("lining", 2)], s)
+                              [("shell", 2), ("lining", 2)], s, chain=9.0)   # #8 spiral chain
     front, back, up, lo = pieces
     lo.cuts = [("shell", 1), ("lining", 1)]
 
     # upper horizontal zip pocket
     front.box_mark("fermuarlı cep ağzı 300 (iki yanında reflektör biye)", 25, 325, 300, 8)
     upper_bag = self_lined_pocket("T5", "Üst fermuarlı cep torbası", 320, 150, [("lining", 1)],
-                                  note="Ağız ön panelde y = 325 mm")
+                                  note="Ağız ön panelde y = 325 mm", zip_bag=True)
     # lower patch pocket and bound flap
     pw, ph, pb = 260, 150, 30
     front.box_mark("alt cep", (W - pw) / 2, pb, pw, ph)
@@ -34,12 +34,14 @@ def build():
     pieces += [upper_bag, pocket, flap]
 
     # side bottle pockets on the lower gusset side regions (HZ - RB = 180 mm long)
-    side = flat_piece("T8", "Yan biberon cebi", D + 30, 160, [("shell", 2)],
-                      note="Ağız kenarı 20 mm siyah biye + lastik; alt kenarda iki pli")
-    side_foil = flat_piece("T9", "Termal yan cep iç katı", D + 30, 160, [("foil", 1)], note="Bir yan cebin içine")
+    mouth_bound = lambda t: 0.0 if t == "top" else SA          # bound mouth: no seam allowance on top
+    side = Piece("T8", "Yan biberon cebi", rect(D + 30, 160), [("shell", 2)], mouth_bound,
+                 note="Ağız kenarı 20 mm siyah biye + lastik (dikiş payı yok); alt kenarda iki pli")
+    side_foil = Piece("T9", "Termal yan cep iç katı", rect(D + 30, 160), [("foil", 1)], mouth_bound,
+                      note="Bir yan cebin içine; ağzı biyeye birlikte girer")
     side.texts.append(((D / 2 + 15, 150), "ağız kenarı biyeli"))
-    lo.box_mark("yan cep", 0, 0, 160, D)
-    lo.box_mark("yan cep", info["lower"] - 160, 0, 160, D)
+    lo.box_mark("yan cep", 12, 0, 160, D)          # mouth 12 mm below the zip-gusset seam
+    lo.box_mark("yan cep", info["lower"] - 172, 0, 160, D)
     pieces += [side, side_foil]
 
     # laptop sleeve inside against the back: lower back outline, top edge bound
@@ -51,9 +53,9 @@ def build():
           sleeve.outline.between((0, SLEEVE_H), (W, SLEEVE_H)), back.outline.between((0, SLEEVE_H), (W, SLEEVE_H)))
     back_foam = foam("T12", "Sırt dolgusu", back, [("foam5", 1)])
     for x in (W / 2 - 60, W / 2 + 60):
-        back.box_mark("askı üst", x - 12.5, H - 50, 25, 30)
+        back.box_mark("askı üst (38 mm kolon)", x - 19, H - 50, 38, 30)
     for x in (35, W - 60):
-        back.box_mark("alt tabla", x, 0, 25, 30)
+        back.box_mark("alt bağlantı", x, 0, 25, 30)
     back.box_mark("sırt kolonu bandı", 0, 200, W, 38)
     back.box_mark("tutma sapı", W / 2 - 50, H - 20, 100, 20)
     strap = Piece("T13", "Sırt askısı", rect(65, 420, rb=30, rt=10), [("shell", 4)], SA, mirror=True,
@@ -78,8 +80,9 @@ def build():
         dict(name="Yan cep lastiği", material="Lastik 15 mm", size="15 × 100 mm", qty=2, note="0,6 × 170 mm"),
         dict(name="Sırt kolonu", material="Kolon 38 mm, siyah", size=f"38 × {W + 20} mm", qty=1, note="Arka panelde"),
         dict(name="Askı üst kolonu", material="Kolon 38 mm, siyah", size="38 × 100 mm", qty=2, note=""),
+        dict(name="Tutma sapı dolgusu", material="EVA 8 mm", size="30 × 180 mm", qty=1, note="T15'in içine"),
         dict(name="Askı ayar kolonu", material="Kolon 25 mm, siyah", size="25 × 500 mm", qty=2, note=""),
-        dict(name="Alt tabla", material="Kolon 25 mm, siyah", size="25 × 80 mm", qty=2, note=""),
+        dict(name="Alt bağlantı kolonu", material="Kolon 25 mm, siyah", size="25 × 80 mm", qty=2, note=""),
         dict(name="Fermuar çekeceği", material="Suni deri, taba", size="12 × 60 mm", qty=3, note=""),
     ]
     hardware = [
@@ -96,7 +99,7 @@ def build():
         ("Genişlik (önce numuneden ölçün)", W, 5),
         ("Derinlik", D, 5),
         ("Laptop bölmesi (genişlik × yükseklik)", f"{W - 20} × {SLEEVE_H}", 5),
-        ("15,6 inç laptop sığmalı (yaklaşık 360 × 250 mm)", "evet", "—"),
+        ("Sığan laptop (bu genişlikte)", "14 inç, en çok 320 × 230 mm", "—"),
         ("Ana fermuar dikiş boyu", round(info["zip_seam"]), 10),
         ("Alt cep / kapak", f"{pw} × {ph} / 270 × 85", 3),
         ("Askı (genişlik × dolgulu boy)", "65 × 420", 5),
@@ -105,18 +108,20 @@ def build():
         "Kesim ve tela; çıtlar.",
         "Ön panel: üst fermuarlı cebi reflektör biyeyle açın; alt cebi ve biyeli kapağı dikin; etiket.",
         "Yan cepler: ağız kenarına biye + lastik, termal iç katı birine; alt körük işaretlerine teyel.",
-        "Arka panel: sırt kolonu bandı, askı üst kolonları, alt tablalar, tutma sapı; sırt dolgusu.",
+        "Arka panel: sırt kolonu bandı, askı üst kolonları, alt bağlantı kolonları, tutma sapı; sırt dolgusu.",
         "Askılar: iki kat + EVA, ayar kolonu, punteriz.",
         "Fermuar körüğü ve halka; halkayı ön, sonra arka panele dikin.",
         "Astar: laptop bölmesi (iki kat astar + 10 mm dolgu, üst kenar biyeli, kayış) arka astara; organizer ön astara; "
         "astar gövdeyi fermuar kenarından kapatın.",
-        "Kontrol: 15,6 inç laptop deneme, ölçüler, punterizler.",
+        "Kontrol: 14 inç laptop deneme, ölçüler, punterizler.",
     ]
     assumptions = [
         "Genişlik 350 mm ilandan; fotoğraf oranı ~290–300 mm gösteriyor. Numuneden genişliği ölçüp bildirin, "
         "kalıp birkaç dakikada yeniden çıkar.",
         "Ana fermuarın yanlarda tabandan 220 mm'ye inmesi ve köşe yarıçapları tahmin.",
         "Laptop bölmesi dolgusu 10 mm (iki kat 5 mm) önerildi.",
+        "KARAR: 350 mm genişlikte bölmenin iç eni ~330 mm; 15,6 inç laptop (~360 × 250 mm) sığmaz, en çok 14 inç "
+        "sığar. Ürün 15,6 inç diye satılacaksa gövde genişliği en az 400 mm olmalı; söyleyin, kalıp yeniden çıkar.",
     ]
     return dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)

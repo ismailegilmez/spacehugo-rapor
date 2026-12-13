@@ -26,7 +26,7 @@ def orbit_flats(lux=False):
     f.rrect(x + (W - fw) / 2, y + H - pb - ph - 12, fw, fh, 0, fr, width=1.6)
     patch(f, x + (W + pw) / 2 - 60, y + H - pb - 34)
     for sx, sgn in ((x - 4, -1), (x + W + 4, 1)):
-        d_ring(f, sx, y + H - orbit.HZ, sgn)
+        d_ring(f, sx, y + H - orbit.HZ + 25, sgn)
         f.line([(sx + 10 * sgn, y + H - HZ), (sx + 40 * sgn, y + H + 30)], width=4, stroke=INK)
     f.dim((x, y + H + 12), (x + W, y + H + 12), f"{W}", 10)
     f.dim((x + W + 46, y), (x + W + 46, y + H), f"{H}", 0, vertical=True)
@@ -38,13 +38,13 @@ def orbit_flats(lux=False):
     s = View("Yandan", D + 80, H + 140)
     sx, sy = 40, 130
     _side(s, sx, sy, D, H, HZ, "split")
-    d_ring(s, sx + D / 2, sy + H - HZ - 4, 1)
+    d_ring(s, sx + D / 2, sy + H - HZ + 25, 1)
     s.dim((sx, sy + H + 12), (sx + D, sy + H + 12), f"{D}", 10)
     s.dim((sx + D + 30, sy + H - HZ), (sx + D + 30, sy + H), f"{HZ}", 0, vertical=True)
     s.call(6, (sx + D / 2, sy + 40), (sx + D + 25, sy + 20))
     calls = [(1, "Cep kapağı, yan ve alt kenar biyeli, altında cırt"), (2, "Ön cep (kendinden astarlı)"),
              (3, "Saplar" + (" (suni deri, içi kordon)" if lux else " (25 mm kolon)")),
-             (4, "D halka + tabla, fermuar körüğü ile alt körük birleşiminde; omuz askısı kancalı"),
+             (4, "D halka, alt körüğün yüzünde birleşim dikişinin 15 mm altında; omuz askısı kancalı"),
              (5, "Marka etiketi"), (6, "#5 fermuar, iki sürgü, üstten yanlara iner")]
     return [f.svg(), s.svg()], calls
 
@@ -93,10 +93,10 @@ def luna_flats(lux=False):
     b.call(9, (bx + 20, by + H - 130), (bx - 25, by + H - 120))
     b.call(10, (bx + W / 2 - 60, by + 150), (bx + W / 2, by + 20))
     calls = [(1, "Ana fermuar, ön panel ile üst körük arasında, kordonlu biyeli; ön kapak gibi öne açılır"),
-             (2, "Ön bölme: 50 mm derin, fermuarı üstten yanlara iner; içinde 2 termal biberon cebi + telefon"),
+             (2, "Ön bölme: 70 mm derin, fermuarı üstten yanlara iner; içinde 2 termal biberon cebi + telefon"),
              (3, "Ön yüzde 180 mm fermuarlı cep"), (4, "Yan cepler (lastikli ağız)"),
              (5, "USB yuvası ve Ø8 kulaklık geçişi (sağ körük)"), (6, "Marka etiketi"),
-             (7, "Ana körük 110 mm + ön bölme 50 mm = 160 mm"), (8, "3D hava filesi bandı"),
+             (7, "Ana körük 90 mm + ön bölme 70 mm = 160 mm"), (8, "3D hava filesi bandı"),
              (9, "Bavul kolu geçişi"), (10, "Dolgulu askılar, üstte klips toka (sökülebilir), altta ayar tokası")]
     return [f.svg(), s.svg(), b.svg()], calls
 
@@ -216,7 +216,7 @@ def atlas_flats():
     b.call(6, (bx + W / 2, by + 8), (bx + W / 2 + 80, by - 15))
     calls = [(1, "Üst cep: 300 mm #5 fermuar, iki yanında reflektör biye"),
              (2, "Alt cep ve biyeli kapak (cırtlı)"), (3, "Yan biberon cepleri, ağzı biyeli; biri termal"),
-             (4, "Ana fermuar #8, körüğün ortasında; içeride 15,6 inç dolgulu laptop bölmesi + cırtlı kayış"),
+             (4, "Ana fermuar #8, körüğün ortasında; içeride 14 inç dolgulu laptop bölmesi + cırtlı kayış"),
              (5, "Sırt kolonu bandı"), (6, "Dolgulu tutma sapı; altında dolgulu askılar")]
     return [f.svg(), s.svg(), b.svg()], calls
 

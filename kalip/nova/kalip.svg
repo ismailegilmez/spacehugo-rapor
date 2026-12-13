@@ -17,9 +17,9 @@
 <polygon points="28.00,833.66 28.00,993.66 128.00,993.66 128.00,833.66" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="78.00" y="914.78" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 78.00 913.66)">yan cep (sol)</text>
 <polygon points="88.00,285.50 88.00,310.50 118.00,310.50 118.00,285.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="103.00" y="299.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 103.00 298.00)">D halka tablası</text>
+<text x="103.00" y="299.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 103.00 298.00)">D halka kulağı</text>
 <polygon points="88.00,711.16 88.00,736.16 118.00,736.16 118.00,711.16" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="103.00" y="724.78" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 103.00 723.66)">D halka tablası</text>
+<text x="103.00" y="724.78" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 103.00 723.66)">D halka kulağı</text>
 <text x="170.00" y="512.02" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 170.00 510.83)">↑ ön panel / fermuar kenarı</text>
 <text x="36.00" y="512.02" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 36.00 510.83)">arka panel kenarı ↓</text>
 <text x="103.00" y="189.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle" transform="rotate(-90 103.00 188.00)">sağ yan</text>
@@ -51,10 +51,10 @@
 <polyline points="506.00,418.00 501.00,418.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polygon points="271.00,408.00 441.00,408.00 444.14,407.84 447.24,407.34 450.27,406.53 453.20,405.41 456.00,403.98 458.63,402.27 461.07,400.29 463.29,398.07 465.27,395.63 466.98,393.00 468.41,390.20 469.53,387.27 470.34,384.24 470.84,381.14 471.00,378.00 471.00,138.00 470.84,134.86 470.34,131.76 469.53,128.73 468.41,125.80 466.98,123.00 465.27,120.37 463.29,117.93 461.07,115.71 458.63,113.73 456.00,112.02 453.20,110.59 450.27,109.47 447.24,108.66 444.14,108.16 441.00,108.00 271.00,108.00 267.86,108.16 264.76,108.66 261.73,109.47 258.80,110.59 256.00,112.02 253.37,113.73 250.93,115.71 248.71,117.93 246.73,120.37 245.02,123.00 243.59,125.80 242.47,128.73 241.66,131.76 241.16,134.86 241.00,138.00 241.00,378.00 241.16,381.14 241.66,384.24 242.47,387.27 243.59,390.20 245.02,393.00 246.73,395.63 248.71,398.07 250.93,400.29 253.37,402.27 256.00,403.98 258.80,405.41 261.73,406.53 264.76,407.34 267.86,407.84" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="356.00" y="259.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">Ön cep yerleşimi</text>
-<polygon points="287.00,58.00 325.00,58.00 325.00,28.00 287.00,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="306.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<polygon points="387.00,58.00 425.00,58.00 425.00,28.00 387.00,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="406.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="287.00,103.00 325.00,103.00 325.00,73.00 287.00,73.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="306.00" y="89.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön sap (yüzeye kutu-çarpı)</text>
+<polygon points="387.00,103.00 425.00,103.00 425.00,73.00 387.00,73.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="406.00" y="89.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön sap (yüzeye kutu-çarpı)</text>
 <polyline points="381.00,364.00 381.00,112.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="381.00,364.00 383.06,358.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="381.00,364.00 378.94,358.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
@@ -81,17 +81,17 @@
 <polyline points="784.00,458.00 784.00,453.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="824.00,418.00 819.00,418.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polygon points="605.00,58.00 643.00,58.00 643.00,28.00 605.00,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="624.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<text x="624.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">arka sap</text>
 <polygon points="705.00,58.00 743.00,58.00 743.00,28.00 705.00,28.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="724.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<text x="724.00" y="44.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">arka sap</text>
 <polygon points="606.50,88.00 631.50,88.00 631.50,58.00 606.50,58.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="619.00" y="74.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
 <polygon points="716.50,88.00 741.50,88.00 741.50,58.00 716.50,58.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="729.00" y="74.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">askı üst</text>
 <polygon points="559.00,448.00 584.00,448.00 584.00,418.00 559.00,418.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="571.50" y="434.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="571.50" y="434.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polygon points="764.00,448.00 789.00,448.00 789.00,418.00 764.00,418.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="776.50" y="434.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt tabla</text>
+<text x="776.50" y="434.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polyline points="699.00,364.00 699.00,112.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="699.00,364.00 701.06,358.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="699.00,364.00 696.94,358.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
@@ -157,7 +157,7 @@
 <polyline points="18.00,1629.66 23.00,1629.66" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="258.00,1629.66 253.00,1629.66" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="28.00,1629.66 248.00,1629.66" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="32.00" y="1627.78" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
+<text x="32.00" y="1627.78" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
 <polyline points="163.00,1725.66 163.00,1533.66" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="163.00,1725.66 165.06,1720.03" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="163.00,1725.66 160.94,1720.03" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>

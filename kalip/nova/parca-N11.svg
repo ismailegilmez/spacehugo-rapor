@@ -5,7 +5,7 @@
 <polyline points="2.00,172.00 7.00,172.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="242.00,172.00 237.00,172.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="12.00,172.00 232.00,172.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="16.00" y="170.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
+<text x="16.00" y="170.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
 <polyline points="147.00,268.00 147.00,76.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="147.00,268.00 149.06,262.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="147.00,268.00 144.94,262.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
