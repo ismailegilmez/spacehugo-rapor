@@ -32,6 +32,7 @@ page = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Türkçe iç rapor: bir anne-bebek çantası markasının bütün çalışmaları tek sayfada; marka, ürünler, 2022 satış analizi, pazar ve rakipler, maliyet, üreticiler, teknik dosya ve iş planı. Sade keten tonlarında uzun bir rapor sayfası.">
 <title>Spacehugo · Tüm raporlar</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>{CSS}</style>
