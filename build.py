@@ -2,7 +2,7 @@
 plus the two earlier research reports. Run: python3 build.py"""
 import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent
-RES = R.parent / "research"
+RES = R / "kaynak"
 E = html.escape
 
 def body_from(path, start_marker):

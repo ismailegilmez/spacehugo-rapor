@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spacehugo · Pazar ve maliyet analizi</title>
+<meta name="claude:search" content="Türkçe iç rapor: Trendyol ve Hepsiburada anne bebek çantası pazarı, rakip fiyatları ve özellikleri, yedi çanta modelinin tahmini üretim maliyeti, komisyon, kargo ve vergilerle birim kâr hesabı. Keten tonlarında sade tablolar ve öneriler.">
+<style>
+:root{--linen:#F7F5F1;--paper:#FFFFFF;--oat:#E9E2D6;--sand:#D8CBB8;--stone:#E4DFD6;--ink:#2C2A27;--muted:#6F6A62;--sage:#5E6B63;--clay:#A9805F;--neg:#9A3B2E;--pos:#3F6B4E}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--linen);color:var(--ink);font:16px/1.6 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:56px 24px 96px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:32px;margin:64px 0 14px;padding-top:24px;border-top:1px solid var(--sand)}
+h3{font-size:22px;margin:30px 0 10px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--muted)}
+.lead{font-size:18px;color:var(--muted);max-width:760px;margin:14px 0 0}
+p{max-width:780px}
+.meta{font-size:13px;color:var(--muted);margin-top:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:28px 0 0}
+.card{background:var(--paper);border:1px solid var(--stone);padding:18px 20px}
+.card b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:500;margin-bottom:4px}
+.card span{font-size:14px;color:var(--muted)}
+.tbl{overflow-x:auto;margin:14px 0 6px;background:var(--paper);border:1px solid var(--stone)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--stone);vertical-align:top}
+th{font-weight:500;background:var(--oat);font-size:13px;white-space:nowrap}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+tr.tot td{font-weight:600;background:var(--linen)}
+.neg{color:var(--neg)} .pos{color:var(--pos)}
+.note{font-size:13px;color:var(--muted);max-width:820px}
+.tag{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--sand);color:var(--muted);margin-left:6px;vertical-align:middle}
+ul{max-width:800px;padding-left:20px} li{margin:6px 0}
+.box{background:var(--paper);border-left:3px solid var(--clay);padding:16px 20px;margin:18px 0;max-width:820px}
+.bar{display:grid;grid-template-columns:170px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+.bar i{display:block;height:14px;background:var(--sage)}
+.bar i.c{background:var(--clay)}
+.src{font-size:13px;color:var(--muted)} .src a{color:var(--sage)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kicker">Spacehugo · İç rapor · 13 Aralık 2026</div>
+<h1>Pazar, rakip ve maliyet analizi</h1>
+<p class="lead">Trendyol'daki anne bebek çantası pazarı, rakiplerin fiyatları ve özellikleri, yedi modelimizin tahmini üretim maliyeti ve pazaryerinde bir satışın bütün giderleri.</p>
+<p class="meta">Fiyatlar 13.12.2026'da Trendyol ve Hepsiburada'dan okundu; Trendyol'da 362 ilan tarandı. Maliyetler tahmindir: kaynakları ve varsayımları her tabloda yazılı. Tedarikçi teklifleri geldiğinde güncellenmeli.</p>
+
+<div class="cards">
+  <div class="card"><b>500–1.700 TL</b><span>Trendyol'da çok satan bebek bakım sırt çantalarının fiyat bandı</span></div>
+  <div class="card"><b>2.500 → 10.000 TL</b><span>Yerli markalar ile ithal premium (Lässig, Skip Hop, Kipling) arasında boş duran aralık</span></div>
+  <div class="card"><b>~%36</b><span>KDV hariç satış tutarından komisyon, kargo, reklam, iade ve vergilere giden pay (2.990 TL'lik çantada)</span></div>
+  <div class="card"><b>1.630–2.050 TL</b><span>Sırt çantalarımızın seri üretimde başa baş fiyatı (KDV dahil)</span></div>
+</div>
+
+<h2>1. Özet</h2>
+<ul>
+<li><b>Pazar iki uçlu.</b> Trendyol'da çok satanlar 500–1.700 TL bandında; ithal premium markalar 10.000–20.000 TL'de. Arada, yerli ama premium görünen bir marka için boşluk var. En yakın rakipler Lucina (2.000–2.600 TL) ve Özgün Baby (2.100–2.400 TL).</li>
+<li><b>Sırt çantalarımız 2.200–3.000 TL bandında kârlı olabilir</b>, ama yalnızca seri üretimde (300+ adet, rulo/kutu alım). Küçük partide (50–100 adet) maliyet o kadar yükseliyor ki aynı fiyatlarda kâr sıfıra iniyor.</li>
+<li><b>Orbit (termal yemek çantası) tek başına kârlı değil.</b> Pazarda benzerleri 220–650 TL. Bizim maliyetimiz ve sabit kargo (107 TL) ile başa baş fiyat seri üretimde bile ~880 TL. Orbit Lux 1.290 TL'de küçük bir kâr bırakıyor.</li>
+<li><b>En büyük belirsizlik komisyon.</b> "Bebek Bakım Çantası" kategorisi bebek oranından mı (~%16,5) yoksa çanta oranından mı (~%21,4) komisyon alıyor, bulunamadı. Fark, 2.990 TL'lik bir çantada ~120 TL. Satıcı panelinden bakılmalı.</li>
+<li><b>Rakiplerin standart paketi:</b> termal biberon gözü, bebek arabası askı aparatı, su geçirmez kumaş, alt açma minderi, çok göz. Bizim farkımız görünüm, malzeme ve marka dili. Özellik listesi rakiplerle aynı seviyede olmalı.</li>
+</ul>
+
+<h2>2. Pazar haritası (Trendyol, 13.12.2026)</h2>
+<p>Dört aramada 362 ilan tarandı: “anne bebek bakım çantası” (en çok satan), “deri bebek bakım sırt çantası”, “termal mama çantası” ve “bebek bakım çantası” (en pahalıdan).</p>
+<div class="tbl"><table>
+<tr><th>Segment</th><th class="n">Fiyat (KDV dahil)</th><th>Örnekler</th><th>Not</th></tr>
+<tr><td>Keçe organizer (karşılaştırılamaz)</td><td class="n">112–400 TL</td><td>mordesign, Hamur, Jasper, Yunusoğlu</td><td>Yorum sayısı en yüksek segment (mordesign 9.384 yorum), ama sırt çantası değil</td></tr>
+<tr><td>Kitle: kumaş sırt çantası</td><td class="n">530–1.200 TL</td><td>Lui Baby, Little Baby Marla, Focux, Elite Seal Luna, USF</td><td>Çok satanların çoğu burada. Lui Baby iki ilanda 7.500'ü aşkın yorum</td></tr>
+<tr><td>Orta: kumaş/PU, özellikli</td><td class="n">1.100–1.800 TL</td><td>northern fashion, Kinder Baby Merlin, Focux Premium, Disanuva (PU), Elele Venice 3in1, Baby Home Urban (PU)</td><td>Disanuva PU sırt çantası: 54,3 bin favori</td></tr>
+<tr><td>Üst: yerli premium</td><td class="n">2.000–2.600 TL</td><td>Lucina Days, Lucina Lily, Özgün Baby</td><td><b>Spacehugo'nun hedef bandı</b></td></tr>
+<tr><td>Boşluk</td><td class="n">2.600–10.000 TL</td><td>Neredeyse hiç ilan yok</td><td>Premium yerli marka için fırsat; ama talebi kanıtlanmış değil</td></tr>
+<tr><td>İthal premium</td><td class="n">10.000–20.300 TL</td><td>Lässig, Skip Hop, Kipling, Pasito a Pasito, Childhome, Maxi-Cosi, Nubo Baby</td><td>Yorum sayısı çok az; satış hacmi düşük</td></tr>
+</table></div>
+
+<h2>3. Rakipler ve özellikleri</h2>
+<div class="tbl"><table>
+<tr><th>Marka / ürün</th><th class="n">Fiyat</th><th class="n">Puan (yorum)</th><th>Malzeme</th><th>Öne çıkan özellikler (ilan başlığı ve sayfasından)</th></tr>
+<tr><td>Lui Baby · Bebek bakım sırt çantası</td><td class="n">782 TL</td><td class="n">4,4 (4.190)</td><td>Tekstil</td><td>Termal biberonluk, bebek arabası askı aparatı hediye</td></tr>
+<tr><td>Lui Baby · Askı aparatlı + Mommy Bag omuz çantası</td><td class="n">1.188 TL</td><td class="n">4,6 (3.372)</td><td>Tekstil</td><td>İkili set (sırt + omuz), anahtarlık hediye</td></tr>
+<tr><td>Little Baby · Marla</td><td class="n">652–655 TL</td><td class="n">4,5–4,6 (2.739)</td><td>Tekstil</td><td>Klasik sırt çantası, çok göz</td></tr>
+<tr><td>Focux · -05 / Nil</td><td class="n">669 TL</td><td class="n">4,5–4,7 (520)</td><td>Tekstil</td><td>Sırt çantası, renk seçenekleri</td></tr>
+<tr><td>Elite Seal · Luna</td><td class="n">782 TL</td><td class="n">4,7 (817)</td><td>Tekstil</td><td>Pastel renkler (su yeşili)</td></tr>
+<tr><td>northern fashion · Yataklı</td><td class="n">1.099 TL</td><td class="n">3,9 (1.564)</td><td>Su geçirmez kumaş</td><td>Açılır yatak, termal biberon cebi, araba askısı</td></tr>
+<tr><td>Focux Premium Kumaş (byhakan)</td><td class="n">1.263–1.335 TL</td><td class="n">4,6–4,9 (43)</td><td>Premium kumaş</td><td>Vizon/siyah, sade premium görünüm</td></tr>
+<tr><td>Disanuva · Sırt-omuz çantası</td><td class="n">1.409–1.596 TL</td><td class="n">4,4–4,6 (274)</td><td>Suni deri</td><td>Su geçirmez, termal biberon bölmesi, puset askısı hediye; 54,3 bin favori</td></tr>
+<tr><td>Kinder Baby · Merlin</td><td class="n">1.479 TL</td><td class="n">4,6 (383)</td><td>Tekstil</td><td>Termal göz</td></tr>
+<tr><td>Elele Life · Venice 3in1</td><td class="n">1.638 TL</td><td class="n">4,7 (995)</td><td>Tekstil</td><td>3'ü 1 arada set</td></tr>
+<tr><td>Baby Home · Urban</td><td class="n">1.799 TL</td><td class="n">—</td><td>Suni deri</td><td>Geniş hacim, çok cep, biberon bölmesi, arabaya takılır</td></tr>
+<tr><td>Özgün Baby · 1. Sınıf / Jumbo</td><td class="n">2.103–2.405 TL</td><td class="n">3,0–4,5 (66)</td><td>Sıvı geçirmez</td><td>Termal göz, büyük boy</td></tr>
+<tr><td>Lucina · Days (Trendyol / Hepsiburada)</td><td class="n">2.500 / 2.600 TL</td><td class="n">4,8 (433) / 4,7 (194)</td><td>Su geçirmez kumaş</td><td>Termal bakım çantası, yerli premium görünüm</td></tr>
+<tr><td>Lucina · Lily (Hepsiburada)</td><td class="n">2.000 TL</td><td class="n">4,4 (172)</td><td>Su geçirmez kumaş</td><td>15 litre, termal</td></tr>
+<tr><td>Lässig · Minoa / Rolltop / Tidy Talent</td><td class="n">10.184–12.999 TL</td><td class="n">—</td><td>Geri dönüştürülmüş PET</td><td>Avrupa markası, sürdürülebilirlik vurgusu</td></tr>
+<tr><td>Skip Hop · Forma / Main Frame</td><td class="n">10.330–17.670 TL</td><td class="n">5,0 (15)</td><td>Kumaş</td><td>Çok bölmeli organizer, ABD markası</td></tr>
+<tr><td>Kipling · Art M Baby Bag</td><td class="n">10.465–20.279 TL</td><td class="n">—</td><td>Naylon</td><td>Alt değiştirme şilteli, biberon ve emzik tutuculu</td></tr>
+</table></div>
+<p class="note">Rakip ürün açıklamalarının tamamı sayfadan okunamadı; özellikler ilan başlıkları, ürün özellikleri ve kampanya satırlarından alındı. Rakiplerin ölçü ve ağırlık bilgisi çoğu ilanda yok.</p>
+
+<h3>Standart özellik paketi (rakiplerin çoğunda var)</h3>
+<ul>
+<li>Termal (ısı yalıtımlı) biberon gözü: neredeyse her ilanda</li>
+<li>Bebek arabası askı aparatı: çoğu zaman “hediye” olarak</li>
+<li>Su/sıvı geçirmez kumaş</li>
+<li>Alt açma minderi (portatif değiştirme örtüsü), bazılarında açılır yatak</li>
+<li>Set satış: sırt + omuz çantası, anahtarlık, organizer</li>
+</ul>
+<p>Luna Lux ve Luna bu paketi zaten karşılıyor (termal biberon gözü, USB, araba askısı). Nova'da termal kese var. Vega'da termal göz yok; o fiyat bandında eksik görünebilir.</p>
+
+<h3>Termal yemek çantası pazarı (Orbit / Orbit Lux)</h3>
+<div class="tbl"><table>
+<tr><th>Ürün</th><th class="n">Fiyat</th><th class="n">Puan (yorum)</th></tr>
+<tr><td>DysCase 8–10 L yemek taşıma çantası</td><td class="n">220–322 TL</td><td class="n">4,7 (6.500+)</td></tr>
+<tr><td>estrella paris Mila 7 L</td><td class="n">400 TL</td><td class="n">4,7 (1.752)</td></tr>
+<tr><td>USF termal mama/beslenme çantası</td><td class="n">320–542 TL</td><td class="n">4,5–4,7</td></tr>
+<tr><td>bb beautiful bag termal çanta</td><td class="n">650 TL</td><td class="n">4,8–4,9 (1.400+)</td></tr>
+<tr><td>BAHELS termal çanta</td><td class="n">800–900 TL</td><td class="n">5,0 (9)</td></tr>
+<tr><td>peppythings Space / City (premium)</td><td class="n">2.500 TL</td><td class="n">5,0 (13)</td></tr>
+</table></div>
+<p>Kitle 220–650 TL'de. 2.500 TL'lik peppythings, premium termal çantanın da satılabildiğini gösteriyor, ama yorum sayısı çok düşük.</p>
+
+<h2>4. Üretim maliyeti tahmini</h2>
+<div class="box"><b>Önemli:</b> Türkiye'deki toptan çanta malzemesi fiyatları internette çok az yayımlanıyor. Fiyatlar üç kaynaktan geldi:
+<ul>
+<li>kumasci.com'daki PU suni deri fiyatları;</li>
+<li>Trendyol'daki tek adetlik malzeme ilanları (kumaş, fermuar, kolon, D-halka, karabina, tela, ambalaj);</li>
+<li>bulunamayan kalemler için açıkça işaretlenmiş varsayımlar.</li>
+</ul>
+Bu yüzden maliyetler aralık olarak verildi. Kesin rakam için Siteler/Ulus'taki toptancılardan yazılı teklif ve İsa'nın bir prototipte ölçtüğü dikim süresi gerekiyor.</div>
+
+<h3>Varsayılan ölçüler ve sarfiyat</h3>
+<ul>
+<li><b>Orbit / Orbit Lux:</b> 29 × 21 × 14 cm (ürün bilgisinden). Dış kumaş ~0,30 m, termal astar ~0,30 m.</li>
+<li><b>Atlas:</b> 42 × 35 × 14 cm (ürün bilgisinden). Dış kumaş ~0,80 m, astar ~0,80 m, laptop süngeri.</li>
+<li><b>Luna, Luna Lux, Nova, Vega:</b> ölçü bilinmiyor <span class="tag">varsayım</span>. Bebek bakım sırt çantası için yaygın ölçü ~40 × 28 × 18 cm alındı. Gövde ve cepler ~0,8 m², 140 cm enli kumaştan fireyle ~0,6–0,75 m.</li>
+<li>Kesim firesi ve hatalı ürün payı: malzemenin %8'i <span class="tag">varsayım</span>.</li>
+</ul>
+
+<h3>Örnek malzeme listesi: Luna Lux (bir çanta)</h3>
+<div class="tbl"><table>
+<tr><th>Kalem</th><th class="n">Miktar</th><th class="n">Birim fiyat (orta)</th><th class="n">Küçük parti</th><th class="n">Seri</th><th>Kaynak</th></tr>
+<tr><td>Dış yüzey: metalik PU suni deri</td><td class="n">0,70 m</td><td class="n">472 TL/m</td><td class="n">264</td><td class="n">182</td><td>kumasci.com aynalı altın 472 TL/m</td></tr>
+<tr><td>Astar kumaşı</td><td class="n">0,70 m</td><td class="n">120 TL/m</td><td class="n">67</td><td class="n">46</td><td>Bulunamadı; çanta telası 100–185 TL/m vekil <span class="tag">varsayım</span></td></tr>
+<tr><td>Tela (gövde sertliği)</td><td class="n">0,40 m</td><td class="n">140 TL/m</td><td class="n">45</td><td class="n">31</td><td>Trendyol: seyranat, Dünya Sünger 100–185 TL/m</td></tr>
+<tr><td>Termal biberon gözü astarı</td><td class="n">0,12 m</td><td class="n">250 TL/m</td><td class="n">24</td><td class="n">16</td><td>Folyo+EPE lamine bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>Sırt ve askı süngeri</td><td class="n">0,25 m²</td><td class="n">120 TL/m²</td><td class="n">24</td><td class="n">16</td><td>Bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>Metal fermuar No.5 (5–6 adet, çekicili)</td><td class="n">1,9 m</td><td class="n">70 TL/m</td><td class="n">106</td><td class="n">73</td><td>Trendyol: 30–45 cm hazır metal fermuar 42–75 TL</td></tr>
+<tr><td>Askı ve kolon şeridi</td><td class="n">3,0 m</td><td class="n">28 TL/m</td><td class="n">67</td><td class="n">46</td><td>Trendyol: polyester 4 cm 28 TL/m; pamuklu 42–55 TL/m</td></tr>
+<tr><td>Metal klips, D-halka, toka seti</td><td class="n">1 set</td><td class="n">140 TL</td><td class="n">112</td><td class="n">77</td><td>D-halka 3–8 TL/adet, karabina 12–50 TL, metal toka 3–18 TL</td></tr>
+<tr><td>USB şarj modülü</td><td class="n">1 adet</td><td class="n">100 TL</td><td class="n">80</td><td class="n">55</td><td>Bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>Logolu etiket (patch)</td><td class="n">1 adet</td><td class="n">25 TL</td><td class="n">20</td><td class="n">14</td><td>Bulunamadı <span class="tag">varsayım</span></td></tr>
+<tr><td>İplik, yapıştırıcı, kenar boyası, dokuma etiket</td><td class="n">1 set</td><td class="n">30 TL</td><td class="n">24</td><td class="n">16</td><td><span class="tag">varsayım</span></td></tr>
+<tr class="tot"><td>Malzeme toplamı</td><td></td><td></td><td class="n">834</td><td class="n">573</td><td></td></tr>
+</table></div>
+<p class="note">Küçük parti = tek adetlik Trendyol fiyatının ~%20 altı. Seri = rulo/kutu alımla ~%45 altı. Seri için dayanak: ithal 600D kumaşın 1–2,6 USD/m toptan fiyatı. Her iki oran da varsayım; tedarikçi teklifiyle değiştirilmeli. Tabloda KDV hariç TL.</p>
+
+<h3>İşçilik</h3>
+<ul>
+<li>2026 asgari ücret: brüt 33.030 TL, net 28.075,50 TL. İşverene maliyeti ayda ~39.200–40.900 TL, yani dakikada ~3,4 TL.</li>
+<li>Fason dikim: tek bulunan kaynak Armut'taki 2024–25 teklifleri, 500 adetlik sırt çantası işinde adet başı ~150–525 TL.</li>
+<li>Kullanılan aralık <span class="tag">varsayım</span>: çok gözlü bebek bakım sırt çantası küçük partide 350–700 TL, seride 220–450 TL; termal yemek çantası küçük partide 120–260 TL, seride 70–160 TL. Kesim, dikim, kalite kontrol ve paketleme dahil.</li>
+<li>Bebek bakım çantası ve termal çanta için yayımlanmış fason fiyatı bulunamadı. İsa'dan model başına teklif alınmalı.</li>
+</ul>
+
+<h3>Model başına toplam üretim maliyeti (KDV hariç, TL)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th>Dış malzeme</th><th class="n">Küçük parti (düşük / orta / yüksek)</th><th class="n">Seri (düşük / orta / yüksek)</th></tr>
+<tr><td>Luna Lux</td><td>Metalik PU, USB, metal aksesuar</td><td class="n">993 / <b>1.457</b> / 2.084</td><td class="n">662 / <b>978</b> / 1.402</td></tr>
+<tr><td>Luna</td><td>600D kumaş, USB, plastik aksesuar</td><td class="n">805 / <b>1.193</b> / 1.758</td><td class="n">533 / <b>796</b> / 1.177</td></tr>
+<tr><td>Nova</td><td>600D su itici kumaş, deri detay</td><td class="n">815 / <b>1.211</b> / 1.795</td><td class="n">539 / <b>809</b> / 1.203</td></tr>
+<tr><td>Vega</td><td>PU suni deri, altın fermuar</td><td class="n">772 / <b>1.143</b> / 1.684</td><td class="n">510 / <b>762</b> / 1.126</td></tr>
+<tr><td>Orbit</td><td>Kumaş + termal astar</td><td class="n">353 / <b>538</b> / 822</td><td class="n">230 / <b>356</b> / 546</td></tr>
+<tr><td>Orbit Lux</td><td>Süet görünümlü PU + termal astar</td><td class="n">452 / <b>690</b> / 1.038</td><td class="n">298 / <b>461</b> / 695</td></tr>
+<tr><td>Atlas</td><td>600D kumaş, laptop bölmesi, USB</td><td class="n">762 / <b>1.117</b> / 1.655</td><td class="n">518 / <b>759</b> / 1.126</td></tr>
+</table></div>
+<p class="note">Malzeme, %8 fire, işçilik ve ambalaj (toz torbası, kraft kutu, poşet) dahil. Kira, elektrik, numune ve fotoğraf gibi sabit giderler dahil değil.</p>
+<div class="box"><b>Pazar kontrolü:</b> Rakipler termal yemek çantasını 220–650 TL'ye ücretsiz kargoyla satıyor. Demek ki onların maliyeti bizim tahminimizin çok altında; büyük ihtimalle ithal ve büyük hacimli üretim. Aynı fiyattan rekabet etmek mümkün değil. Bu tablo bize nerede yarışabileceğimizi gösteriyor.</div>
+
+<h2>5. Bir satışın bütün giderleri (Trendyol)</h2>
+<div class="tbl"><table>
+<tr><th>Gider</th><th>Tutar</th><th>Not / kaynak</th></tr>
+<tr><td>KDV</td><td>%20</td><td>Çanta genel oranda (Gümrükler GM yazısı, 17.02.2026). Malzeme, komisyon ve kargo faturalarındaki KDV indirilir.</td></tr>
+<tr><td>Komisyon</td><td>%21,36 (KDV dahil) ≈ satış fiyatının %17,8'i net</td><td>“Çanta” oranı (ideasoft, 12.10.2026). Bebek ürünleri oranı %16,5. “Bebek Bakım Çantası” kategorisinin oranı bulunamadı; <b>panelden bakılmalı</b>.</td></tr>
+<tr><td>Hizmet bedeli</td><td>10,99 TL + KDV / sipariş</td><td>15.06.2026'dan beri; aynı gün kargoda 4,99 TL + KDV. İadelerde alınmıyor.</td></tr>
+<tr><td>Kargo (Trendyol Express, KDV hariç)</td><td>4 desi 107,20 · 6 desi 125,60 · 8 desi 142,32 TL</td><td>5.10.2026 tablosu. Desi = (en × boy × yükseklik) / 3000. Sırt çantaları ~8 desi, Orbit ~4 desi. 350 TL üstü siparişlerde “kargo bedava” satıcıya yazılıyor.</td></tr>
+<tr><td>İade</td><td>Satışların %8'i <span class="tag">varsayım</span> × (gidiş + dönüş kargosu)</td><td>Çantaya özel iade oranı bulunamadı; e-ticaret ortalaması %20–30, ama çantada beden sorunu yok.</td></tr>
+<tr><td>E-ticaret stopajı</td><td>KDV hariç tutarın %1'i</td><td>1.1.2025'ten beri; yıl sonunda gelir/kurumlar vergisinden mahsup edilir. Nakit akışı gideri.</td></tr>
+<tr><td>Reklam</td><td>KDV hariç satışın %10'u <span class="tag">varsayım</span></td><td>Trendyol resmî tıklama fiyatı yayımlamıyor. Yeni marka için başlangıç varsayımı.</td></tr>
+<tr><td>Ödeme vadesi</td><td>Pazartesi ve perşembe ödeme günleri</td><td>Teslimattan sonra kaç gün olduğu kaynaklarda tutarsız. Erken ödeme günlük ~%0,10–0,16 (resmî değil).</td></tr>
+</table></div>
+<p class="note">Karşılaştırma: Hepsiburada çanta komisyonu %18 + KDV, hizmet bedeli 8 TL + KDV (tarihsiz). Amazon.com.tr çanta %15, bebek %11,5; aylık 99 TL + KDV. Yeni satıcılara 31.12.2026'ya kadar 2 milyon TL'ye kadar satışta %1 komisyon kampanyası var.</p>
+
+<h2>6. Birim ekonomi: önerilen fiyatlarda adet başı kâr</h2>
+<p>Varsayımlar: orta maliyet, %17,8 net komisyon, %10 reklam, %8 iade. Fiyatlar KDV dahil. Tutarlar TL.</p>
+<h3>Seri üretim (300+ adet)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th class="n">Fiyat</th><th class="n">Net satış</th><th class="n">Ürün</th><th class="n">Komisyon</th><th class="n">Kargo</th><th class="n">İade</th><th class="n">Reklam</th><th class="n">Stopaj + hizmet</th><th class="n">Kâr / adet</th><th class="n">Kâr / net</th></tr>
+<tr><td>Luna Lux</td><td class="n">2.990</td><td class="n">2.492</td><td class="n">978</td><td class="n">532</td><td class="n">142</td><td class="n">23</td><td class="n">249</td><td class="n">36</td><td class="n pos">532</td><td class="n pos">%21</td></tr>
+<tr><td>Vega</td><td class="n">2.690</td><td class="n">2.242</td><td class="n">762</td><td class="n">479</td><td class="n">126</td><td class="n">20</td><td class="n">224</td><td class="n">33</td><td class="n pos">598</td><td class="n pos">%27</td></tr>
+<tr><td>Nova</td><td class="n">2.490</td><td class="n">2.075</td><td class="n">809</td><td class="n">443</td><td class="n">142</td><td class="n">23</td><td class="n">208</td><td class="n">32</td><td class="n pos">418</td><td class="n pos">%20</td></tr>
+<tr><td>Luna</td><td class="n">2.190</td><td class="n">1.825</td><td class="n">796</td><td class="n">390</td><td class="n">142</td><td class="n">23</td><td class="n">182</td><td class="n">29</td><td class="n pos">262</td><td class="n pos">%14</td></tr>
+<tr><td>Atlas</td><td class="n">1.990</td><td class="n">1.658</td><td class="n">759</td><td class="n">354</td><td class="n">142</td><td class="n">23</td><td class="n">166</td><td class="n">28</td><td class="n pos">186</td><td class="n pos">%11</td></tr>
+<tr><td>Orbit Lux</td><td class="n">1.290</td><td class="n">1.075</td><td class="n">461</td><td class="n">230</td><td class="n">107</td><td class="n">17</td><td class="n">108</td><td class="n">22</td><td class="n pos">131</td><td class="n pos">%12</td></tr>
+<tr><td>Orbit</td><td class="n">790</td><td class="n">658</td><td class="n">356</td><td class="n">141</td><td class="n">107</td><td class="n">17</td><td class="n">66</td><td class="n">18</td><td class="n neg">−46</td><td class="n neg">−%7</td></tr>
+</table></div>
+<h3>Küçük parti (50–100 adet)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th class="n">Fiyat</th><th class="n">Ürün</th><th class="n">Kâr / adet</th><th class="n">Kâr / net</th></tr>
+<tr><td>Luna Lux</td><td class="n">2.990</td><td class="n">1.457</td><td class="n pos">53</td><td class="n">%2</td></tr>
+<tr><td>Vega</td><td class="n">2.690</td><td class="n">1.143</td><td class="n pos">217</td><td class="n">%10</td></tr>
+<tr><td>Nova</td><td class="n">2.490</td><td class="n">1.211</td><td class="n pos">16</td><td class="n">%1</td></tr>
+<tr><td>Luna</td><td class="n">2.190</td><td class="n">1.193</td><td class="n neg">−134</td><td class="n neg">−%7</td></tr>
+<tr><td>Atlas</td><td class="n">1.990</td><td class="n">1.117</td><td class="n neg">−171</td><td class="n neg">−%10</td></tr>
+<tr><td>Orbit Lux</td><td class="n">1.290</td><td class="n">690</td><td class="n neg">−99</td><td class="n neg">−%9</td></tr>
+<tr><td>Orbit</td><td class="n">790</td><td class="n">538</td><td class="n neg">−228</td><td class="n neg">−%35</td></tr>
+</table></div>
+
+<h3>Başa baş fiyatları (KDV dahil)</h3>
+<div class="tbl"><table>
+<tr><th>Model</th><th class="n">Küçük parti</th><th class="n">Seri</th></tr>
+<tr><td>Luna Lux</td><td class="n">2.900</td><td class="n">2.050</td></tr>
+<tr><td>Luna</td><td class="n">2.430</td><td class="n">1.730</td></tr>
+<tr><td>Nova</td><td class="n">2.470</td><td class="n">1.750</td></tr>
+<tr><td>Vega</td><td class="n">2.310</td><td class="n">1.630</td></tr>
+<tr><td>Atlas</td><td class="n">2.300</td><td class="n">1.660</td></tr>
+<tr><td>Orbit Lux</td><td class="n">1.470</td><td class="n">1.060</td></tr>
+<tr><td>Orbit</td><td class="n">1.200</td><td class="n">880</td></tr>
+</table></div>
+
+<h3>2.990 TL'lik Luna Lux'un parası nereye gidiyor (seri)</h3>
+<div class="bar"><span>Ürün maliyeti 978</span><i class="c" style="width:39%"></i></div>
+<div class="bar"><span>Komisyon 532</span><i style="width:21%"></i></div>
+<div class="bar"><span>Reklam 249</span><i style="width:10%"></i></div>
+<div class="bar"><span>Kargo + iade 165</span><i style="width:7%"></i></div>
+<div class="bar"><span>Stopaj + hizmet 36</span><i style="width:1.5%"></i></div>
+<div class="bar"><span>Kâr 532</span><i class="c" style="width:21%;background:var(--pos)"></i></div>
+<p class="note">Yüzdeler KDV hariç net satışa (2.492 TL) göredir. Satış fiyatındaki 498 TL KDV, malzeme ve fatura KDV'leri düşüldükten sonra devlete ödenir.</p>
+
+<h2>7. Öneriler</h2>
+<ul>
+<li><b>Fiyat bandı:</b> sırt çantaları 2.200–3.000 TL. Luna Lux 2.990, Vega 2.690, Nova 2.490, Luna 2.190–2.390, Atlas 1.990–2.190. Lucina'nın (2.000–2.600) biraz üstünde ve ithal markaların çok altında.</li>
+<li><b>Seri üretimsiz kârlılık yok.</b> İlk partide en az 300 adet için kumaşı rulo, fermuarı metre, aksesuarı kutu olarak almak gerekiyor. Az model ve çok adetle başlamak daha güvenli: örneğin Luna Lux + Vega + Nova.</li>
+<li><b>Orbit:</b> tek başına 790 TL'de zarar ediyor ve 650 TL'nin altında satılan ithal ürünlerle yarışıyor. Üç seçenek var:
+  <ul>
+    <li>sırt çantasının yanına “set” olarak eklemek (tek kargo, tek komisyon tabanı);</li>
+    <li>yalnızca Orbit Lux'u 1.290 TL'den satmak;</li>
+    <li>portföyden çıkarmak.</li>
+  </ul></li>
+<li><b>Vega'ya termal biberon gözü eklemek</b> rakip standardıyla aynı seviyeye getirir ve maliyeti ~20–30 TL artırır.</li>
+<li><b>Askı aparatı ve alt açma minderini ürünle birlikte vermek</b> rakiplerin ana satış argümanı. Maliyeti küçük, dönüşüme etkisi büyük olabilir. Etkisi ölçülmedi.</li>
+<li><b>İlk 3 ay:</b> reklam payını %10 yerine %15–20 planlayın; yorum sayısı sıfırken dönüşüm düşük olur. Kâr ilk partide düşük çıkar.</li>
+</ul>
+
+<h2>8. Kesinleştirilmesi gerekenler</h2>
+<ul>
+<li>Trendyol satıcı panelinde “Bebek Bakım Çantası” kategorisinin komisyon oranı ve tabanı (KDV dahil mi hariç mi).</li>
+<li>İsa'dan model başına fason dikim teklifi. Ya da bir prototipte kesim + dikim süresinin dakika olarak ölçülmesi.</li>
+<li>Siteler/Ulus toptancılarından yazılı fiyat:
+  <ul>
+    <li>Kumaş: metalik ve sedefli PU suni deri, süet görünümlü PU, 600D su itici kumaş, astar.</li>
+    <li>Yalıtım ve dolgu: folyo+EPE termal astar, sünger.</li>
+    <li>Aksesuar: metre fermuar (YKK ve yerli), kolon, metal aksesuar seti, USB modülü, logolu deri etiket (minimum sipariş miktarıyla).</li>
+  </ul></li>
+<li>Luna ve Luna Lux'un gerçek ölçüleri. Sarfiyat ve desi buna göre değişir.</li>
+<li>Gerçek paket ölçüsüyle desi (8 desi varsayıldı; 6 desiye inerse adet başı ~17 TL kazanç).</li>
+<li>Mali müşavirle KDV oranı (genel %20 mi, bazı kaynaklardaki %10 mu) ve stopaj mahsubu.</li>
+</ul>
+
+<h2>Kaynaklar</h2>
+<div class="src">
+<p><b>Pazar verisi:</b> Trendyol arama sonuçları, 13.12.2026: “anne bebek bakım çantası” (en çok satan, 120 ilan), “deri bebek bakım sırt çantası” (81), “termal mama çantası” (73), “bebek bakım çantası” fiyata göre azalan (88). Hepsiburada “anne bebek bakım çantası” çok satanlar, 13.12.2026. Disanuva ürün sayfası (favori sayısı).</p>
+<p><b>Malzeme:</b> Trendyol malzeme ilanları, 13.12.2026 (suni deri döşemelik 144–807 TL/m; tela 100–185 TL/m; hazır metal fermuar 30–45 cm 42–75 TL; polyester kolon 4 cm 28 TL/m; D-halka 3–8 TL; karabina 37–200 TL; toz torbası 35–90 TL; koli 40×30×15 ~66–75 TL/adet). kumasci.com PU suni deri 354–708 TL/m. Asgari ücret 2026. Armut fason dikim teklifleri. Ayrıntı: <code>research/costs/materials-labor.md</code>.</p>
+<p><b>Pazaryeri giderleri:</b></p>
+<ul>
+<li><a href="https://www.ideasoft.com.tr/trendyol-komisyon-oranlari/">ideasoft: Trendyol komisyon oranları</a> (12.10.2026)</li>
+<li><a href="https://www.parasut.com/blog/trendyol-kargo-ucretleri">Paraşüt: Trendyol kargo ücretleri</a> (desi tablosu 5.10.2026)</li>
+<li><a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt: komisyon ve hizmet bedeli</a></li>
+<li><a href="https://orgtr.org/alisveris-cantasi-kdv-orani-ggm/">Gümrükler GM: çanta KDV oranı</a></li>
+<li><a href="https://webrazzi.com/2024/12/23/e-ticarette-stopaj-orani-yuzde-1-olarak-belirlendi/">Webrazzi: e-ticaret stopajı %1</a></li>
+<li><a href="https://www.ideasoft.com.tr/hepsiburada-komisyon-oranlari/">ideasoft: Hepsiburada komisyon oranları</a></li>
+<li><a href="https://www.ideasoft.com.tr/amazon-komisyon-oranlari/">ideasoft: Amazon komisyon oranları</a></li>
+</ul>
+<p>Ayrıntı: <code>research/costs/marketplace-fees.md</code>. Trendyol'un kendi satıcı sayfalarına erişilemedi; rakamlar üçüncü taraf kaynaklardandır.</p>
+<p><b>Hesap modeli:</b> <code>research/costs/model.py</code> (her varsayım tek satırda değiştirilebilir).</p>
+</div>
+
+</div>
+</body>
+</html>
