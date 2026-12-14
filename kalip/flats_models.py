@@ -222,7 +222,7 @@ def atlas_flats():
 
 
 def _pet_flats(L, W, H, RT, RB, lid, sirius):
-    """Doctor-bag dog carrier: long side, door end (door shut and with the season cover), top, awning open."""
+    """Doctor-bag dog carrier: long side, door end (mesh door, leather blind down), top (butterfly lids), awning."""
     HZ, FR = pets.HZ, pets.FRAME
     lw, ll = lid
     calls = []
@@ -236,8 +236,7 @@ def _pet_flats(L, W, H, RT, RB, lid, sirius):
     py = y + 30
     f.rrect(x + 70, py + 12, L - 140, a - 45, 4, 4, width=1)
     f.zip_line([(x + 74, py + 12), (x + L - 74, py + 12)], width=3)
-    f.path(f"M{x + L / 2 + (140 if not sirius else 120) + 17:.1f},{y + 22:.1f} a17,17 0 1 0 0.1,0", width=1.4)
-    f.path(f"M{x + L / 2 + (140 if not sirius else 120) + 6:.1f},{y + 22:.1f} a6,6 0 1 0 0.1,0", stroke=SOFT, width=0.6)
+    f.rrect(x + (L - lid[1]) / 2 - 8, y - 6, lid[1] + 16, 8, 4, 4, width=1.4)
     if sirius:
         patch(f, x + L - 120, py + a - 70)
         f.rrect(x, y + H - 24, L, 24, 0, 10, fill="#ddd", width=0.8)
@@ -249,7 +248,7 @@ def _pet_flats(L, W, H, RT, RB, lid, sirius):
     f.dim((x + L + 40, y), (x + L + 40, y + H), f"{H}", 0, vertical=True)
     f.call(1, (x + L / 2 - 95, y - 50), (x + 20, y - 80))
     f.call(2, (x + L / 2, py + 12), (x - 30, py + 5))
-    f.call(3, (x + L / 2 + (140 if not sirius else 120), y + 22), (x + L - 10, y - 40))
+    f.call(3, (x + L / 2 + lid[1] / 2, y - 2), (x + L - 10, y - 40))
     f.call(4, (x + L - 95, py + a - 60) if sirius else (x + L / 2, py + a - 53), (x + L + 25, py + a - 20))
     # door end
     d = View("Yan kapı (uç)", 2 * W + 130, H + 170)
@@ -275,7 +274,7 @@ def _pet_flats(L, W, H, RT, RB, lid, sirius):
     for i in range(1, 6):
         xx = cx + 5 + i * (W - 10) / 6
         d.line([(xx, dy + 12), (xx, dy + H - HZ - 6)], stroke=SOFT, width=0.5)
-    d.text(cx + W / 2, dy + H + 22, "mevsim kapağı takılı (kış yüzü)", 8)
+    d.text(cx + W / 2, dy + H + 22, "deri perde kapı indirilmiş (kış / uyku)", 8)
     d.call(8, (cx + W / 2, dy + (H - HZ) / 2), (cx + W / 2, dy - 30))
     # top
     t = View("Üstten", L + 100, W + 110)
@@ -290,6 +289,9 @@ def _pet_flats(L, W, H, RT, RB, lid, sirius):
         t.line([(xx, oy + 8), (xx, oy + lw - 8)], stroke=SOFT, width=0.4)
     t.zip_line([(ox + r, oy - 4), (ox + ll - r, oy - 4)], width=3)
     t.line([(ox + r, oy + lw + 3), (ox + ll - r, oy + lw + 3)], stroke=ACC, width=1, dash="5 3")
+    t.line([(ox + r, oy - 9), (ox + ll - r, oy - 9)], stroke=ACC, width=1, dash="5 3")
+    t.text(ox + ll / 2, oy + lw + 16, "deri kapak menteşesi (ön)", 7, fill=ACC)
+    t.text(ox + ll / 2, oy - 14, "file kapak menteşesi (arka)", 7, fill=ACC)
     for hx in (tx + L / 2 - 95, tx + L / 2 + 95):
         t.line([(hx, ty - 6), (hx, ty + W + 6)], width=5)
         t.line([(hx, ty - 6), (hx, ty + W + 6)], width=3, stroke="#fff")
@@ -298,7 +300,7 @@ def _pet_flats(L, W, H, RT, RB, lid, sirius):
     t.call(9, (ox + ll / 2, oy + lw / 2), (tx + 30, ty - 30))
     t.call(10, (ox + ll - r - 20, oy + lw + 3), (tx + L - 30, ty + W + 40))
     # awning open
-    a2 = View("Tente açık (yaz)", L + 100, H + 210)
+    a2 = View("Üst deri kapak tente konumunda (yaz)", L + 100, H + 210)
     ax, ay = 50, 190
     a2.rrect(ax, ay, L, H, 22, 10, stroke=SOFT, width=0.9)
     vx0, vx1, vy = ax + (L - ll) / 2 - 5, ax + (L + ll) / 2 + 5, ay - 110
@@ -310,15 +312,15 @@ def _pet_flats(L, W, H, RT, RB, lid, sirius):
     a2.call(11, (vx0 + 30, (ay + vy) / 2), (ax - 20, vy))
     calls = [(1, "Vegan deri saplar" + (" (6 mm EVA), üstte çıtçıtlı birleşim kuşağı" if sirius else ", yuvarlak (içi Ø10 kordon)")),
              (2, "Ön cep" + (", #5 YKK metal fermuar" if sirius else ", gizli mıknatıslı")),
-             (3, "Konfor göstergesi Ø35: rakamsız üç bölge (soğuk / uygun / sıcak), sonda içeriyi ölçer"),
+             (3, "Üst deri kapak kapalı: fileyi örter (kış / uyku)"),
              (4, "Marka yaması" if sirius else "Logo (L1/L2/L3 seçeneği)"),
              (5, f"Yan kapı: {FR} mm vegan deri çerçeve, evcil file"),
              (6, f"#8 YKK metal kapı fermuarı, iki sürgü; üstten iki yana {HZ} mm'ye iner, çekecekler deri tırnağa kilitlenir"),
              (7, "Alt bant = menteşe: kapı rampa gibi yere iner"),
-             (8, "Mevsim kapağı: 6 gizli mıknatıs; kış yüzü kapitone yalıtımlı, yaz yüzü ısı yansıtan delikli"),
+             (8, "Deri perde kapı: kapitone, yalıtımlı; üstten sarkar, 6 gizli mıknatısla oturur; yukarı sarılıp iki kayışla tam ya da yarı açık durur. File kapıdan bağımsız"),
              (9, f"Üst kapak: file {ll} × {lw}, 3/4 çevresi #5 metal fermuar; köpek üstten alınır"),
-             (10, "Menteşe kenarı: tente buraya dikili"),
-             (11, "Güneş tentesi: iki katlanır kol, ~110 mm; kışın fileye yatar, mıknatısla kapanır")]
+             (10, "Kelebek kapaklar: file kapak arka kenardan, deri kapak ön kenardan menteşeli; ayrı ayrı ya da birlikte açılır"),
+             (11, "Deri kapak tente konumunda: iki katlanır kol, ~110 mm; file kapalı kalır, hava her yandan girer")]
     if sirius:
         b = View("Arkadan (uzun yan)", L + 100, H + 120)
         bx, by = 50, 100

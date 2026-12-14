@@ -14,7 +14,7 @@ import render                     # noqa: E402
 from materials import M           # noqa: E402
 import orbit, luna, nova, vega, atlas, pets   # noqa: E402
 
-VERSION = "2.2"
+VERSION = "2.3"
 MODELS = [
     dict(id="luna-lux", name="Luna Lux", old="Bosphore Elegante", type="Bebek bakım sırt çantası", size="400 × 300 × 170",
          colours="kum, kakao, siyah, gül kurusu", build=lambda: luna.build(lux=True)),
@@ -33,7 +33,7 @@ MODELS = [
     dict(id="sirius", name="Sirius", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (kabin)", size="225 × 390 × 270",
          colours="kakao, kum, siyah, adaçayı", build=pets.sirius),
     dict(id="lyra", name="Lyra", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (şehir)", size="280 × 420 × 250",
-         colours="krem, konyak, siyah, kum", build=pets.lyra),
+         colours="krem, kakao, konyak, siyah", build=pets.lyra),
 ]
 
 MARKER_EFF = 0.80      # marker efficiency (unsourced planning value, see techpack-bags.md section 5)

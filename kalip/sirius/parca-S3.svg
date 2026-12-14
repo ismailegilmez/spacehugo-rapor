@@ -12,11 +12,8 @@
 <polyline points="385.54,2.00 385.54,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="464.08,412.00 464.08,407.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="464.08,2.00 464.08,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<circle cx="122.00" cy="87.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
-<polyline points="119.00,87.00 125.00,87.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
-<polyline points="122.00,90.00 122.00,84.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
 <polygon points="225.54,327.00 375.54,327.00 375.54,87.00 225.54,87.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="300.54" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst kapak açıklığı (kesilir)</text>
+<text x="300.54" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst açıklık (kesilir)</text>
 <polygon points="32.00,332.00 112.00,332.00 112.00,82.00 32.00,82.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="72.00" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön cep (fermuarlı)</text>
 <polygon points="489.08,402.00 594.08,402.00 594.08,12.00 489.08,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
@@ -33,7 +30,6 @@
 <text x="300.54" y="395.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
 <text x="74.50" y="208.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
 <text x="526.58" y="208.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<text x="122.00" y="73.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">konfor göstergesi Ø8 kuşgözü</text>
 <polyline points="150.54,229.00 450.54,229.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="150.54,229.00 156.18,231.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="150.54,229.00 156.18,226.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
@@ -44,5 +40,5 @@
 <text x="300.54" y="205.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
 <text x="300.54" y="211.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
 <text x="300.54" y="216.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="300.54" y="222.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda cep, gösterge ve sap yerleri işaretli</text>
+<text x="300.54" y="222.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda cep ve sap yerleri işaretli</text>
 </svg>

@@ -6,11 +6,12 @@ one at the side and one on top, plus the approved climate ideas 1, 3, 4 and 5 (c
   side door   one whole end panel is a mesh door in a leather frame; a zip runs over the top and down both
               sides to 50 mm above the floor, so the door drops down like a ramp (hinged at the bottom band)
   top lid     an oval mesh lid on top, zipped round three quarters, hinged on the fourth
-  1 season cover   reversible, magnet-held cover over the side door: quilted insulated winter face, light
-                   reflective perforated summer face
-  3 sun awning     a leather visor hinged on the top lid: propped on two folding stays it shades the mesh and
-                   lets air through (summer), laid flat it closes the top (winter)
-  4 comfort gauge  a small dial thermometer on the long side whose stem reads the air inside
+v3 (owner, 2026-12-15): the thermometer is gone; every opening has TWIN DOORS, a mesh door and a leather door
+that open on their own or together (replaces the separate season cover and visor):
+  side     the mesh door zips and drops as a ramp; over it a quilted insulated leather blind, fixed at the top,
+           rolls up and buckles (two steps: full, half) or comes down and holds by magnets
+  top      butterfly lids over one oval opening: mesh lid hinged at the back edge, leather lid at the front edge;
+           the leather lid also stands on two folding stays as a sun awning
   5 winter nest    a removable quilted thermal wall liner, a teddy blanket flap on the cushion and a climate
                    pad pocket under the cushion (cooling gel pad in summer, insulating pad in winter)
 The back end panel keeps a mesh window that is never covered, so air always has a way in.
@@ -88,62 +89,66 @@ def _common(p, W, D, H, strips, hardware, pieces, sequence, tether_len, shell):
 
 
 def _openings(p, W, H, D, RT, door, back_end, up, info, shell, frame_mat, pieces, strips, hardware, sequence, lid_wl):
-    """The side door (door panel), the top lid with its awning visor, the season cover, the back window."""
+    """Twin doors: every opening has a mesh door AND a leather door that work on their own or together.
+    Side: the mesh door (zip, drops down as a ramp) with a quilted leather blind over it, fixed at the top seam,
+          rolled up and buckled on top or let down and held by magnets.
+    Top:  a butterfly pair over one oval opening: the mesh lid hinges on the back long edge, the leather lid on the
+          front long edge; the leather lid also stands up on two folding stays as a sun awning."""
     a = H - RT - HZ                      # straight run of each long side on the gusset
     lw, ll = lid_wl                      # lid width across the bag, length along it
     top_mid = info["upper"] / 2
-    # side door: mesh inside a leather frame; the zip sits in the door / ring seam over the top down to HZ
     door.box_mark("kapı filesi (kesilip açılır)", FRAME, FRAME + 15, W - 2 * FRAME, H - 2 * FRAME - 15)
-    door.note = (f"YAN KAPI: dış {frame_mat} çerçeve {FRAME} mm, ortası kesilip file takılır. Üstten iki yana {HZ} mm'ye "
-                 "kadar fermuar; alt bant menteşedir, kapı rampa gibi yere iner. Çerçevede 6 gizli mıknatıs (mevsim "
-                 "kapağının karşılığı)")
+    door.note = (f"FİLE YAN KAPI: dış {frame_mat} çerçeve {FRAME} mm, ortası kesilip file takılır. Üstten iki yana {HZ} mm'ye "
+                 "kadar fermuar; alt bant menteşedir, kapı rampa gibi yere iner. Çerçevede 6 gizli mıknatıs (deri perde "
+                 "kapının karşılığı)")
     back_end.box_mark("arka file pencere (kesilip açılır, hiç örtülmez)", 70, H - 130, W - 140, 90)
     door_mesh = flat_piece(f"{p}5", "Kapı filesi", W - 2 * FRAME + 30, H - 2 * FRAME + 15, [("petmesh", 1)],
                            note="Kapı boşluğundan 15 mm taşar, içeriden çift dikiş; iç kenar deri biyeyle temiz")
     back_mesh = flat_piece(f"{p}6", "Arka pencere filesi", W - 110, 120, [("petmesh", 1)],
-                           note="Pencereden 15 mm taşar; bu pencere hiçbir mevsimde örtülmez (sürekli hava girişi)")
-    # 1 season cover: same outline as the door, a little smaller; two faces round an insulating core
-    cover = panel(f"{p}7", "Mevsim kapağı (çift yüzlü)", W - 10, H - HZ - 5, max(RT - 5, 5), 8, 0,
-                  [(frame_mat, 1), ("reflect", 1), ("thermo", 1)],
-                  note="KIŞ yüzü: vegan deri/kumaş, 40 mm baklava kapitone, arasında ısı yalıtım vatkası. YAZ yüzü: açık "
-                       "renk ısı yansıtan kumaş, Ø3 mm lazer delikli. Kenarlar deri biyeli; çevrede 6 gizli mıknatıs, "
-                       "kapı çerçevesine iki yüzü de tutar; çıkarınca üst kapağın altındaki cebe yassı girer")
-    # top lid: a mesh oval, zip round 3/4, hinged on the back long side; the visor hinges on the same edge
-    up.box_mark("üst kapak açıklığı (kesilir)", top_mid - lw / 2, (D - ll) / 2, lw, ll)
-    lid = stadium(f"{p}8", "Üst kapak filesi", ll, lw, [("petmesh", 1)],
-                  note="Kenarı vegan deri biyeyle sarılır; 3/4 çevresine fermuar, bir uzun kenarı menteşe dikişi")
-    visor = stadium(f"{p}9", "Güneş tentesi (üst kapak siperi)", ll + 10, lw + 10, [(frame_mat, 1), ("board", 1), ("lining", 1)],
-                    note="Dış yüz vegan deri, arada 1,5 mm PP levha, iç yüz astar; kenarları deri biyeli. Üst kapağın "
-                         "menteşe kenarına dikilir. YAZ: iki katlanır kolla ~110 mm yükselir, fileyi gölgeler, hava "
-                         "her yandan girer. KIŞ: fileye yatar, 2 gizli mıknatısla kapanır")
-    pieces += [door_mesh, back_mesh, cover, lid, visor]
+                           note="Pencereden 15 mm taşar; bu pencere hiçbir zaman örtülmez (sürekli hava girişi)")
+    blind = panel(f"{p}7", "Deri perde kapı (yan, sarılır)", W - 6, H - HZ + 10, max(RT - 3, 5), 8, 0,
+                  [(frame_mat, 1), ("thermo", 1), ("lining", 1)],
+                  note="Dış yüz vegan deri; iç yüz astar, arada ısı yalıtım vatkası, 40 mm baklava kapitone. ÜST kenarı "
+                       "gövde / kapı fermuarının üstündeki dikişe girer (file kapının fermuarından bağımsız). Aşağı "
+                       "indirilince 6 gizli mıknatısla kapı çerçevesine oturur; yukarı sarılınca iki deri kayış ve "
+                       "tokayla üstte durur; yarıya sarılıp kayışla tutulabilir (yarı gölge)")
+    up.box_mark("üst açıklık (kesilir)", top_mid - lw / 2, (D - ll) / 2, lw, ll)
+    lid = stadium(f"{p}8", "Üst file kapak", ll, lw, [("petmesh", 1)],
+                  note="Kenarı vegan deri biyeyle sarılır; 3/4 çevresi fermuarla açıklığa kapanır, ARKA uzun kenarı menteşe")
+    leather_lid = stadium(f"{p}9", "Üst deri kapak (kelebek / tente)", ll + 16, lw + 16,
+                          [(frame_mat, 1), ("board", 1), ("thermo", 1), ("lining", 1)],
+                          note="Dış yüz vegan deri, 1,5 mm PP levha, vatka, astar; kenarları deri biyeli. ÖN uzun kenarı "
+                               "açıklığın ön kenarına dikilir (file kapağın tersine açılır: kelebek). Kapalı: 4 mıknatısla "
+                               "fileyi örter. Tente: iki katlanır kolla ~110 mm yükselir, gölge yapar, hava her yandan girer. "
+                               "Açık: öne yatar, uzun yandaki mıknatısa yapışır")
+    pieces += [door_mesh, back_mesh, blind, lid, leather_lid]
     lid_zip = 0.75 * (2 * (ll - lw) + 3.1416 * lw)
     strips += [dict(name="Kapı ve pencere biyesi", material="Vegan deri biye 20 mm, gövde rengi",
                     size=f"20 × {2 * (W + H) + 2 * (W - 140 + 90) + 60:.0f} mm", qty=1, note="Kapı boşluğu ve arka pencere"),
-               dict(name="Mevsim kapağı ve tente biyesi", material="Vegan deri biye 20 mm, gövde rengi",
-                    size=f"20 × {2 * (W + H) + 2 * (2 * (ll - lw) + 3.1416 * lw) + 80:.0f} mm", qty=1, note=""),
-               dict(name="Mevsim kapağı saklama cebi", material="Astar, tek kat, üst kenarı lastikli", size=f"{W} × {H - 60} mm",
-                    qty=1, note="Üst kapak açıklığının arka kenarı altında, iç astara; kapak yassı girer")]
+               dict(name="Deri kapak biyesi", material="Vegan deri biye 20 mm, gövde rengi",
+                    size=f"20 × {2 * (W + H) + 2 * (2 * (ll - lw) + 3.1416 * lw) + 80:.0f} mm", qty=1,
+                    note="Deri perde kapı, üst file kapak ve üst deri kapak"),
+               dict(name="Perde kapı sarma kayışı", material="Vegan deri, iki kat, kenar boyalı", size="15 × 220 mm", qty=2,
+                    note="Gövdenin üstünden sarkar; sarılı perdeyi altından sarar, 15 mm tokayla iki kademede tutar "
+                         "(tam sarılı / yarı)")]
     hardware += [dict(name="Kapı fermuarı", spec=f"#8 YKK metal diş, açık altın, {zipper(info['zip_seam']):.0f} mm, 2 sürgü",
-                      qty=1, note="Kapı / gövde dikişinde, üstten iki yana; köpek dişine dayanıklı metal diş"),
-                 dict(name="Üst kapak fermuarı", spec=f"#5 YKK metal diş, açık altın, {zipper(lid_zip):.0f} mm, 2 sürgü", qty=1,
-                      note="Kapağın 3/4 çevresi"),
-                 dict(name="Gizli mıknatıs (mevsim kapağı)", spec="Ø15 mm neodim, kumaş içine dikilen kılıflı", qty=12,
-                      note="6 kapı çerçevesinde, 6 kapakta; iki yüz de tutar (kutup sırası numunede)"),
+                      qty=1, note="File kapı / gövde dikişinde, üstten iki yana; köpek dişine dayanıklı metal diş"),
+                 dict(name="Üst file kapak fermuarı", spec=f"#5 YKK metal diş, açık altın, {zipper(lid_zip):.0f} mm, 2 sürgü",
+                      qty=1, note="File kapağın 3/4 çevresi"),
+                 dict(name="Gizli mıknatıs (deri perde kapı)", spec="Ø15 mm neodim, kumaş içine dikilen kılıflı", qty=12,
+                      note="6 kapı çerçevesinde, 6 perdenin kenarında"),
+                 dict(name="Sarma kayışı tokası", spec="15 mm, çinko alaşım, açık altın (mat)", qty=2, note=""),
                  dict(name="Katlanır tente kolu", spec="Kilitli kapak makası 120 mm, pirinç/çinko, açık altın (mat)", qty=2,
-                      note="Tenteyi ~110 mm yukarıda tutar; kapanınca kapak kenarına yatar"),
-                 dict(name="Gizli mıknatıs (tente)", spec="Ø12 mm neodim, kılıflı", qty=4, note="Tente kışın fileye yatınca"),
-                 dict(name="Konfor göstergesi",
-                      spec="Kadranlı bimetal termometre Ø35 mm, paslanmaz gövde, açık altın (mat) çerçeve; 40 mm sonda "
-                           "gövdeden içeri girer; özel kadran: rakamsız üç bölge (soğuk / uygun / sıcak)", qty=1,
-                      note="Bölge sınırları öneri: < 10 °C, 10–26 °C, > 26 °C; veteriner görüşüyle kesinleşir. Ø8 mm metal "
-                           "kuşgözünden geçer, içte kauçuk contayla sıkılır")]
-    sequence[:0] = ["Kapı: kapı panelinin ortasını kesin, fileyi içeriden çift dikin, boşluğu deri biyeyle sarın, çerçeveye 6 "
+                      note="Üst deri kapağı ~110 mm yukarıda tutar; kapanınca kapak kenarına yatar"),
+                 dict(name="Gizli mıknatıs (üst deri kapak)", spec="Ø12 mm neodim, kılıflı", qty=6,
+                      note="4 kapalı konum (açıklık çevresi), 2 açık konum (ön uzun yan)")]
+    sequence[:0] = ["File kapı: kapı panelinin ortasını kesin, fileyi içeriden çift dikin, boşluğu deri biyeyle sarın, çerçeveye 6 "
                     "mıknatısı yerleştirin. Arka uç panelin penceresini aynı şekilde yapın.",
-                    "Üst kapak: körükteki açıklığı kesip kenarını biyeyle temizleyin; file kapağı biyeleyin, 3/4 fermuarı "
-                    "takın, menteşe kenarına tenteyi birlikte dikin; katlanır kolları ve mıknatısları takın.",
-                    "Mevsim kapağı: kış yüzünü vatkayla kapitone edin, yaz yüzünü lazer deldirin, iki yüzü mıknatıslarla "
-                    "birlikte birleştirip çevresini biyeleyin."]
+                    "Deri perde kapı: deri + vatka + astarı kapitone edin, kenarına 6 mıknatısı yerleştirip biyeleyin; üst kenarı "
+                    "kapı fermuarının üstündeki gövde dikişine girecek şekilde teyelleyin; sarma kayışlarını üste dikin.",
+                    "Üst kapaklar: körükteki açıklığı kesip kenarını biyeyle temizleyin; file kapağı biyeleyip 3/4 fermuarı takın, "
+                    "arka kenarından menteşe dikin; deri kapağı ön kenarından menteşe dikin, katlanır kolları ve mıknatısları "
+                    "takın. Kontrol: iki kapak birbirine takılmadan ayrı ayrı açılır."]
     return a
 
 
@@ -152,7 +157,7 @@ def _body(p, W, H, D, RT, RB, shell, frame_mat, s, door_cuts, ring_cuts):
                               front_name="Yan kapı (uç panel)", back_name="Arka uç panel")
     pieces[2].name = "Gövde (iki uzun yan + üst)"
     pieces[2].note = ("Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda "
-                      "cep, gösterge ve sap yerleri işaretli")
+                      "cep ve sap yerleri işaretli")
     pieces[3].name = "Alt körük (taban + kapı menteşesi)"
     return pieces, info
 
@@ -167,19 +172,17 @@ def sirius():
     pieces[3].cuts = [("shell", 1), ("lining", 1)]
     strips, hardware, sequence = [], [], [
         "Kesim: gövde ve alt körük dış kumaş + astar + dolgu; kapı ve arka uç panel vegan deri + astar.",
-        "Bavul geçişi ve ön cep; gösterge kuşgözü; sap ve D halka kulaklarını işaretlere teyelleyin.",
+        "Bavul geçişi ve ön cep; sap ve D halka kulaklarını işaretlere teyelleyin.",
         "Halka: gövde ile alt körüğü birleştirin; kapı fermuarını gövdenin kapı kenarına dikin.",
         "Uç panelleri takın: arka uç düz dikiş, kapı fermuarın öbür tarafına ve alt körüğe (menteşe); iç dikiş "
         "paylarını astar renginde biyeyle kapatın.",
         "Kontrol: ölçüler (THY sınırının altında), kapının rampa gibi yere inmesi, fermuar akışı, sap punterizleri, "
-        "mevsim kapağının iki yüzünün de mıknatısla oturması, tente kollarının kilitlenmesi, gösterge sızdırmazlığı.",
+        "file ve deri kapakların ayrı ayrı ve birlikte açılması, perdenin mıknatısla oturması, tente kollarının kilitlenmesi.",
     ]
     a = _openings("S", W, H, D, RT, door, back_end, up, info, "shell", "pu", pieces, strips, hardware, sequence, (150, 240))
     Lu = info["upper"]
     # front long side (gusset start): zipped slip pocket, gauge, handle roots; back long side: luggage sleeve
     up.box_mark("ön cep (fermuarlı)", 20, 70, a - 45, D - 140)
-    up.drill((a - 15, D / 2 + 120))
-    up.label((a - 15, D / 2 + 135), "konfor göstergesi Ø8 kuşgözü")
     up.box_mark("bavul kolu geçişi", Lu - a + 25, 0, 105, D)
     for x in (a - 25, Lu - a + 25):
         for y in (D / 2 - 95, D / 2 + 95):
@@ -218,7 +221,7 @@ def sirius():
         "Ölçüler THY kabin sınırından 10 mm (uzunluk), 30 mm (genişlik) ve 5 mm (yükseklik) pay bırakır; tente açıkken çanta "
         "230 mm'yi geçer, uçakta tente kapalı taşınır. Numune doluyken ölçülür.",
         "6 kg köpek + ≤ 1,5 kg çanta = THY 8 kg toplam sınırının altında; çanta (pedler dahil) numunede tartılır.",
-        "Konfor göstergesinin bölge sınırları ve iklim pedlerinin etkisi varsayım: numune içinde 30 °C ve 5 °C'de "
+        "Deri kapakların, termal duvarın ve iklim pedlerinin etkisi varsayım: numune içinde 30 °C ve 5 °C'de "
         "sıcaklık kaydıyla ölçülür. Tek pedde iki işlev (faz değiştiren malzeme, PCM) sonraki sürüm için araştırılır.",
         "Evcil file tedarikçisi ve yırtılma dayanımı: bulunamadı, numuneyle test (pençe ve diş).",
         "Kaza/çarpışma testi standardı yok; araçta emniyet kemeri geçişi bu sürümde yok.",
@@ -239,17 +242,15 @@ def lyra():
     pieces[3].cuts = [("pu", 1), ("lining", 1)]
     strips, hardware, sequence = [], [], [
         "Kesim; gövdeye tela.",
-        "Ön cep ve logo; gösterge kuşgözü; sap ve D halka kulaklarını işaretlere teyelleyin.",
+        "Ön cep ve logo; sap ve D halka kulaklarını işaretlere teyelleyin.",
         "Halka: gövde ile alt körüğü birleştirin; kapı fermuarını gövdenin kapı kenarına dikin.",
         "Uç panelleri takın, iç dikiş paylarını biyeyle kapatın; ters çevirip elle şekillendirin (ütü yok).",
-        "Kontrol: ölçüler, kapının rampa gibi inmesi, fermuar akışı, sap punterizleri, mevsim kapağı ve tente.",
+        "Kontrol: ölçüler, kapının rampa gibi inmesi, fermuar akışı, sap punterizleri, ikiz kapakların ayrı ayrı ve birlikte açılması, tente.",
     ]
     a = _openings("Y", W, H, D, RT, door, back_end, up, info, "pu", "pu", pieces, strips, hardware, sequence, (140, 260))
     Lu = info["upper"]
     up.box_mark("ön cep (gizli mıknatıslı)", 20, 80, a - 40, D - 160)
     up.box_mark("logo", a / 2 - 6, D / 2 - 25, 12, 50)
-    up.drill((a - 15, D / 2 + 140))
-    up.label((a - 15, D / 2 + 155), "konfor göstergesi Ø8 kuşgözü")
     for x in (a - 25, Lu - a + 25):
         for y in (D / 2 - 75, D / 2 + 75):
             up.box_mark("sap", x - 25, y - 12.5, 30, 25)
@@ -280,7 +281,7 @@ def lyra():
     assumptions = [
         "Yükseklik 280 mm THY kabin sınırını (230) aşar; Lyra şehir çantasıdır, Pegasus kabin ölçüsüne sığar.",
         "4 kg sınırı yuvarlak saplı yapı için öneri; numunede 6 kg ile çekme testi yapılır.",
-        "Konfor göstergesi bölgeleri ve iklim pedlerinin etkisi varsayım; numunede 30 °C ve 5 °C'de ölçülür.",
+        "Deri kapakların ve iklim pedlerinin etkisi varsayım; numunede 30 °C ve 5 °C'de ölçülür.",
     ]
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
