@@ -27,67 +27,64 @@ button:hover{background:var(--sage);color:#fff}
 <nav class="toc" aria-label="Bölümler"><a href="./">← Tüm raporlar</a></nav>
 <div class="wrap">
 <h1>Satış hesaplayıcı</h1>
-<p class="lead">Beyaz kutulardaki rakamları değiştir; tablo aylık ve yıllık kârı hemen yeniden hesaplar. Bütün tutarlar KDV dahildir, yani faturada ödediğin ya da müşterinin ödediği rakamdır.</p>
+<p class="lead">Beyaz kutulardaki rakamları değiştir; tablo aylık ve yıllık kârı hemen yeniden hesaplar. Bütün tutarlar KDV dahildir, yani faturada ödediğin ya da müşterinin ödediği rakamdır. Kargo ve komisyon bilerek en kötü durumdan yazıldı.</p>
 <div class="top">
-<label>Hazır değerler: <select id="preset"></select></label>
 <button id="reset" type="button">Varsayılanlara dön</button>
 </div>
 <div class="tbl"><table id="t"></table></div>
-<p class="note">Kaynaklar (13 Aralık 2026 araştırması): Trendyol komisyonu, çanta kategorisi %21,36 (ideasoft, 12.10.2026); hizmet bedeli 10,99 TL + KDV = 13,19 TL (15 Haziran 2026'dan beri); kargo, Trendyol Express 8 desi 142,32 TL + KDV ≈ 171 TL (Paraşüt, 5 Ekim 2026 tablosu); stopaj %1 (1 Ocak 2025'ten beri). Bebek bakım çantası ve evcil hayvan çantasının kendi komisyon oranını bulamadım: satıcı panelinden bakılmalı. Üretim maliyeti, iade oranı, reklam, danışmanlık, mali müşavir ve diğer giderler tahmindir; kendi rakamını gir. Yaptığın değişiklikler bu tarayıcıda saklanır.</p>
+<p class="note">Kaynaklar: Trendyol komisyonu, çanta için %21,36 (<a href="https://www.ideasoft.com.tr/trendyol-komisyon-oranlari/">ideasoft</a>, <a href="https://yengec.co/blog/trendyol-komisyon-oranlari">Yengeç</a>) ile %21,5–22,5 (<a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt</a>, <a href="https://tpro360.com/trendyol-komisyon-oranlari/canta">TPro360</a>); bebek bakım, beslenme ve evcil hayvan çantasının kendi oranı bulunamadı, satıcı panelinden bakılmalı. Hizmet bedeli 10,99 TL + KDV (15 Haziran 2026'dan beri). Kargo: Trendyol anlaşmalı desi tablosu, 5 Ekim 2026, KDV hariç (<a href="https://ezv.com.tr/kargo-ucretleri/trendyol">EZV</a>); Yurtiçi 16 desi 292,69 TL, Trendyol Express 16 desi 213,82 TL; 1 Ocak 2027 için açıklanmış zam bulunamadı. Desi tahmini: çanta ölçüsüne hediye kutusu ve dış koli için her yönde 8 cm eklendi, (U × G × Y) ÷ 3000; bebek çantaları 16, Orbit 8, Atlas ve Sirius 18, Lyra 20 desi; ortalama ~16. Stopaj %1 (1 Ocak 2025'ten beri). Üretim, iade oranı, reklam, danışmanlık, mali müşavir ve diğer giderler senin tahminin. Değişikliklerin bu tarayıcıda saklanır.</p>
 </div>
 <script>
-// Hazır değerler: fiyat ve üretim maliyeti (malzeme + fire + işçilik, KDV dahil, numune öncesi tahmin)
-const PRESETS=[
- ["Luna",6900,1360,70,171],["Luna Lux",8900,1680,70,171],["Nova",7400,1390,70,171],["Vega",7900,1250,70,151],
- ["Atlas",6900,1270,70,171],["Orbit",2900,580,70,129],["Orbit Lux",3900,760,70,129],
- ["Sirius",6400,2050,85,210],["Lyra",7400,2420,85,235]];
-const DEF={preset:"Luna",qty:30,price:6900,cost:1360,pack:70,ship:171,comm:21.36,fee:13.19,ret:8,ads:15000,adcons:10000,acc:3000,other:2000};
-const KEY="spacehugo-hesap-v2";
+const DEF={qty:300,price:3900,cost:1000,pack:70,ship:351,comm:22.5,fee:13.19,ret:8,adday:1000,adcons:30000,acc:10000,other:5000,inv:100};
+const KEY="spacehugo-hesap-v3";
 let S;try{S=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){S={...DEF}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const tl=v=>(v<0?"−":"")+Math.abs(Math.round(v)).toLocaleString("tr-TR")+" TL";
-const inp=(k,unit,step)=>`<input type="number" data-k="${k}" value="${S[k]}" step="${step||"any"}" min="0"><span>${unit}</span>`;
+const n=v=>Math.round(v).toLocaleString("tr-TR");
 
 function calc(){
- const q=+S.qty||0, ret=Math.min((+S.ret||0)/100,.95);
- const returned=q*ret, sold=q-returned;           // gönderilen sipariş, iade gelen, elde kalan satış
+ const q=+S.qty||0, ret=Math.min((+S.ret||0)/100,1), f=Math.min((+S.inv||0)/100,1);
  const r={};
- r.rev=sold*S.price;                               // ciro
- r.cost=sold*S.cost;                               // iade gelen çanta stoğa döner, tekrar satılır
- r.pack=q*S.pack;                                  // iade gelen paketin ambalajı kullanılamaz
+ r.returned=q*ret; r.sold=q-r.returned;           // gönderilen sipariş, iade gelen, elde kalan satış
+ r.rev=r.sold*S.price;
+ r.cost=r.sold*S.cost;
+ r.pack=r.sold*S.pack;
  r.comm=r.rev*S.comm/100;                          // iade edilen satışın komisyonu geri verilir
- r.fee=q*S.fee;
- r.ship=(q+returned)*S.ship;                       // gidiş + iade dönüş kargosu
- r.ads=+S.ads; r.adcons=+S.adcons; r.acc=+S.acc; r.other=+S.other;
- r.exp=r.cost+r.pack+r.comm+r.fee+r.ship+r.ads+r.adcons+r.acc+r.other;
- r.vat=Math.max(0,(r.rev-r.exp)/6);                // (satış − giderler) içindeki %20 KDV farkı
- r.ebt=r.rev-r.exp-r.vat;
- r.tax=Math.max(0,r.ebt*0.25);
- r.np=r.ebt-r.tax;
- r.stopaj=r.rev/1.2*0.01;
- r.sold=sold;r.returned=returned;r.q=q;
+ r.fee=r.sold*S.fee;
+ r.ship=r.sold*S.ship;
+ // iade: çanta, ambalaj, gidiş ve dönüş kargosu, hizmet bedeli zarar
+ r.retloss=r.returned*(+S.cost + +S.pack + 2*S.ship + +S.fee);
+ r.ads=S.adday*30; r.adcons=+S.adcons; r.acc=+S.acc; r.other=+S.other;
+ r.exp=r.cost+r.pack+r.comm+r.fee+r.ship+r.retloss+r.ads+r.adcons+r.acc+r.other;
+ const prod=q*S.cost;                              // üreticiye ödenen (satılan + iade gelen)
+ r.unbilled=prod*(1-f);
+ const billed=r.exp-r.unbilled;                    // faturalı giderler (içinde %20 KDV var)
+ r.vat=Math.max(0,r.rev/6-billed/6);
+ r.tax=Math.max(0,(r.rev/1.2-billed/1.2)*0.25);    // faturasız üretim gider yazılamaz
+ r.np=r.rev-r.exp-r.vat-r.tax;
  return r}
 
 const ROWS=[
  ["grp","Gelir"],
- ["Satış adedi",["qty","adet / ay",1],'Bir ayda gönderilen sipariş. İadeler düşünce elde <b data-o="sold1"></b> satış kalır.',"sold","adet"],
- ["Satış fiyatı",["price","TL",100],"Trendyol'da müşterinin ödediği fiyat. Ciro = elde kalan satış × fiyat.","rev"],
+ ["Aylık satış adedi",["qty","adet / ay",1],'Bütün modellerin toplamı, bir ayda gönderilen sipariş. İadeler düşünce elde <b data-o="sold"></b> satış kalır.',"sold","adet"],
+ ["Ortalama satış fiyatı",["price","TL",100],"Bütün modellerin ortalaması; Trendyol'da müşterinin ödediği fiyat. Ciro = elde kalan satış × fiyat. Kampanyada da en az bu fiyat.","rev"],
  ["grp","Giderler"],
- ["Üretim (malzeme + işçilik)",["cost","TL / çanta",10],"İsa'ya bir çanta için ödenen toplam (kumaş, fermuar, metal, fire, dikim). İade gelen çanta stoğa döner ve tekrar satılır, bu yüzden yalnız elde kalan satış kadar sayılır.","cost","-"],
- ["Ambalaj",["pack","TL / çanta",5],"Kutu, toz torbası, kart, kargo poşeti. İade gelen paketinki yeniden kullanılamaz, her gönderide sayılır.","pack","-"],
- ["Trendyol komisyonu",["comm","% satış fiyatının",0.01],"Trendyol'un her satıştan aldığı yüzde payı. İade edilen satışın komisyonu geri verilir.","comm","-"],
- ["Trendyol hizmet bedeli",["fee","TL / sipariş",0.01],"Komisyondan ayrı, her siparişte alınan sabit ücret. İkisi ayrı ayrı kesilir.","fee","-"],
- ["Kargo",["ship","TL / paket",1],"Trendyol'un anlaşmalı kargo ücreti. Gönderdiğin her paketi ve iade gelen paketin dönüşünü sen ödersin.","ship","-"],
- ["İade",["ret","% sipariş",1],'Siparişlerin bu kadarı geri gelir (<b data-o="ret1"></b> paket). Parası müşteriye döner, dönüş kargosu sana kalır. Etkisi ciro, üretim, komisyon ve kargo satırlarında hesaplandı.',"returned","adet"],
- ["Reklam bütçesi",["ads","TL / ay",500],"Trendyol, Instagram ve Meta reklamlarına aylık harcama.","ads","-"],
- ["Reklam danışmanlığı",["adcons","TL / ay",500],"Reklamları yöneten ajans ya da danışmana aylık ücret.","adcons","-"],
+ ["Üretim (malzeme + işçilik)",["cost","TL / çanta",10],"Üreticiye bir çanta için ödenen toplam (kumaş, fermuar, metal, fire, dikim). Burada yalnız satılan çantalar; iade gelenler aşağıda zarar olarak.","cost","-"],
+ ["Ambalaj",["pack","TL / çanta",5],"Kutu, toz torbası, kart, kargo poşeti.","pack","-"],
+ ["Trendyol komisyonu",["comm","% satış fiyatının",0.1],"Trendyol'un her satıştan aldığı yüzde payı. Kaynaklar çanta için %21,36 ile %22,5 arası veriyor; en yükseği yazıldı. İade edilen satışın komisyonu geri verilir.","comm","-"],
+ ["Trendyol hizmet bedeli",["fee","TL / sipariş",0.01],"Komisyondan ayrı, her siparişte alınan sabit ücret (10,99 TL + KDV). İkisi ayrı ayrı kesilir.","fee","-"],
+ ["Kargo",["ship","TL / paket",1],"En pahalı anlaşmalı kargo (Yurtiçi) ve hediye kutusu + koliyle ortalama 16 desi: 292,69 TL + KDV. Trendyol Express ile aynı paket yaklaşık 257 TL.","ship","-"],
+ ["İade zararı",["ret","% sipariş",1],'Siparişlerin bu kadarı geri gelir (<b data-o="ret"></b> paket). Her biri zarar sayıldı: çantanın üretimi, ambalajı, gidiş ve dönüş kargosu, hizmet bedeli. Komisyonu geri verilir.',"retloss","-"],
+ ["Reklam bütçesi",["adday","TL / gün",100],"Trendyol, Instagram ve Meta reklamlarına günlük harcama; aylık tutar = günlük × 30.","ads","-"],
+ ["Reklam danışmanlığı",["adcons","TL / ay",500],"Reklamları yöneten firmanın sabit aylık ücreti.","adcons","-"],
  ["Mali müşavir",["acc","TL / ay",500],"Muhasebe, e-fatura ve beyannameler için aylık ücret.","acc","-"],
  ["Diğer sabit giderler",["other","TL / ay",500],"Yazılım, telefon, numune, fotoğraf gibi aylık diğer harcamalar.","other","-"],
  ["Giderler toplamı",null,"","exp","-","res"],
  ["grp","Vergiler"],
- ["KDV (devlete ödenen)",null,"Müşterinin ödediği fiyatın %20'si devletindir. Senin ödediğin faturalardaki (üretim, komisyon, kargo, reklam…) KDV bundan düşülür; kalanı her ay devlete ödersin. İsa faturasız çalışırsa üretimdeki KDV düşülemez.","vat","-"],
+ ["Üreticinin fatura oranı",["inv","% üretimin",10],'Üreticinin ödediğin paranın yüzde kaçına fatura kestiği. %100 = hepsine, %0 = hiç. Faturasız kısım ayda <b data-o="unb"></b>: KDV\'si düşülemez ve kârdan gider yazılamaz, bu yüzden aşağıdaki iki vergi artar.',null,"none"],
+ ["KDV (devlete ödenen)",null,"Müşterinin ödediği fiyatın %20'si devletindir. Faturalı giderlerin (üretim, komisyon, kargo, reklam…) içindeki KDV bundan düşülür; kalanı her ay devlete ödersin.","vat","-"],
  ["Kurumlar vergisi",null,"Şirketin kârının %25'i devlete ödenir. Trendyol her satışta fiyatın yaklaşık %1'ini (stopaj) bunun peşinatı olarak keser; ayrıca ödenmez, bu tutarın içindedir.","tax","-"],
- ["Net kâr",null,"Bütün giderler ve vergiler düştükten sonra şirkette kalan para.","np","+","res big"],
+ ["Net kâr",null,"Bütün giderler ve vergiler düştükten sonra şirkette kalan para. İlk yıl kâr şirketten çekilmeyeceği için ayrıca vergi çıkmaz.","np","+","res big"],
 ];
 function build(){
  let h=`<thead><tr><th>Kalem</th><th>Senin girdiğin</th><th>Ne demek</th><th class="n">Aylık</th><th class="n">Yıllık</th><th class="n">Çanta başına</th></tr></thead><tbody>`;
@@ -97,24 +94,20 @@ function build(){
  document.getElementById("t").innerHTML=h+"</tbody>";
 }
 function update(){
- const r=calc(),n=v=>Math.round(v).toLocaleString("tr-TR");
+ const r=calc();
  for(const [name,inpt,why,key,sign,cls] of ROWS){
-  if(name==="grp")continue;
+  if(name==="grp"||sign==="none")continue;
   const v=sign==="-"?-r[key]:r[key],m=document.querySelector(`[data-m="${key}"]`),y=document.querySelector(`[data-y="${key}"]`),p=document.querySelector(`[data-p="${key}"]`);
   if(sign==="adet"){m.textContent=n(r[key])+" adet";y.textContent=n(r[key]*12)+" adet";p.textContent="";continue}
   m.textContent=tl(v);y.textContent=tl(v*12);p.textContent=r.sold>0?tl(v/r.sold):"–";
   if(cls){m.className=y.className=p.className="n "+(v<0?"neg":"pos")}}
- document.querySelector('[data-o="sold1"]').textContent=n(r.sold);
- document.querySelector('[data-o="ret1"]').textContent=n(r.returned);
+ document.querySelector('[data-o="sold"]').textContent=n(r.sold);
+ document.querySelector('[data-o="ret"]').textContent=n(r.returned);
+ document.querySelector('[data-o="unb"]').textContent=tl(r.unbilled);
 }
-function render(){build();update()}
-
-const sel=document.getElementById("preset");
-sel.innerHTML=PRESETS.map(p=>`<option>${p[0]}</option>`).join("");sel.value=S.preset;
-sel.onchange=()=>{const p=PRESETS.find(x=>x[0]===sel.value);Object.assign(S,{preset:p[0],price:p[1],cost:p[2],pack:p[3],ship:p[4]});save();render()};
-document.getElementById("reset").onclick=()=>{S={...DEF};sel.value=S.preset;save();render()};
+document.getElementById("reset").onclick=()=>{S={...DEF};save();build();update()};
 document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;S[k]=e.target.value===""?0:parseFloat(e.target.value);save();update()});
-render();
+build();update();
 </script>
 </body>
 </html>
