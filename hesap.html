@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spacehugo · Satış projeksiyonu hesaplayıcı</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+input[type=number]{width:84px;font:inherit;font-size:14px;padding:4px 6px;border:1px solid var(--sand);background:#fffdf9;text-align:right;font-variant-numeric:tabular-nums}
+input.w{width:96px}
+input[type=number]:focus{outline:2px solid var(--sage);outline-offset:0;border-color:var(--sage)}
+select{font:inherit;font-size:14px;padding:4px 6px;border:1px solid var(--sand);background:#fffdf9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px 24px;background:var(--paper);border:1px solid var(--stone);padding:16px 18px;margin:12px 0}
+.grid label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.grid label small{display:block;color:var(--muted);font-size:12px}
+td.lbl{white-space:nowrap}
+td small,th small{color:var(--muted);font-weight:400}
+tr.sub td{color:var(--muted);font-size:13px}
+tr.info td{color:var(--muted);font-style:italic}
+.cards .card b.neg{color:var(--neg)}.cards .card b.pos{color:var(--pos)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--sage);background:var(--paper);color:var(--sage);cursor:pointer}
+button:hover{background:var(--sage);color:#fff}
+th.m{text-align:right}
+@media print{.btns,.toc{display:none}}
+</style>
+</head>
+<body>
+<nav class="toc" aria-label="Bölümler"><a href="./">← Tüm raporlar</a><a href="#girdi">Satış girdileri</a><a href="#varsayim">Oranlar</a><a href="#birim">Birim gider tablosu</a><a href="#aylik">Aylık sonuç</a><a href="#proj">12 ay projeksiyon</a><a href="#kaynak">Kaynaklar</a></nav>
+<div class="wrap">
+<h1>Satış projeksiyonu</h1>
+<p class="lead">Fiyatı ve adedi değiştir, bütün giderler kalem kalem yeniden hesaplanır. Trendyol satışı, Mad Kiwi A.Ş. üzerinden varsayılmıştır.</p>
+<p class="meta">Oranlar 13 Aralık 2026 araştırmasından (aşağıda kaynaklar). Ürün maliyetleri numune öncesi tahmindir <span class="tag">varsayım</span>; numune ve İsa'nın yazılı fiyatı gelince kendi rakamını gir. Yaptığın değişiklikler bu tarayıcıda saklanır.</p>
+<div class="btns"><button id="reset" type="button">Varsayılanlara dön</button><button type="button" onclick="window.print()">Yazdır / PDF</button></div>
+
+<h2 id="girdi">1. Satış girdileri</h2>
+<p>Her model için satış fiyatı (Trendyol'daki fiyat, KDV dahil) ve <b>ayda net satılan adet</b> (iadeler düşüldükten sonra elde kalan satış). Maliyet kutuları çanta başına, KDV hariç.</p>
+<div class="btns">Üretim ölçeği:
+<select id="scale"><option value="kucuk">Küçük parti (50–100 adet)</option><option value="seri">Seri (300+ adet)</option></select>
+<button id="loadcost" type="button">Bu ölçeğin maliyetlerini yükle</button></div>
+<div class="tbl"><table id="inputs"></table></div>
+<p class="note">Malzeme, işçilik, ambalaj: 13 Aralık maliyet modelinin orta değeri (premium v2 öncesi malzemelerle). Premium v2'de vegan deri ve altın metal kullanıldığı için gerçek maliyet daha yüksek olabilir. Sirius ve Lyra'nın maliyeti bebek çantası modelinden ölçeklenmiş tahmindir. Desi: paketli kutu (U×G×Y cm) ÷ 3000; Sirius 11, Lyra 13 <span class="tag">varsayım</span>.</p>
+
+<h2 id="varsayim">2. Oranlar ve sabit giderler</h2>
+<div class="grid" id="params"></div>
+<h3>Aylık sabit giderler (KDV hariç)</h3>
+<div class="grid" id="fixed"></div>
+<h3>Başlangıç yatırımı (bir kerelik, KDV hariç)</h3>
+<div class="grid" id="startup"></div>
+
+<h2 id="birim">3. Birim gider tablosu</h2>
+<p>Satılan bir çanta için her kalem. "İade payı", iade edilen siparişlerin gidiş-dönüş kargosu ve hizmet bedelinin satılan çantalara bölünmüş hâlidir.</p>
+<div class="tbl"><table id="unit"></table></div>
+
+<h2 id="aylik">4. Aylık sonuç</h2>
+<div class="cards" id="kpis"></div>
+<div class="tbl"><table id="month"></table></div>
+<p class="note">KDV gider değildir: müşteriden alınıp devlete geçer. Satış KDV'sinden, alışlarda ödenen KDV (komisyon, kargo, reklam, üretici faturası, sabit giderler) düşülür; kalan "ödenecek KDV" olur. Stopaj (%1) Trendyol'un kestiği peşin vergidir; kurumlar vergisinden düşülür, bu yüzden kâra ayrıca gider yazılmadı. Kâr dağıtılırsa kâr payı stopajı ayrıca doğar (oranı mali müşavirine sor).</p>
+
+<h2 id="proj">5. 12 aylık projeksiyon</h2>
+<div class="grid" id="growth"></div>
+<div class="tbl"><table id="proj12"></table></div>
+
+<h2 id="kaynak">Kaynaklar ve açık noktalar</h2>
+<ul class="src">
+<li>Trendyol komisyonu: "Çanta" kategorisi %21,36 KDV dahil (= %17,8 + KDV), bebek ürünleri %16,5 KDV dahil; <a href="https://www.ideasoft.com.tr/trendyol-komisyon-oranlari/">ideasoft, 12.10.2026</a>. "Bebek Bakım Çantası" ve evcil hayvan çantası için kesin oran bulunamadı: satıcı panelinden kontrol et.</li>
+<li>Hizmet bedeli 10,99 TL + KDV (15 Haziran 2026'dan beri), kargo desi tablosu (Trendyol Express, 5 Ekim 2026): <a href="https://www.parasut.com/blog/trendyol-kargo-ucretleri">Paraşüt</a>. 10 desinin üstü tabloda yok; desi başına +11 TL eklendi <span class="tag">varsayım</span>.</li>
+<li>E-ticaret stopajı %1, 1 Ocak 2025'ten beri: <a href="https://webrazzi.com/2024/12/23/e-ticarette-stopaj-orani-yuzde-1-olarak-belirlendi/">Webrazzi</a>. Çantada KDV %20: <a href="https://orgtr.org/alisveris-cantasi-kdv-orani-ggm/">GGM yazısı</a>.</li>
+<li>Kurumlar vergisi %25 (A.Ş.). İade oranı, reklam payı ve sabit giderler kaynak değil, başlangıç varsayımıdır.</li>
+<li>Ayrıntılı not: <a href="./#maliyet">Maliyet bölümü</a>.</li>
+</ul>
+</div>
+<script>
+const MODELS=[
+ // id, ad, fiyat, adet, desi, komisyon(KDV hariç %), maliyet {kucuk:[malzeme,işçilik,ambalaj], seri:[...]}
+ {id:"lunalux",name:"Luna Lux",price:8900,qty:5,desi:8,comm:17.8,c:{kucuk:[834,500,56],seri:[573,320,38]}},
+ {id:"luna",name:"Luna",price:6900,qty:15,desi:8,comm:17.8,c:{kucuk:[590,500,56],seri:[405,320,38]}},
+ {id:"nova",name:"Nova",price:7400,qty:10,desi:8,comm:17.8,c:{kucuk:[607,500,56],seri:[417,320,38]}},
+ {id:"vega",name:"Vega",price:7900,qty:5,desi:6,comm:17.8,c:{kucuk:[543,500,56],seri:[373,320,38]}},
+ {id:"atlas",name:"Atlas",price:6900,qty:8,desi:8,comm:17.8,c:{kucuk:[594,420,56],seri:[408,280,38]}},
+ {id:"orbit",name:"Orbit",price:2900,qty:20,desi:4,comm:17.8,c:{kucuk:[280,180,56],seri:[192,110,38]}},
+ {id:"orbitlux",name:"Orbit Lux",price:3900,qty:10,desi:4,comm:17.8,c:{kucuk:[421,180,56],seri:[289,110,38]}},
+ {id:"sirius",name:"Sirius",price:6400,qty:8,desi:11,comm:17.8,c:{kucuk:[950,700,70],seri:[650,450,48]}},
+ {id:"lyra",name:"Lyra",price:7400,qty:6,desi:13,comm:17.8,c:{kucuk:[1150,750,70],seri:[790,490,48]}},
+];
+const PARAMS=[
+ ["kdv","Satış KDV'si","%",20],
+ ["service","Trendyol hizmet bedeli","TL / sipariş, KDV hariç",10.99],
+ ["ret","İade oranı","% sipariş",8,"varsayım"],
+ ["ads","Reklam","% net ciro",10,"varsayım"],
+ ["waste","Fire (kesim, hatalı ürün)","% malzeme",8,"varsayım"],
+ ["early","Erken ödeme kesintisi","% ciro, kullanmıyorsan 0",0],
+ ["stopaj","E-ticaret stopajı","% net ciro",1],
+ ["kv","Kurumlar vergisi","%",25],
+ ["makerkdv","Üretici faturasında KDV","%, fatura yoksa 0",20],
+];
+const FIXED=[
+ ["acc","Mali müşavir (e-ticaret ek yükü)",2500],
+ ["einv","e-Fatura / e-Arşiv entegratörü",400],
+ ["store","Depo / paketleme yeri",0],
+ ["staff","Paketleme personeli",0],
+ ["content","Fotoğraf, içerik, sosyal medya",0],
+ ["soft","Yazılım, alan adı, diğer abonelik",300],
+ ["other","Diğer",1000],
+];
+const STARTUP=[
+ ["sample","Numune ve kalıp (9 model)",45000],
+ ["photo","Ürün fotoğrafı",0],
+ ["brand","Marka tescili ve vekil",15000],
+ ["stock","İlk stok (ilk ay adetleri × birim maliyet)",null],
+];
+const TEX={2:81.95,3:100.20,4:107.20,5:114.10,6:125.60,8:142.32,10:164.18};
+function ship(d){d=Math.max(2,Math.ceil(d));if(TEX[d])return TEX[d];
+ if(d>10)return TEX[10]+(d-10)*11;const ks=Object.keys(TEX).map(Number);let lo=2,hi=10;
+ for(const k of ks){if(k<=d)lo=k;if(k>=d){hi=k;break}}return TEX[lo]+(TEX[hi]-TEX[lo])*(d-lo)/(hi-lo||1)}
+const KEY="spacehugo-hesap-v1";
+function defaults(){const s={scale:"kucuk",m:{},p:{},f:{},s:{},g:{growth:5,months:12}};
+ MODELS.forEach(m=>{const c=m.c.kucuk;s.m[m.id]={price:m.price,qty:m.qty,desi:m.desi,comm:m.comm,mat:c[0],lab:c[1],pack:c[2]}});
+ PARAMS.forEach(p=>s.p[p[0]]=p[3]);FIXED.forEach(f=>s.f[f[0]]=f[2]);STARTUP.forEach(x=>{if(x[2]!==null)s.s[x[0]]=x[2]});return s}
+let S;try{S=JSON.parse(localStorage.getItem(KEY))||defaults()}catch(e){S=defaults()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const tl=v=>(v<0?"−":"")+Math.abs(Math.round(v)).toLocaleString("tr-TR")+" TL";
+const pc=v=>(v<0?"−%":"%")+Math.abs(Math.round(v*10)/10).toLocaleString("tr-TR");
+const cls=v=>v<0?"neg":"pos";
+const num=(id,val,attrs="")=>`<input type="number" data-k="${id}" value="${val}" ${attrs}>`;
+
+function renderInputs(){
+ let h=`<thead><tr><th>Model</th><th class="n">Satış fiyatı<br><small>TL, KDV dahil</small></th><th class="n">Aylık adet<br><small>net satış</small></th><th class="n">Malzeme<br><small>TL</small></th><th class="n">İşçilik<br><small>TL</small></th><th class="n">Ambalaj<br><small>kutu, toz torbası</small></th><th class="n">Desi</th><th class="n">Komisyon<br><small>% KDV hariç</small></th></tr></thead><tbody>`;
+ MODELS.forEach(m=>{const v=S.m[m.id];h+=`<tr><td>${m.name}</td>
+ <td class="n">${num("m."+m.id+".price",v.price,'step="100" min="0" class="w"')}</td>
+ <td class="n">${num("m."+m.id+".qty",v.qty,'step="1" min="0"')}</td>
+ <td class="n">${num("m."+m.id+".mat",v.mat,'step="10" min="0"')}</td>
+ <td class="n">${num("m."+m.id+".lab",v.lab,'step="10" min="0"')}</td>
+ <td class="n">${num("m."+m.id+".pack",v.pack,'step="5" min="0"')}</td>
+ <td class="n">${num("m."+m.id+".desi",v.desi,'step="1" min="1"')}</td>
+ <td class="n">${num("m."+m.id+".comm",v.comm,'step="0.1" min="0"')}</td></tr>`});
+ document.getElementById("inputs").innerHTML=h+"</tbody>";
+ const grid=(el,rows,grp,unitTxt)=>document.getElementById(el).innerHTML=rows.map(r=>`<label><span>${r[1]}<small>${unitTxt(r)}</small></span>${num(grp+"."+r[0],S[grp][r[0]],'step="any" min="0" class="w"')}</label>`).join("");
+ grid("params",PARAMS,"p",r=>r[2]+(r[4]?" · "+r[4]:""));
+ grid("fixed",FIXED,"f",()=>"TL / ay · varsayım");
+ grid("startup",STARTUP.filter(r=>r[2]!==null),"s",()=>"TL · varsayım");
+ document.getElementById("startup").insertAdjacentHTML("beforeend",`<label><span>İlk stok<small>ilk ay adetleri × birim maliyet, otomatik</small></span><b id="stockv"></b></label>`);
+ document.getElementById("growth").innerHTML=`<label><span>Aylık adet büyümesi<small>% her ay, tüm modeller</small></span>${num("g.growth",S.g.growth,'step="any" class="w"')}</label>`;
+ document.getElementById("scale").value=S.scale;
+}
+
+function calc(){
+ const P=S.p,k=P.kdv/100,r=Math.min(P.ret/100,.95),R=r/(1-r),out={rows:[],tot:{}};
+ const T={qty:0,gross:0,vat:0,net:0,mat:0,waste:0,lab:0,pack:0,cogs:0,comm:0,serv:0,ship:0,ret:0,ads:0,early:0,contrib:0,stopaj:0,inVat:0,payout:0};
+ MODELS.forEach(m=>{const v=S.m[m.id],q=+v.qty||0,p=+v.price||0;
+  const u={};u.gross=p;u.vat=p-p/(1+k);u.net=p/(1+k);
+  u.mat=+v.mat;u.waste=u.mat*P.waste/100;u.lab=+v.lab;u.pack=+v.pack;u.cogs=u.mat+u.waste+u.lab+u.pack;
+  u.comm=p*v.comm/100;u.serv=+P.service;u.shipc=ship(+v.desi);u.ship=u.shipc;
+  u.ret=R*(2*u.shipc+u.serv);u.ads=u.net*P.ads/100;u.early=p*P.early/100;
+  u.var=u.cogs+u.comm+u.serv+u.ship+u.ret+u.ads+u.early;u.contrib=u.net-u.var;
+  u.stopaj=u.net*P.stopaj/100;
+  u.inVat=(u.mat+u.lab+u.pack)*P.makerkdv/100+(u.comm+u.serv+u.ship+u.ret+u.ads+u.early)*.20;
+  // what Trendyol pays out per sold unit: price − (commission, service, cargo incl. KDV) − stopaj − early
+  u.payout=p-(u.comm+u.serv+u.ship+u.ret)*1.2-u.stopaj-u.early;
+  out.rows.push({m,u,q});
+  for(const key of ["gross","vat","net","mat","waste","lab","pack","cogs","comm","serv","ship","ret","ads","early","contrib","stopaj","inVat","payout"])T[key]+=u[key]*q;
+  T.qty+=q});
+ const fixed=Object.values(S.f).reduce((a,b)=>a+(+b||0),0);
+ T.fixed=fixed;T.fixedVat=fixed*.20;T.ebt=T.contrib-fixed;T.tax=Math.max(0,T.ebt*P.kv/100);T.np=T.ebt-T.tax;
+ T.vatDue=T.vat-T.inVat-T.fixedVat;T.taxCash=Math.max(T.tax,T.stopaj);
+ T.avgContrib=T.qty?T.contrib/T.qty:0;T.be=T.avgContrib>0?Math.ceil(fixed/T.avgContrib):null;
+ T.stock=out.rows.reduce((a,x)=>a+x.q*(x.u.cogs),0);
+ out.tot=T;return out}
+
+function renderOut(){
+ const {rows,tot:T}=calc();
+ const L=[ // key, label, sign, note
+  ["grp","Satış"],
+  ["gross","Satış fiyatı (KDV dahil)",1],
+  ["vat","− Satış KDV'si (devlete geçer)",-1,"sub"],
+  ["net","= Net satış (KDV hariç)",1,"tot"],
+  ["grp","Ürün maliyeti"],
+  ["mat","Malzeme",-1],["waste","Fire",-1],["lab","İşçilik (kesim, dikim, kalite)",-1],["pack","Ambalaj (kutu, toz torbası, poşet)",-1],
+  ["cogs","= Ürün maliyeti toplamı",-1,"tot"],
+  ["grp","Trendyol ve satış giderleri"],
+  ["comm","Trendyol komisyonu (KDV hariç)",-1],["serv","Hizmet bedeli",-1],["ship","Kargo (gidiş)",-1],
+  ["ret","İade payı (gidiş-dönüş kargo, hizmet bedeli)",-1],["ads","Reklam",-1],["early","Erken ödeme kesintisi",-1],
+  ["contrib","= Katkı payı (çanta başına kalan)",1,"tot"],
+  ["grp","Bilgi (gider değil)"],
+  ["stopaj","Stopaj, Trendyol'un peşin kestiği vergi",0,"info"],
+  ["payout","Trendyol'un hesabına yatırdığı",0,"info"],
+ ];
+ let h=`<thead><tr><th>Kalem <small>(çanta başına, TL)</small></th>${rows.map(x=>`<th class="m">${x.m.name}</th>`).join("")}<th class="m">Aylık toplam</th></tr></thead><tbody>`;
+ for(const [k,l,s,c] of L){
+  if(k==="grp"){h+=`<tr class="grp"><td colspan="${rows.length+2}">${l}</td></tr>`;continue}
+  h+=`<tr class="${c||""}"><td class="lbl">${l}</td>${rows.map(x=>`<td class="n ${k==="contrib"?cls(x.u[k]):""}">${tl(x.u[k]*(s<0?-1:1))}</td>`).join("")}<td class="n ${k==="contrib"?cls(T[k]):""}">${tl(T[k]*(s<0?-1:1))}</td></tr>`}
+ h+=`<tr class="sub"><td>Katkı payı / net satış</td>${rows.map(x=>`<td class="n">${x.u.net?pc(x.u.contrib/x.u.net*100):"–"}</td>`).join("")}<td class="n">${T.net?pc(T.contrib/T.net*100):"–"}</td></tr>`;
+ h+=`<tr class="sub"><td>Başa baş fiyat (katkı = 0, KDV dahil)</td>${rows.map(x=>`<td class="n">${tl(breakeven(x))}</td>`).join("")}<td></td></tr>`;
+ document.getElementById("unit").innerHTML=h+"</tbody>";
+
+ const M=[
+  ["Brüt ciro (KDV dahil)",T.gross],["Satış KDV'si",-T.vat,"sub"],["Net ciro",T.net,"tot"],
+  ["Ürün maliyeti",-T.cogs],["Trendyol komisyonu",-T.comm],["Hizmet bedeli",-T.serv],["Kargo",-T.ship],["İade payı",-T.ret],["Reklam",-T.ads],["Erken ödeme",-T.early],
+  ["Katkı payı",T.contrib,"tot"],
+  ...FIXED.map(f=>[f[1],-(+S.f[f[0]]||0),"sub"]),
+  ["Sabit giderler toplamı",-T.fixed],
+  ["Vergi öncesi kâr",T.ebt,"tot"],
+  [`Kurumlar vergisi (%${S.p.kv}, stopaj bundan düşülür)`,-T.tax],
+  ["Net kâr",T.np,"tot"],
+  ["Ödenecek KDV (satış KDV'si − indirilecek KDV)",T.vatDue,"info"],
+  ["Trendyol'un yıl içinde peşin kestiği stopaj",T.stopaj,"info"],
+  ["Trendyol'un hesabına yatırdığı",T.payout,"info"],
+ ];
+ document.getElementById("month").innerHTML=`<thead><tr><th>Bu ay (girdilerdeki adetlerle)</th><th class="n">TL</th><th class="n">Net cironun %'si</th></tr></thead><tbody>`+
+  M.map(([l,v,c])=>`<tr class="${c||""}"><td>${l}</td><td class="n ${c==="tot"?cls(v):""}">${tl(v)}</td><td class="n">${T.net&&c!=="info"?pc(v/T.net*100):""}</td></tr>`).join("")+"</tbody>";
+
+ document.getElementById("kpis").innerHTML=[
+  [T.qty.toLocaleString("tr-TR")+" adet","Aylık net satış"],
+  [tl(T.gross),"Brüt ciro (KDV dahil)"],
+  [tl(T.contrib),"Katkı payı",cls(T.contrib)],
+  [tl(T.np),"Aylık net kâr",cls(T.np)],
+  [T.net?pc(T.np/T.net*100):"–","Net kâr marjı",cls(T.np)],
+  [T.be===null?"katkı negatif":T.be.toLocaleString("tr-TR")+" adet","Başa baş (aylık, mevcut ürün karışımıyla)"],
+ ].map(([b,s,c])=>`<div class="card"><b class="${c||""}">${b}</b><span>${s}</span></div>`).join("");
+ document.getElementById("stockv").textContent=tl(T.stock);
+ renderProj(T);
+}
+
+function breakeven(x){const v=S.m[x.m.id];let lo=0,hi=50000;
+ for(let i=0;i<40;i++){const mid=(lo+hi)/2;const o=JSON.parse(JSON.stringify(v));o.price=mid;
+  if(unitContrib(o)>0)hi=mid;else lo=mid}return Math.ceil(hi/10)*10}
+function unitContrib(v){const P=S.p,k=P.kdv/100,r=Math.min(P.ret/100,.95),R=r/(1-r),p=v.price,net=p/(1+k);
+ const cogs=v.mat*(1+P.waste/100)+ +v.lab+ +v.pack,sh=ship(+v.desi);
+ return net-cogs-p*v.comm/100-P.service-sh-R*(2*sh+ +P.service)-net*P.ads/100-p*P.early/100}
+
+function renderProj(T){
+ const g=(+S.g.growth||0)/100,start=Object.values(S.s).reduce((a,b)=>a+(+b||0),0)+T.stock;
+ let cum=-start,h=`<thead><tr><th>Ay</th><th class="n">Adet</th><th class="n">Brüt ciro</th><th class="n">Katkı payı</th><th class="n">Sabit gider</th><th class="n">Net kâr</th><th class="n">Kümülatif nakit</th></tr></thead><tbody><tr class="sub"><td>Başlangıç</td><td></td><td></td><td></td><td></td><td class="n">${tl(-start)}</td><td class="n neg">${tl(cum)}</td></tr>`;
+ let pay=null,sum={q:0,g:0,c:0,f:0,n:0};
+ for(let i=0;i<12;i++){const f=Math.pow(1+g,i),q=T.qty*f,gr=T.gross*f,c=T.contrib*f,ebt=c-T.fixed,np=ebt-Math.max(0,ebt*S.p.kv/100);
+  cum+=np;if(pay===null&&cum>=0)pay=i+1;sum.q+=q;sum.g+=gr;sum.c+=c;sum.f+=T.fixed;sum.n+=np;
+  h+=`<tr><td>${i+1}. ay</td><td class="n">${Math.round(q).toLocaleString("tr-TR")}</td><td class="n">${tl(gr)}</td><td class="n">${tl(c)}</td><td class="n">${tl(-T.fixed)}</td><td class="n ${cls(np)}">${tl(np)}</td><td class="n ${cls(cum)}">${tl(cum)}</td></tr>`}
+ h+=`<tr class="tot"><td>12 ay</td><td class="n">${Math.round(sum.q).toLocaleString("tr-TR")}</td><td class="n">${tl(sum.g)}</td><td class="n">${tl(sum.c)}</td><td class="n">${tl(-sum.f)}</td><td class="n ${cls(sum.n)}">${tl(sum.n)}</td><td class="n ${cls(cum)}">${tl(cum)}</td></tr>`;
+ document.getElementById("proj12").innerHTML=h+`</tbody><caption style="caption-side:bottom;text-align:left;padding:8px 11px;font-size:13px;color:var(--muted)">Başlangıç yatırımı ${tl(start)} (ilk stok dahil). ${pay?`Yatırım ${pay}. ayda geri dönüyor.`:"12 ayda geri dönmüyor."} Vergi aylık yaklaşık; kurumlar vergisi yıllık hesaplanır.</caption>`;
+}
+
+document.addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;const [g,a,b]=k.split(".");
+ const v=e.target.value===""?0:parseFloat(e.target.value);if(b)S[g][a][b]=v;else S[g][a]=v;save();renderOut()});
+document.getElementById("scale").addEventListener("change",e=>{S.scale=e.target.value;save()});
+document.getElementById("loadcost").onclick=()=>{MODELS.forEach(m=>{const c=m.c[S.scale];Object.assign(S.m[m.id],{mat:c[0],lab:c[1],pack:c[2]})});save();renderInputs();renderOut()};
+document.getElementById("reset").onclick=()=>{S=defaults();save();renderInputs();renderOut()};
+renderInputs();renderOut();
+</script>
+</body>
+</html>
