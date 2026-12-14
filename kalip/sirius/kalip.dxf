@@ -445,7 +445,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461390.023136574
+2461390.0325
   9
 $TDUCREATE
  40
@@ -453,7 +453,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461390.023136574
+2461390.0325
   9
 $TDUUPDATE
  40
@@ -505,7 +505,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-1A8
+1A4
   9
 $SURFTAB1
  70
@@ -885,11 +885,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{CB58D4C5-47CA-4B50-B2C9-1AB7E69FC0CB}
+{C5C05462-6327-4535-9125-018AD4A0126A}
   9
 $VERSIONGUID
   2
-{F04D072A-FB54-417A-8945-756B21D78C63}
+{61AE2E3E-E28C-4E28-96EC-64709828927D}
   9
 $EXTNAMES
 290
@@ -3023,7 +3023,7 @@ ACAD
   0
 APPID
   5
-1A5
+1A1
 330
 3
 100
@@ -3037,7 +3037,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-1A6
+1A2
 330
 3
 100
@@ -4807,7 +4807,7 @@ SIRIUS-S3
   0
 BLOCK_RECORD
   5
-CA
+C6
 330
 9
 100
@@ -4821,7 +4821,7 @@ SIRIUS-S4
   0
 BLOCK_RECORD
   5
-E3
+E0
 330
 9
 100
@@ -4829,13 +4829,13 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-SIRIUS-S8
+SIRIUS-S21
 340
 0
   0
 BLOCK_RECORD
   5
-EF
+EB
 330
 9
 100
@@ -4849,161 +4849,7 @@ SIRIUS-S12
   0
 BLOCK_RECORD
   5
-FA
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S18
-340
-0
-  0
-BLOCK_RECORD
-  5
-105
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S10
-340
-0
-  0
-BLOCK_RECORD
-  5
-10F
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S13
-340
-0
-  0
-BLOCK_RECORD
-  5
-11A
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S16
-340
-0
-  0
-BLOCK_RECORD
-  5
-125
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S14
-340
-0
-  0
-BLOCK_RECORD
-  5
-130
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S1
-340
-0
-  0
-BLOCK_RECORD
-  5
-148
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S2
-340
-0
-  0
-BLOCK_RECORD
-  5
-160
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S5
-340
-0
-  0
-BLOCK_RECORD
-  5
-16B
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S6
-340
-0
-  0
-BLOCK_RECORD
-  5
-176
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S15
-340
-0
-  0
-BLOCK_RECORD
-  5
-181
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-SIRIUS-S9
-340
-0
-  0
-BLOCK_RECORD
-  5
-18C
+F6
 330
 9
 100
@@ -5017,7 +4863,7 @@ SIRIUS-S17
   0
 BLOCK_RECORD
   5
-19A
+101
 330
 9
 100
@@ -5025,7 +4871,161 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-SIRIUS-S7
+SIRIUS-S10
+340
+0
+  0
+BLOCK_RECORD
+  5
+10B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S13
+340
+0
+  0
+BLOCK_RECORD
+  5
+116
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S16
+340
+0
+  0
+BLOCK_RECORD
+  5
+121
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S14
+340
+0
+  0
+BLOCK_RECORD
+  5
+12C
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S1
+340
+0
+  0
+BLOCK_RECORD
+  5
+144
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S2
+340
+0
+  0
+BLOCK_RECORD
+  5
+15C
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S5
+340
+0
+  0
+BLOCK_RECORD
+  5
+167
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S6
+340
+0
+  0
+BLOCK_RECORD
+  5
+172
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S18
+340
+0
+  0
+BLOCK_RECORD
+  5
+180
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S15
+340
+0
+  0
+BLOCK_RECORD
+  5
+18B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S8
+340
+0
+  0
+BLOCK_RECORD
+  5
+196
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+SIRIUS-S19
 340
 0
   0
@@ -6159,21 +6159,21 @@ AcDbPolyline
  70
 1
  10
-0.0
+20.0
  20
-85.0
+70.0
  10
-125.0
+100.0
  20
-85.0
+70.0
  10
-125.0
+100.0
  20
-115.0
+320.0
  10
-0.0
+20.0
  20
-115.0
+320.0
   0
 LWPOLYLINE
   5
@@ -6191,21 +6191,21 @@ AcDbPolyline
  70
 1
  10
+477.0796326794897
+ 20
 0.0
- 20
-275.0
  10
-125.0
+582.0796326794897
  20
-275.0
- 10
-125.0
- 20
-305.0
- 10
 0.0
+ 10
+582.0796326794897
  20
-305.0
+390.0
+ 10
+477.0796326794897
+ 20
+390.0
   0
 LWPOLYLINE
   5
@@ -6223,21 +6223,21 @@ AcDbPolyline
  70
 1
  10
-0.0
+75.0
  20
-22.0
+87.5
  10
-125.0
+105.0
  20
-22.0
+87.5
  10
-125.0
+105.0
  20
-52.0
+112.5
  10
-0.0
+75.0
  20
-52.0
+112.5
   0
 LWPOLYLINE
   5
@@ -6255,21 +6255,21 @@ AcDbPolyline
  70
 1
  10
-0.0
+75.0
  20
-338.0
+277.5
  10
-125.0
+105.0
  20
-338.0
+277.5
  10
-125.0
+105.0
  20
-368.0
+302.5
  10
-0.0
+75.0
  20
-368.0
+302.5
   0
 LWPOLYLINE
   5
@@ -6287,21 +6287,21 @@ AcDbPolyline
  70
 1
  10
-387.0796326794897
+452.0796326794897
  20
-85.0
+87.5
  10
-512.0796326794897
+482.0796326794897
  20
-85.0
+87.5
  10
-512.0796326794897
+482.0796326794897
  20
-115.0
+112.5
  10
-387.0796326794897
+452.0796326794897
  20
-115.0
+112.5
   0
 LWPOLYLINE
   5
@@ -6319,153 +6319,25 @@ AcDbPolyline
  70
 1
  10
-387.0796326794897
+452.0796326794897
  20
-275.0
+277.5
  10
-512.0796326794897
+482.0796326794897
  20
-275.0
+277.5
  10
-512.0796326794897
+482.0796326794897
  20
-305.0
+302.5
  10
-387.0796326794897
+452.0796326794897
  20
-305.0
-  0
-LWPOLYLINE
-  5
-C0
-330
-AA
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-387.0796326794897
- 20
-22.0
- 10
-512.0796326794897
- 20
-22.0
- 10
-512.0796326794897
- 20
-52.0
- 10
-387.0796326794897
- 20
-52.0
-  0
-LWPOLYLINE
-  5
-C1
-330
-AA
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-387.0796326794897
- 20
-338.0
- 10
-512.0796326794897
- 20
-338.0
- 10
-512.0796326794897
- 20
-368.0
- 10
-387.0796326794897
- 20
-368.0
-  0
-LWPOLYLINE
-  5
-C2
-330
-AA
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-55.0
- 20
-85.0
- 10
-120.0
- 20
-85.0
- 10
-120.0
- 20
-305.0
- 10
-55.0
- 20
-305.0
-  0
-LWPOLYLINE
-  5
-C3
-330
-AA
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-51.5
- 20
-173.0
- 10
-73.5
- 20
-173.0
- 10
-73.5
- 20
-218.0
- 10
-51.5
- 20
-218.0
+302.5
   0
 LINE
   5
-C4
+C0
 330
 AA
 100
@@ -6489,7 +6361,7 @@ AcDbLine
   0
 TEXT
   5
-C5
+C1
 330
 AA
 100
@@ -6513,7 +6385,7 @@ AcDbText
   0
 TEXT
   5
-C6
+C2
 330
 AA
 100
@@ -6531,13 +6403,13 @@ AcDbText
  40
 4.0
   1
-MATERIAL: Nubuk görünümlü gövde x1, Astar x1
+MATERIAL: D\U+0131\U+015f kuma\U+015f x1, Astar x1
 100
 AcDbText
   0
 TEXT
   5
-C7
+C3
 330
 AA
 100
@@ -6573,9 +6445,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-CB
+C7
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6599,9 +6471,9 @@ SIRIUS-S4
   0
 LWPOLYLINE
   5
-CD
+C9
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6631,9 +6503,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-CE
-330
 CA
+330
+C6
 100
 AcDbEntity
   8
@@ -6663,9 +6535,9 @@ AcDbPolyline
   0
 LINE
   5
-CF
+CB
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6680,6 +6552,102 @@ AcDbLine
 0.0
  11
 30.0
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+CC
+330
+C6
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+30.0
+ 20
+400.0
+ 30
+0.0
+ 11
+30.0
+ 21
+395.0
+ 31
+0.0
+  0
+LINE
+  5
+CD
+330
+C6
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+61.41592653589793
+ 20
+-10.0
+ 30
+0.0
+ 11
+61.41592653589793
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+CE
+330
+C6
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+61.41592653589793
+ 20
+400.0
+ 30
+0.0
+ 11
+61.41592653589793
+ 21
+395.0
+ 31
+0.0
+  0
+LINE
+  5
+CF
+330
+C6
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+176.41592653589794
+ 20
+-10.0
+ 30
+0.0
+ 11
+176.41592653589794
  21
 -5.0
  31
@@ -6689,7 +6657,7 @@ LINE
   5
 D0
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6697,13 +6665,13 @@ AcDbEntity
 100
 AcDbLine
  10
-30.0
+176.41592653589794
  20
 400.0
  30
 0.0
  11
-30.0
+176.41592653589794
  21
 395.0
  31
@@ -6713,7 +6681,7 @@ LINE
   5
 D1
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6721,13 +6689,13 @@ AcDbEntity
 100
 AcDbLine
  10
-61.41592653589793
+291.41592653589794
  20
 -10.0
  30
 0.0
  11
-61.41592653589793
+291.41592653589794
  21
 -5.0
  31
@@ -6737,7 +6705,7 @@ LINE
   5
 D2
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6745,13 +6713,13 @@ AcDbEntity
 100
 AcDbLine
  10
-61.41592653589793
+291.41592653589794
  20
 400.0
  30
 0.0
  11
-61.41592653589793
+291.41592653589794
  21
 395.0
  31
@@ -6761,7 +6729,7 @@ LINE
   5
 D3
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6769,13 +6737,13 @@ AcDbEntity
 100
 AcDbLine
  10
-176.41592653589794
+322.8318530717959
  20
 -10.0
  30
 0.0
  11
-176.41592653589794
+322.8318530717959
  21
 -5.0
  31
@@ -6785,7 +6753,7 @@ LINE
   5
 D4
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6793,191 +6761,127 @@ AcDbEntity
 100
 AcDbLine
  10
-176.41592653589794
+322.8318530717959
  20
 400.0
  30
 0.0
  11
-176.41592653589794
+322.8318530717959
  21
 395.0
  31
 0.0
   0
-LINE
+POINT
   5
 D5
 330
-CA
+C6
 100
 AcDbEntity
   8
-4
+13
 100
-AcDbLine
+AcDbPoint
  10
-291.41592653589794
+91.41592653589794
  20
--10.0
+30.0
  30
 0.0
- 11
-291.41592653589794
- 21
--5.0
- 31
-0.0
   0
-LINE
+POINT
   5
 D6
 330
-CA
+C6
 100
 AcDbEntity
   8
-4
+13
 100
-AcDbLine
+AcDbPoint
  10
-291.41592653589794
+91.41592653589794
  20
-400.0
+360.0
  30
 0.0
- 11
-291.41592653589794
- 21
-395.0
- 31
-0.0
   0
-LINE
+POINT
   5
 D7
 330
-CA
+C6
 100
 AcDbEntity
   8
-4
+13
 100
-AcDbLine
+AcDbPoint
  10
-322.8318530717959
+261.41592653589794
  20
--10.0
+30.0
  30
 0.0
- 11
-322.8318530717959
- 21
--5.0
- 31
-0.0
   0
-LINE
+POINT
   5
 D8
 330
-CA
+C6
 100
 AcDbEntity
   8
-4
+13
 100
-AcDbLine
+AcDbPoint
  10
-322.8318530717959
+261.41592653589794
  20
-400.0
+360.0
  30
 0.0
- 11
-322.8318530717959
- 21
-395.0
- 31
-0.0
   0
-POINT
+LWPOLYLINE
   5
 D9
 330
-CA
+C6
 100
 AcDbEntity
   8
-13
+8
 100
-AcDbPoint
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-91.41592653589794
- 20
-30.0
- 30
 0.0
-  0
-POINT
-  5
-DA
-330
-CA
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
+ 20
+0.0
  10
-91.41592653589794
+352.8318530717959
  20
-360.0
- 30
 0.0
-  0
-POINT
-  5
-DB
-330
-CA
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
  10
-261.41592653589794
+352.8318530717959
  20
-30.0
- 30
-0.0
-  0
-POINT
-  5
-DC
-330
-CA
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
+390.0
  10
-261.41592653589794
- 20
-360.0
- 30
 0.0
+ 20
+390.0
   0
 LINE
   5
-DD
+DA
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -6999,9 +6903,9 @@ AcDbLine
   0
 TEXT
   5
-DE
+DB
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -7023,9 +6927,9 @@ AcDbText
   0
 TEXT
   5
-DF
+DC
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -7041,15 +6945,15 @@ AcDbText
  40
 4.0
   1
-MATERIAL: Vegan deri x1, Astar x1
+MATERIAL: D\U+0131\U+015f kuma\U+015f x1, Astar x1
 100
 AcDbText
   0
 TEXT
   5
-E0
+DD
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -7071,9 +6975,9 @@ AcDbText
   0
 ENDBLK
   5
-CC
+C8
 330
-CA
+C6
 100
 AcDbEntity
   8
@@ -7083,9 +6987,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-E4
+E1
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7093,7 +6997,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-SIRIUS-S8
+SIRIUS-S21
  70
 0
  10
@@ -7103,15 +7007,15 @@ SIRIUS-S8
  30
 0.0
   3
-SIRIUS-S8
+SIRIUS-S21
   1
 
   0
 LWPOLYLINE
   5
-E6
-330
 E3
+330
+E0
 100
 AcDbEntity
   8
@@ -7127,23 +7031,23 @@ AcDbPolyline
  20
 -9.999999999999943
  10
-446.99999999999994
+362.8318530717959
  20
 -10.0
  10
-447.0
+362.8318530717959
  20
 399.99999999999994
  10
--9.999999999999943
+-10.0
  20
 400.0
   0
 LWPOLYLINE
   5
-E7
+E4
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7159,55 +7063,23 @@ AcDbPolyline
  20
 0.0
  10
-437.0
+352.8318530717959
  20
 0.0
  10
-437.0
+352.8318530717959
  20
 390.0
  10
 0.0
  20
 390.0
-  0
-LWPOLYLINE
-  5
-E8
-330
-E3
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-143.5
- 20
-75.0
- 10
-293.5
- 20
-75.0
- 10
-293.5
- 20
-315.0
- 10
-143.5
- 20
-315.0
   0
 LINE
   5
-E9
+E5
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7215,13 +7087,13 @@ AcDbEntity
 100
 AcDbLine
  10
-218.5
+176.41592653589794
  20
 20.0
  30
 0.0
  11
-218.5
+176.41592653589794
  21
 370.0
  31
@@ -7229,9 +7101,9 @@ AcDbLine
   0
 TEXT
   5
-EA
+E6
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7247,15 +7119,15 @@ AcDbText
  40
 4.0
   1
-PIECE NAME: S8 Üst bant (koyu deri kaplama)
+PIECE NAME: S21 Taban deri kaplamas\U+0131
 100
 AcDbText
   0
 TEXT
   5
-EB
+E7
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7277,9 +7149,9 @@ AcDbText
   0
 TEXT
   5
-EC
+E8
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7301,9 +7173,9 @@ AcDbText
   0
 ENDBLK
   5
-E5
+E2
 330
-E3
+E0
 100
 AcDbEntity
   8
@@ -7313,9 +7185,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-F0
+EC
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7339,9 +7211,9 @@ SIRIUS-S12
   0
 LWPOLYLINE
   5
-F2
+EE
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7483,9 +7355,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F3
-330
 EF
+330
+EB
 100
 AcDbEntity
   8
@@ -7627,9 +7499,9 @@ AcDbPolyline
   0
 LINE
   5
-F4
+F0
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7651,9 +7523,9 @@ AcDbLine
   0
 TEXT
   5
-F5
+F1
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7675,9 +7547,9 @@ AcDbText
   0
 TEXT
   5
-F6
+F2
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7699,9 +7571,9 @@ AcDbText
   0
 TEXT
   5
-F7
+F3
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7723,9 +7595,9 @@ AcDbText
   0
 ENDBLK
   5
-F1
+ED
 330
-EF
+EB
 100
 AcDbEntity
   8
@@ -7735,9 +7607,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-FB
+F7
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7745,7 +7617,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-SIRIUS-S18
+SIRIUS-S17
  70
 0
  10
@@ -7755,15 +7627,15 @@ SIRIUS-S18
  30
 0.0
   3
-SIRIUS-S18
+SIRIUS-S17
   1
 
   0
 LWPOLYLINE
   5
-FD
+F9
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7793,9 +7665,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FE
-330
 FA
+330
+F6
 100
 AcDbEntity
   8
@@ -7825,9 +7697,9 @@ AcDbPolyline
   0
 LINE
   5
-FF
+FB
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7849,9 +7721,9 @@ AcDbLine
   0
 TEXT
   5
-100
+FC
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7867,15 +7739,15 @@ AcDbText
  40
 4.0
   1
-PIECE NAME: S18 Gövde telas\U+0131
+PIECE NAME: S17 Gövde dolgusu
 100
 AcDbText
   0
 TEXT
   5
-101
+FD
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7891,15 +7763,15 @@ AcDbText
  40
 4.0
   1
-MATERIAL: Tela x1
+MATERIAL: PE köpük 5 mm x1
 100
 AcDbText
   0
 TEXT
   5
-102
+FE
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7921,9 +7793,9 @@ AcDbText
   0
 ENDBLK
   5
-FC
+F8
 330
-FA
+F6
 100
 AcDbEntity
   8
@@ -7933,9 +7805,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-106
+102
 330
-105
+101
 100
 AcDbEntity
   8
@@ -7959,9 +7831,9 @@ SIRIUS-S10
   0
 LWPOLYLINE
   5
-108
+104
 330
-105
+101
 100
 AcDbEntity
   8
@@ -8087,9 +7959,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-109
-330
 105
+330
+101
 100
 AcDbEntity
   8
@@ -8215,9 +8087,9 @@ AcDbPolyline
   0
 TEXT
   5
-10A
+106
 330
-105
+101
 100
 AcDbEntity
   8
@@ -8239,9 +8111,9 @@ AcDbText
   0
 TEXT
   5
-10B
+107
 330
-105
+101
 100
 AcDbEntity
   8
@@ -8263,9 +8135,9 @@ AcDbText
   0
 TEXT
   5
-10C
+108
 330
-105
+101
 100
 AcDbEntity
   8
@@ -8287,9 +8159,9 @@ AcDbText
   0
 ENDBLK
   5
-107
+103
 330
-105
+101
 100
 AcDbEntity
   8
@@ -8299,9 +8171,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-110
+10C
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8325,9 +8197,9 @@ SIRIUS-S13
   0
 LWPOLYLINE
   5
-112
+10E
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8437,9 +8309,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-113
-330
 10F
+330
+10B
 100
 AcDbEntity
   8
@@ -8549,9 +8421,9 @@ AcDbPolyline
   0
 LINE
   5
-114
+110
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8573,9 +8445,9 @@ AcDbLine
   0
 TEXT
   5
-115
+111
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8597,9 +8469,9 @@ AcDbText
   0
 TEXT
   5
-116
+112
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8621,9 +8493,9 @@ AcDbText
   0
 TEXT
   5
-117
+113
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8645,9 +8517,9 @@ AcDbText
   0
 ENDBLK
   5
-111
+10D
 330
-10F
+10B
 100
 AcDbEntity
   8
@@ -8657,9 +8529,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-11B
+117
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -8683,9 +8555,9 @@ SIRIUS-S16
   0
 LWPOLYLINE
   5
-11D
+119
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -8795,9 +8667,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-11E
-330
 11A
+330
+116
 100
 AcDbEntity
   8
@@ -8907,9 +8779,9 @@ AcDbPolyline
   0
 LINE
   5
-11F
+11B
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -8931,9 +8803,9 @@ AcDbLine
   0
 TEXT
   5
-120
+11C
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -8955,9 +8827,9 @@ AcDbText
   0
 TEXT
   5
-121
+11D
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -8979,9 +8851,9 @@ AcDbText
   0
 TEXT
   5
-122
+11E
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -9003,9 +8875,9 @@ AcDbText
   0
 ENDBLK
   5
-11C
+118
 330
-11A
+116
 100
 AcDbEntity
   8
@@ -9015,9 +8887,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-126
+122
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9041,9 +8913,9 @@ SIRIUS-S14
   0
 LWPOLYLINE
   5
-128
+124
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9233,9 +9105,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-129
-330
 125
+330
+121
 100
 AcDbEntity
   8
@@ -9425,9 +9297,9 @@ AcDbPolyline
   0
 LINE
   5
-12A
+126
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9449,9 +9321,9 @@ AcDbLine
   0
 TEXT
   5
-12B
+127
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9473,9 +9345,9 @@ AcDbText
   0
 TEXT
   5
-12C
+128
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9497,9 +9369,9 @@ AcDbText
   0
 TEXT
   5
-12D
+129
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9521,9 +9393,9 @@ AcDbText
   0
 ENDBLK
   5
-127
+123
 330
-125
+121
 100
 AcDbEntity
   8
@@ -9533,9 +9405,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-131
+12D
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -9559,9 +9431,9 @@ SIRIUS-S1
   0
 LWPOLYLINE
   5
-133
+12F
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -9879,9 +9751,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-134
-330
 130
+330
+12C
 100
 AcDbEntity
   8
@@ -10199,9 +10071,9 @@ AcDbPolyline
   0
 LINE
   5
-135
+131
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10223,9 +10095,9 @@ AcDbLine
   0
 LINE
   5
-136
+132
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10247,9 +10119,9 @@ AcDbLine
   0
 LINE
   5
-137
+133
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10264,6 +10136,102 @@ AcDbLine
 0.0
  11
 135.0
+ 21
+230.0
+ 31
+0.0
+  0
+LINE
+  5
+134
+330
+12C
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+135.0
+ 20
+-10.0
+ 30
+0.0
+ 11
+135.0
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+135
+330
+12C
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+280.0
+ 20
+175.0
+ 30
+0.0
+ 11
+275.0
+ 21
+175.0
+ 31
+0.0
+  0
+LINE
+  5
+136
+330
+12C
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+220.0
+ 20
+235.0
+ 30
+0.0
+ 11
+220.0
+ 21
+230.0
+ 31
+0.0
+  0
+LINE
+  5
+137
+330
+12C
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+50.0
+ 20
+235.0
+ 30
+0.0
+ 11
+50.0
  21
 230.0
  31
@@ -10273,7 +10241,7 @@ LINE
   5
 138
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10281,15 +10249,15 @@ AcDbEntity
 100
 AcDbLine
  10
-135.0
- 20
 -10.0
+ 20
+175.0
  30
 0.0
  11
-135.0
- 21
 -5.0
+ 21
+175.0
  31
 0.0
   0
@@ -10297,7 +10265,7 @@ LINE
   5
 139
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10305,15 +10273,15 @@ AcDbEntity
 100
 AcDbLine
  10
-280.0
+-10.0
  20
-175.0
+20.0
  30
 0.0
  11
-275.0
+-5.0
  21
-175.0
+20.0
  31
 0.0
   0
@@ -10321,7 +10289,7 @@ LINE
   5
 13A
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10329,15 +10297,15 @@ AcDbEntity
 100
 AcDbLine
  10
-220.0
+20.0
  20
-235.0
+-10.0
  30
 0.0
  11
-220.0
+20.0
  21
-230.0
+-5.0
  31
 0.0
   0
@@ -10345,7 +10313,7 @@ LINE
   5
 13B
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10353,15 +10321,15 @@ AcDbEntity
 100
 AcDbLine
  10
-50.0
+250.0
  20
-235.0
+-10.0
  30
 0.0
  11
-50.0
+250.0
  21
-230.0
+-5.0
  31
 0.0
   0
@@ -10369,103 +10337,7 @@ LINE
   5
 13C
 330
-130
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
--10.0
- 20
-175.0
- 30
-0.0
- 11
--5.0
- 21
-175.0
- 31
-0.0
-  0
-LINE
-  5
-13D
-330
-130
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
--10.0
- 20
-20.0
- 30
-0.0
- 11
--5.0
- 21
-20.0
- 31
-0.0
-  0
-LINE
-  5
-13E
-330
-130
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-20.0
- 20
--10.0
- 30
-0.0
- 11
-20.0
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-13F
-330
-130
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-250.0
- 20
--10.0
- 30
-0.0
- 11
-250.0
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-140
-330
-130
+12C
 100
 AcDbEntity
   8
@@ -10487,9 +10359,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-141
+13D
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10519,9 +10391,9 @@ AcDbPolyline
   0
 LINE
   5
-142
+13E
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10543,9 +10415,9 @@ AcDbLine
   0
 TEXT
   5
-143
+13F
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10567,9 +10439,9 @@ AcDbText
   0
 TEXT
   5
-144
+140
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10585,15 +10457,15 @@ AcDbText
  40
 4.0
   1
-MATERIAL: Nubuk görünümlü gövde x1, Astar x1
+MATERIAL: Vegan deri x1, Astar x1
 100
 AcDbText
   0
 TEXT
   5
-145
+141
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10615,9 +10487,9 @@ AcDbText
   0
 ENDBLK
   5
-132
+12E
 330
-130
+12C
 100
 AcDbEntity
   8
@@ -10627,9 +10499,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-149
+145
 330
-148
+144
 100
 AcDbEntity
   8
@@ -10653,9 +10525,9 @@ SIRIUS-S2
   0
 LWPOLYLINE
   5
-14B
+147
 330
-148
+144
 100
 AcDbEntity
   8
@@ -10973,9 +10845,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14C
-330
 148
+330
+144
 100
 AcDbEntity
   8
@@ -11293,9 +11165,9 @@ AcDbPolyline
   0
 LINE
   5
-14D
+149
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11317,9 +11189,9 @@ AcDbLine
   0
 LINE
   5
-14E
+14A
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11341,9 +11213,9 @@ AcDbLine
   0
 LINE
   5
-14F
+14B
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11358,6 +11230,102 @@ AcDbLine
 0.0
  11
 135.0
+ 21
+230.0
+ 31
+0.0
+  0
+LINE
+  5
+14C
+330
+144
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+135.0
+ 20
+-10.0
+ 30
+0.0
+ 11
+135.0
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+14D
+330
+144
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+280.0
+ 20
+175.0
+ 30
+0.0
+ 11
+275.0
+ 21
+175.0
+ 31
+0.0
+  0
+LINE
+  5
+14E
+330
+144
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+220.0
+ 20
+235.0
+ 30
+0.0
+ 11
+220.0
+ 21
+230.0
+ 31
+0.0
+  0
+LINE
+  5
+14F
+330
+144
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+50.0
+ 20
+235.0
+ 30
+0.0
+ 11
+50.0
  21
 230.0
  31
@@ -11367,7 +11335,7 @@ LINE
   5
 150
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11375,15 +11343,15 @@ AcDbEntity
 100
 AcDbLine
  10
-135.0
- 20
 -10.0
+ 20
+175.0
  30
 0.0
  11
-135.0
- 21
 -5.0
+ 21
+175.0
  31
 0.0
   0
@@ -11391,7 +11359,7 @@ LINE
   5
 151
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11399,15 +11367,15 @@ AcDbEntity
 100
 AcDbLine
  10
-280.0
+-10.0
  20
-175.0
+20.0
  30
 0.0
  11
-275.0
+-5.0
  21
-175.0
+20.0
  31
 0.0
   0
@@ -11415,7 +11383,7 @@ LINE
   5
 152
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11423,15 +11391,15 @@ AcDbEntity
 100
 AcDbLine
  10
-220.0
+20.0
  20
-235.0
+-10.0
  30
 0.0
  11
-220.0
+20.0
  21
-230.0
+-5.0
  31
 0.0
   0
@@ -11439,7 +11407,7 @@ LINE
   5
 153
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11447,15 +11415,15 @@ AcDbEntity
 100
 AcDbLine
  10
-50.0
+250.0
  20
-235.0
+-10.0
  30
 0.0
  11
-50.0
+250.0
  21
-230.0
+-5.0
  31
 0.0
   0
@@ -11463,103 +11431,7 @@ LINE
   5
 154
 330
-148
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
--10.0
- 20
-175.0
- 30
-0.0
- 11
--5.0
- 21
-175.0
- 31
-0.0
-  0
-LINE
-  5
-155
-330
-148
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
--10.0
- 20
-20.0
- 30
-0.0
- 11
--5.0
- 21
-20.0
- 31
-0.0
-  0
-LINE
-  5
-156
-330
-148
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-20.0
- 20
--10.0
- 30
-0.0
- 11
-20.0
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-157
-330
-148
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-250.0
- 20
--10.0
- 30
-0.0
- 11
-250.0
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-158
-330
-148
+144
 100
 AcDbEntity
   8
@@ -11581,9 +11453,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-159
+155
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11613,9 +11485,9 @@ AcDbPolyline
   0
 LINE
   5
-15A
+156
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11637,9 +11509,9 @@ AcDbLine
   0
 TEXT
   5
-15B
+157
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11661,9 +11533,9 @@ AcDbText
   0
 TEXT
   5
-15C
+158
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11679,15 +11551,15 @@ AcDbText
  40
 4.0
   1
-MATERIAL: Nubuk görünümlü gövde x1, Astar x1
+MATERIAL: Vegan deri x1, Astar x1
 100
 AcDbText
   0
 TEXT
   5
-15D
+159
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11709,9 +11581,9 @@ AcDbText
   0
 ENDBLK
   5
-14A
+146
 330
-148
+144
 100
 AcDbEntity
   8
@@ -11721,9 +11593,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-161
+15D
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11747,9 +11619,9 @@ SIRIUS-S5
   0
 LWPOLYLINE
   5
-163
+15F
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11779,9 +11651,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-164
-330
 160
+330
+15C
 100
 AcDbEntity
   8
@@ -11811,9 +11683,9 @@ AcDbPolyline
   0
 LINE
   5
-165
+161
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11835,9 +11707,9 @@ AcDbLine
   0
 TEXT
   5
-166
+162
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11859,9 +11731,9 @@ AcDbText
   0
 TEXT
   5
-167
+163
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11883,9 +11755,9 @@ AcDbText
   0
 TEXT
   5
-168
+164
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11907,9 +11779,9 @@ AcDbText
   0
 ENDBLK
   5
-162
+15E
 330
-160
+15C
 100
 AcDbEntity
   8
@@ -11919,9 +11791,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-16C
+168
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -11945,9 +11817,9 @@ SIRIUS-S6
   0
 LWPOLYLINE
   5
-16E
+16A
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -11977,9 +11849,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-16F
-330
 16B
+330
+167
 100
 AcDbEntity
   8
@@ -12009,9 +11881,9 @@ AcDbPolyline
   0
 LINE
   5
-170
+16C
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -12033,9 +11905,9 @@ AcDbLine
   0
 TEXT
   5
-171
+16D
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -12057,9 +11929,9 @@ AcDbText
   0
 TEXT
   5
-172
+16E
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -12081,9 +11953,9 @@ AcDbText
   0
 TEXT
   5
-173
+16F
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -12105,9 +11977,9 @@ AcDbText
   0
 ENDBLK
   5
-16D
+169
 330
-16B
+167
 100
 AcDbEntity
   8
@@ -12117,9 +11989,279 @@ AcDbBlockEnd
   0
 BLOCK
   5
+173
+330
+172
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+SIRIUS-S18
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+SIRIUS-S18
+  1
+
+  0
+LWPOLYLINE
+  5
+175
+330
+172
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+260.0
+ 20
+-10.0
+ 10
+260.0
+ 20
+170.0
+ 10
+-10.0
+ 20
+170.0
+  0
+LWPOLYLINE
+  5
+176
+330
+172
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+250.0
+ 20
+0.0
+ 10
+250.0
+ 20
+160.0
+ 10
+0.0
+ 20
+160.0
+  0
+LINE
+  5
 177
 330
-176
+172
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+-10.0
+ 20
+80.0
+ 30
+0.0
+ 11
+-5.0
+ 21
+80.0
+ 31
+0.0
+  0
+LINE
+  5
+178
+330
+172
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+260.0
+ 20
+80.0
+ 30
+0.0
+ 11
+255.0
+ 21
+80.0
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+179
+330
+172
+100
+AcDbEntity
+  8
+8
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 10
+0.0
+ 20
+80.0
+ 10
+250.0
+ 20
+80.0
+  0
+LINE
+  5
+17A
+330
+172
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+125.0
+ 20
+20.0
+ 30
+0.0
+ 11
+125.0
+ 21
+140.0
+ 31
+0.0
+  0
+TEXT
+  5
+17B
+330
+172
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+4.0
+  1
+PIECE NAME: S18 Ön cep (fermuarl\U+0131)
+100
+AcDbText
+  0
+TEXT
+  5
+17C
+330
+172
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.0
+ 30
+0.0
+ 40
+4.0
+  1
+MATERIAL: D\U+0131\U+015f kuma\U+015f x1
+100
+AcDbText
+  0
+TEXT
+  5
+17D
+330
+172
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+22.0
+ 30
+0.0
+ 40
+4.0
+  1
+STYLE NAME: Sirius
+100
+AcDbText
+  0
+ENDBLK
+  5
+174
+330
+172
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+181
+330
+180
 100
 AcDbEntity
   8
@@ -12143,9 +12285,9 @@ SIRIUS-S15
   0
 LWPOLYLINE
   5
-179
+183
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12255,9 +12397,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-17A
+184
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12367,9 +12509,9 @@ AcDbPolyline
   0
 LINE
   5
-17B
+185
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12391,9 +12533,9 @@ AcDbLine
   0
 TEXT
   5
-17C
+186
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12415,9 +12557,9 @@ AcDbText
   0
 TEXT
   5
-17D
+187
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12439,9 +12581,9 @@ AcDbText
   0
 TEXT
   5
-17E
+188
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12463,9 +12605,9 @@ AcDbText
   0
 ENDBLK
   5
-178
+182
 330
-176
+180
 100
 AcDbEntity
   8
@@ -12475,9 +12617,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-182
+18C
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -12485,7 +12627,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-SIRIUS-S9
+SIRIUS-S8
  70
 0
  10
@@ -12495,15 +12637,15 @@ SIRIUS-S9
  30
 0.0
   3
-SIRIUS-S9
+SIRIUS-S8
   1
 
   0
 LWPOLYLINE
   5
-184
+18E
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -13029,9 +13171,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-185
+18F
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -13557,9 +13699,9 @@ AcDbPolyline
   0
 LINE
   5
-186
+190
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -13581,9 +13723,9 @@ AcDbLine
   0
 TEXT
   5
-187
+191
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -13599,15 +13741,15 @@ AcDbText
  40
 4.0
   1
-PIECE NAME: S9 Üst file panel (aç\U+0131l\U+0131r)
+PIECE NAME: S8 Üst oval file (aç\U+0131l\U+0131r)
 100
 AcDbText
   0
 TEXT
   5
-188
+192
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -13629,9 +13771,9 @@ AcDbText
   0
 TEXT
   5
-189
+193
 330
-181
+18B
 100
 AcDbEntity
   8
@@ -13652,280 +13794,10 @@ STYLE NAME: Sirius
 AcDbText
   0
 ENDBLK
-  5
-183
-330
-181
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockEnd
-  0
-BLOCK
   5
 18D
 330
-18C
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockBegin
-  2
-SIRIUS-S17
- 70
-0
- 10
-0.0
- 20
-0.0
- 30
-0.0
-  3
-SIRIUS-S17
-  1
-
-  0
-LWPOLYLINE
-  5
-18F
-330
-18C
-100
-AcDbEntity
-  8
-1
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
--10.0
- 20
--10.0
- 10
-230.0
- 20
--10.0
- 10
-230.0
- 20
-140.0
- 10
--10.0
- 20
-140.0
-  0
-LWPOLYLINE
-  5
-190
-330
-18C
-100
-AcDbEntity
-  8
-14
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-0.0
- 20
-0.0
- 10
-220.0
- 20
-0.0
- 10
-220.0
- 20
-130.0
- 10
-0.0
- 20
-130.0
-  0
-LINE
-  5
-191
-330
-18C
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
--10.0
- 20
-65.0
- 30
-0.0
- 11
--5.0
- 21
-65.0
- 31
-0.0
-  0
-LINE
-  5
-192
-330
-18C
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-230.0
- 20
-65.0
- 30
-0.0
- 11
-225.0
- 21
-65.0
- 31
-0.0
-  0
-LWPOLYLINE
-  5
-193
-330
-18C
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-2
- 70
-0
- 10
-0.0
- 20
-65.0
- 10
-220.0
- 20
-65.0
-  0
-LINE
-  5
-194
-330
-18C
-100
-AcDbEntity
-  8
-7
-100
-AcDbLine
- 10
-110.0
- 20
-20.0
- 30
-0.0
- 11
-110.0
- 21
-110.0
- 31
-0.0
-  0
-TEXT
-  5
-195
-330
-18C
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-10.0
- 30
-0.0
- 40
-4.0
-  1
-PIECE NAME: S17 Ön cep (fermuarl\U+0131)
-100
-AcDbText
-  0
-TEXT
-  5
-196
-330
-18C
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-16.0
- 30
-0.0
- 40
-4.0
-  1
-MATERIAL: Astar x1
-100
-AcDbText
-  0
-TEXT
-  5
-197
-330
-18C
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-22.0
- 30
-0.0
- 40
-4.0
-  1
-STYLE NAME: Sirius
-100
-AcDbText
-  0
-ENDBLK
-  5
-18E
-330
-18C
+18B
 100
 AcDbEntity
   8
@@ -13935,9 +13807,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-19B
+197
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -13945,7 +13817,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-SIRIUS-S7
+SIRIUS-S19
  70
 0
  10
@@ -13955,15 +13827,15 @@ SIRIUS-S7
  30
 0.0
   3
-SIRIUS-S7
+SIRIUS-S19
   1
 
   0
 LWPOLYLINE
   5
-19D
+199
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -13977,25 +13849,25 @@ AcDbPolyline
  10
 -10.0
  20
--10.0
+-10.000000000000014
  10
-687.0
+399.99999999999994
  20
 -10.0
  10
-687.0
+400.0
  20
-90.0
+115.00000000000001
  10
--10.0
+-9.999999999999943
  20
-90.0
+115.0
   0
 LWPOLYLINE
   5
-19E
-330
 19A
+330
+196
 100
 AcDbEntity
   8
@@ -14011,23 +13883,23 @@ AcDbPolyline
  20
 0.0
  10
-677.0
+390.0
  20
 0.0
  10
-677.0
+390.0
  20
-80.0
+105.0
  10
 0.0
  20
-80.0
+105.0
   0
 LINE
   5
-19F
+19B
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -14035,23 +13907,23 @@ AcDbEntity
 100
 AcDbLine
  10
-338.5
+195.0
  20
 20.0
  30
 0.0
  11
-338.5
+195.0
  21
-60.0
+85.0
  31
 0.0
   0
 TEXT
   5
-1A0
+19C
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -14067,15 +13939,15 @@ AcDbText
  40
 4.0
   1
-PIECE NAME: S7 Geni\U+015fleme körü\U+011fü (iki uç)
+PIECE NAME: S19 Bavul kolu geçi\U+015fi
 100
 AcDbText
   0
 TEXT
   5
-1A1
+19D
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -14091,15 +13963,15 @@ AcDbText
  40
 4.0
   1
-MATERIAL: Nubuk görünümlü gövde x2, Astar x2
+MATERIAL: D\U+0131\U+015f kuma\U+015f x1
 100
 AcDbText
   0
 TEXT
   5
-1A2
+19E
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -14121,9 +13993,9 @@ AcDbText
   0
 ENDBLK
   5
-19C
+198
 330
-19A
+196
 100
 AcDbEntity
   8
@@ -14179,7 +14051,7 @@ SIRIUS-S24
   0
 INSERT
   5
-C8
+C4
 330
 17
 100
@@ -14199,7 +14071,7 @@ SIRIUS-S3
   0
 INSERT
   5
-E1
+DE
 330
 17
 100
@@ -14219,7 +14091,7 @@ SIRIUS-S4
   0
 INSERT
   5
-ED
+E9
 330
 17
 100
@@ -14229,7 +14101,7 @@ AcDbEntity
 100
 AcDbBlockReference
   2
-SIRIUS-S8
+SIRIUS-S21
  10
 418.8318530717959
  20
@@ -14239,7 +14111,7 @@ SIRIUS-S8
   0
 INSERT
   5
-F8
+F4
 330
 17
 100
@@ -14259,7 +14131,7 @@ SIRIUS-S12
   0
 INSERT
   5
-103
+FF
 330
 17
 100
@@ -14269,7 +14141,7 @@ AcDbEntity
 100
 AcDbBlockReference
   2
-SIRIUS-S18
+SIRIUS-S17
  10
 316.0
  20
@@ -14279,7 +14151,7 @@ SIRIUS-S18
   0
 INSERT
   5
-10D
+109
 330
 17
 100
@@ -14299,7 +14171,7 @@ SIRIUS-S10
   0
 INSERT
   5
-118
+114
 330
 17
 100
@@ -14319,7 +14191,7 @@ SIRIUS-S13
   0
 INSERT
   5
-123
+11F
 330
 17
 100
@@ -14339,7 +14211,7 @@ SIRIUS-S16
   0
 INSERT
   5
-12E
+12A
 330
 17
 100
@@ -14359,7 +14231,7 @@ SIRIUS-S14
   0
 INSERT
   5
-146
+142
 330
 17
 100
@@ -14379,7 +14251,7 @@ SIRIUS-S1
   0
 INSERT
   5
-15E
+15A
 330
 17
 100
@@ -14399,7 +14271,7 @@ SIRIUS-S2
   0
 INSERT
   5
-169
+165
 330
 17
 100
@@ -14419,7 +14291,7 @@ SIRIUS-S5
   0
 INSERT
   5
-174
+170
 330
 17
 100
@@ -14439,7 +14311,27 @@ SIRIUS-S6
   0
 INSERT
   5
-17F
+17E
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+SIRIUS-S18
+ 10
+28.0
+ 20
+-3739.0
+ 30
+0.0
+  0
+INSERT
+  5
+189
 330
 17
 100
@@ -14453,13 +14345,13 @@ SIRIUS-S15
  10
 28.0
  20
--3734.0
+-3932.0
  30
 0.0
   0
 INSERT
   5
-18A
+194
 330
 17
 100
@@ -14469,17 +14361,17 @@ AcDbEntity
 100
 AcDbBlockReference
   2
-SIRIUS-S9
+SIRIUS-S8
  10
 28.0
  20
--3922.0
+-4120.0
  30
 0.0
   0
 INSERT
   5
-198
+19F
 330
 17
 100
@@ -14489,31 +14381,11 @@ AcDbEntity
 100
 AcDbBlockReference
   2
-SIRIUS-S17
+SIRIUS-S19
  10
 306.0
  20
--3902.0
- 30
-0.0
-  0
-INSERT
-  5
-1A3
-330
-17
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockReference
-  2
-SIRIUS-S7
- 10
-28.0
- 20
--4040.0
+-4075.0
  30
 0.0
   0
@@ -15607,7 +15479,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-1A7
+1A3
   0
 DICTIONARYVAR
   5
@@ -15619,7 +15491,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-14T21:33:19.290959+00:00
+1.4.2 @ 2026-12-14T21:46:48.493651+00:00
   0
 VISUALSTYLE
   5
@@ -16323,7 +16195,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-1A7
+1A3
 330
 2D
 100
@@ -16331,7 +16203,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-14T21:33:19.305355+00:00
+1.4.2 @ 2026-12-14T21:46:48.507424+00:00
   0
 ENDSEC
   0

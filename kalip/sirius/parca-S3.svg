@@ -14,26 +14,18 @@
 <polyline points="464.08,2.00 464.08,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polygon points="225.54,327.00 375.54,327.00 375.54,87.00 225.54,87.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="300.54" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst file açıklığı (kesilir)</text>
-<polygon points="12.00,317.00 137.00,317.00 137.00,287.00 12.00,287.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="74.50" y="303.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
-<polygon points="12.00,127.00 137.00,127.00 137.00,97.00 12.00,97.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="74.50" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
-<polygon points="12.00,380.00 137.00,380.00 137.00,350.00 12.00,350.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="74.50" y="366.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
-<polygon points="12.00,64.00 137.00,64.00 137.00,34.00 12.00,34.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="74.50" y="50.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
-<polygon points="399.08,317.00 524.08,317.00 524.08,287.00 399.08,287.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="461.58" y="303.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
-<polygon points="399.08,127.00 524.08,127.00 524.08,97.00 399.08,97.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="461.58" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
-<polygon points="399.08,380.00 524.08,380.00 524.08,350.00 399.08,350.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="461.58" y="366.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
-<polygon points="399.08,64.00 524.08,64.00 524.08,34.00 399.08,34.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="461.58" y="50.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
-<polygon points="67.00,317.00 132.00,317.00 132.00,97.00 67.00,97.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="99.50" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön cep (fermuar üst bandın altında)</text>
-<polygon points="63.50,229.00 85.50,229.00 85.50,184.00 63.50,184.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="74.50" y="207.62" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">marka</text>
+<polygon points="32.00,332.00 112.00,332.00 112.00,82.00 32.00,82.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="72.00" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön cep (fermuarlı)</text>
+<polygon points="489.08,402.00 594.08,402.00 594.08,12.00 489.08,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="541.58" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">bavul kolu geçişi</text>
+<polygon points="87.00,314.50 117.00,314.50 117.00,289.50 87.00,289.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="102.00" y="303.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="87.00,124.50 117.00,124.50 117.00,99.50 87.00,99.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="102.00" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="464.08,314.50 494.08,314.50 494.08,289.50 464.08,289.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="479.08" y="303.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="464.08,124.50 494.08,124.50 494.08,99.50 464.08,99.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="479.08" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
 <text x="300.54" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
 <text x="300.54" y="395.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
 <text x="74.50" y="208.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
@@ -45,8 +37,8 @@
 <polyline points="450.54,229.00 444.90,231.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <text x="300.54" y="194.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S3</text>
 <text x="300.54" y="199.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde (iki uzun yan + üst)</text>
-<text x="300.54" y="205.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Nubuk görünümlü gövde × 1</text>
+<text x="300.54" y="205.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
 <text x="300.54" y="211.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
 <text x="300.54" y="216.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="300.54" y="222.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Açık renk gövde, tek parça: iki uzun yan ve üst; üstüne koyu deri üst bant ve kayışlar dikilir. Kayış, cep ve üst file yerleri işaretli</text>
+<text x="300.54" y="222.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda cep ve sap yerleri işaretli</text>
 </svg>

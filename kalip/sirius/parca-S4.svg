@@ -24,6 +24,8 @@
 <circle cx="273.42" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
 <polyline points="270.42,42.00 276.42,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
 <polyline points="273.42,45.00 273.42,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polygon points="12.00,402.00 364.83,402.00 364.83,12.00 12.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="188.42" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">taban deri kaplaması</text>
 <text x="188.42" y="220.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
 <text x="188.42" y="27.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">4 metal ayak (Ø12)</text>
 <polyline points="82.57,229.00 294.27,229.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
@@ -33,7 +35,7 @@
 <polyline points="294.27,229.00 288.63,231.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <text x="188.42" y="197.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S4</text>
 <text x="188.42" y="202.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (taban + kapı menteşesi)</text>
-<text x="188.42" y="208.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="188.42" y="208.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
 <text x="188.42" y="214.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
 <text x="188.42" y="219.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
 </svg>

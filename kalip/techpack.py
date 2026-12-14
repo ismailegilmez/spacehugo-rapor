@@ -202,13 +202,12 @@ FAMILY = """<div class="box"><b>Aile özellikleri (v2.1, bütün modellerde).</b
 termal (folyolu) biberon bölmesi; biberonlardan ayrı, içi silinebilir emzik cebi; kirli bezler için içi su geçirmez,
 fermuarlı, çıkarılabilir torba; telefon cebinin arkasında manyetik kablosuz powerbank için şarj cebi. Logo ve
 fermuar çekeceği maliyete göre seçilir (bölüm 5'in altındaki seçenek tablosu).</div>"""
-PETBOX = """<div class="box"><b>Spacehugo Pets (v2.4).</b> Walkyone Duovera yapısı: açık renk nubuk görünümlü gövde, koyu deri
-kaplamalar (üst bant, uzun yanlarda sap köklü dikey kayışlar, perçinli uç kayışları, D halka ve tokalar, arka yatay kayış =
-bavul geçişi, koyu taban); <b>yan kapı</b> gövde renginde çerçeveli koyu file, üç kenardan fermuar, aşağı iner; uçlarda ikinci
-fermuar = <b>genişleme körüğü</b>; üst bantta <b>oval file panel</b> fermuarla açılır; üst bandın altında fermuarlı ön cep;
-yuvarlak saplar, bagaj etiketi. Bizden: Spacehugo markası, açık yulaf imza astar, açık altın metal; içte kış yuvası (termal
-iç duvar, battaniye kapağı, iklim pedi), taban levhası, yıkanır yastık, emniyet kordonu, kilitli fermuar çekecekleri.
-Havayolu ölçüleri ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
+PETBOX = """<div class="box"><b>Spacehugo Pets (v2.5).</b> Spacehugo tasarım dili (tek renk gövde, açık altın metal, ton-sür-ton
+dikiş); yalnız kapaklar Walkyone Duovera tipi: <b>yan kapı</b> uç panelin tamamı, gövde malzemesinden çerçeve içinde koyu kare
+gözlü evcil file, üç kenardan fermuar, alt bant menteşe, düz yere iner; öbür uçta aynı çerçeveli file (açılmaz); <b>üstte oval
+file</b> deri biyeli, 3/4 fermuarla açılır. İçte kış yuvası (uzun yanlarda termal iç duvar, battaniye kapağı, iklim pedi
+cebi), çıkarılabilir taban levhası, yıkanır peluş yastık, emniyet kordonu, kilitli fermuar çekecekleri. Havayolu ölçüleri
+ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
 
 def index(results):
     rows = []

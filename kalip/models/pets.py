@@ -1,23 +1,14 @@
 """Spacehugo Pets: two dog carriers (owner's request 2026-12-14; research in research/pets/competitors.md).
 
-v2 (owner, 2026-12-15): the premium doctor-bag form of the Walkyone Duovera reference with its two openings,
-one at the side and one on top, plus the approved climate ideas 1, 3, 4 and 5 (concept images in
-~/dev/spacehugo/photos/pets-kapak):
-  side door   one whole end panel is a mesh door in a leather frame; a zip runs over the top and down both
-              sides to 50 mm above the floor, so the door drops down like a ramp (hinged at the bottom band)
-  top lid     an oval mesh lid on top, zipped round three quarters, hinged on the fourth
-v4 (owner, 2026-12-15, "aynen buradaki gibi"): the exterior now follows the Duovera construction read off its four
-product photos (https://walkyone.com.tr/tr/urun/duovera): a two-tone duffel, light nubuck-look body with dark leather
-overlays (top band, two vertical straps per long side carrying the handles, end straps with studs, D-rings and
-buckles, a horizontal strap on the back side, dark base); a mesh side door framed in the body colour that unzips on
-three sides and drops down; a second zip round each end (read here as a 60 mm expansion gusset); an oval mesh panel
-in the top band that zips open; a zipped pocket along the top of the front panel; rolled handles; a luggage tag.
-Our own: no Walkyone logo (Spacehugo patch), oat signature lining instead of red, light-gold hardware throughout.
-The earlier climate ideas (season cover, awning, gauge, twin leather doors) are removed; only the inner winter
-nest stays (inside, it does not change the look).
-  5 winter nest    a removable quilted thermal wall liner, a teddy blanket flap on the cushion and a climate
-                   pad pocket under the cushion (cooling gel pad in summer, insulating pad in winter)
-The back end panel keeps a mesh window that is never covered, so air always has a way in.
+v2.5 (owner, 2026-12-15): the Spacehugo design language stays (monochrome body, light-gold metal, tone-on-tone
+stitching); ONLY the two openings copy the Walkyone Duovera covers in material and shape
+(https://walkyone.com.tr/tr/urun/duovera):
+  side door  the whole end panel: a ~35 mm frame in the body material round a large panel of dark square-grid pet
+             screen, rounded top corners; a metal zip round three sides, the door drops down flat (hinged at the
+             bottom band); the other end carries the same framed mesh panel, fixed
+  top        an oval panel of the same pet screen, bound in leather, set in the top and zipped round so it opens
+No season cover, awning, gauge or leather doors. Inside stays the winter nest (thermal wall liner on the long sides,
+blanket flap, climate pad pocket).
 
 Built with boxed_body turned round: the two "panels" are the two END panels (door and back end), the gusset
 ring is the long body: its upper part makes both long sides and the top, its lower part the base.
@@ -89,156 +80,174 @@ def _common(p, W, D, H, strips, hardware, pieces, sequence, tether_len, shell):
                     "çevresini biyeleyin, çıtçıtlarını çakın; emniyet kordonunu iç arka uca punterizle dikin.")
 
 
-def _duovera(p, W, H, D, RT, door, back_end, up, info, body, trim, pieces, strips, hardware, sequence, lid_wl):
-    """Duovera construction on our ring: mesh door end, fixed mesh end, expansion gussets, top band with an oval
-    zipped mesh panel, leather overlays (vertical straps, end straps, back strap), front zip pocket."""
-    a = H - RT - HZ                      # straight run of each long side on the gusset (ring)
+def _openings(p, W, H, D, RT, door, back_end, up, info, shell, frame_mat, pieces, strips, hardware, sequence, lid_wl):
+    """Duovera-type covers: framed mesh side door that drops down, the same framed mesh on the other end, an oval
+    zipped mesh panel on top."""
+    a = H - RT - HZ
     lw, ll = lid_wl
-    Lu = info["upper"]
-    top_mid = Lu / 2
-    band_drop = 55                       # the dark top band comes this far down each long side
-    door.box_mark("kapı filesi (kesilip açılır)", FRAME, FRAME + 15, W - 2 * FRAME, H - 2 * FRAME - 15)
-    door.note = (f"YAN KAPI: gövde renginde {FRAME} mm çerçeve, ortası kesilip koyu file takılır. Üç kenardan fermuar "
-                 f"(üstten iki yana {HZ} mm'ye kadar); alt bant menteşe, kapı aşağı iner")
-    back_end.box_mark("uç filesi (kesilip açılır)", FRAME, FRAME + 15, W - 2 * FRAME, H - 2 * FRAME - 15)
-    back_end.note = f"ARKA UÇ: kapı ile aynı görünüm, {FRAME} mm çerçeve + file; açılmaz (sürekli havalandırma)"
+    top_mid = info["upper"] / 2
+    for pnl, txt in ((door, "kapı"), (back_end, "uç")):
+        pnl.box_mark(f"{txt} filesi (kesilip açılır)", FRAME, FRAME + 15, W - 2 * FRAME, H - 2 * FRAME - 15)
+    door.note = (f"YAN KAPI (Duovera tipi): gövde malzemesinden {FRAME} mm çerçeve, ortası kesilip koyu kare gözlü evcil "
+                 f"file takılır, iç kenar ton-sür-ton deri biyeli. Üç kenardan fermuar (üstten iki yana {HZ} mm'ye "
+                 "kadar); alt bant menteşe, kapı düz yere iner")
+    back_end.note = f"ARKA UÇ: kapı ile aynı görünüm ({FRAME} mm çerçeve + file); açılmaz, sürekli havalandırma"
     door_mesh = flat_piece(f"{p}5", "Kapı filesi", W - 2 * FRAME + 30, H - 2 * FRAME + 15, [("petmesh", 1)],
-                           note="Boşluktan 15 mm taşar, içeriden çift dikiş; iç kenar deri biyeli")
+                           note="Boşluktan 15 mm taşar, içeriden çift dikiş")
     end_mesh = flat_piece(f"{p}6", "Arka uç filesi", W - 2 * FRAME + 30, H - 2 * FRAME + 15, [("petmesh", 1)],
                           note="Kapı filesiyle aynı")
-    exp = flat_piece(f"{p}7", "Genişleme körüğü (iki uç)", round(info["zip_seam"] + 2 * HZ), 80, [(body, 2), ("lining", 2)],
-                     note="Her uçta bir tane: uç paneli ile gövde arasına girer; dış fermuar kapalıyken içe katlanır, "
-                          "açılınca uç 60 mm dışarı çıkar (köpek dinlenirken). Uçakta kapalı tutulur")
     up.box_mark("üst file açıklığı (kesilir)", top_mid - lw / 2, (D - ll) / 2, lw, ll)
-    top_w = round(W - 2 * RT + 3.1416 * RT + 2 * band_drop)
-    band = flat_piece(f"{p}8", "Üst bant (koyu deri kaplama)", top_w, D, [(trim, 1)],
-                      note=f"Gövdenin üstünü kaplar, iki uzun yanda {band_drop} mm aşağı iner; alt kenarı ön cep fermuarına ve "
-                           "arka yanda kenar dikişine girer; ortasındaki oval açıklık file ile birlikte kesilir")
-    band.box_mark("oval file açıklığı", (top_w - lw) / 2, (D - ll) / 2, lw, ll)
-    lid = stadium(f"{p}9", "Üst file panel (açılır)", ll, lw, [("petmesh", 1)],
-                  note="Kenarı koyu deri biyeli; 3/4 çevresi fermuar, bir uzun kenarı menteşe; köpek üstten alınır, "
-                       "kapalıyken üstten hava girer")
-    pieces += [door_mesh, end_mesh, exp, band, lid]
-    for x in (a - 30, Lu - a + 30):
-        for y in (D / 2 - 95, D / 2 + 95):
-            up.box_mark("dikey kayış (sap kökü)", x - a + 30, y - 15, a, 30)
-        for y in (22, D - 52):
-            up.box_mark("uç kayışı (perçinli)", x - a + 30, y, a, 30)
+    lid = stadium(f"{p}8", "Üst oval file (açılır)", ll, lw, [("petmesh", 1)],
+                  note="Kenarı ton-sür-ton deri biyeyle sarılır; çevresinin 3/4'ü fermuar, bir uzun kenarı menteşe; "
+                       "köpek üstten alınır ya da başını çıkarır, kapalıyken üstten hava girer")
+    pieces += [door_mesh, end_mesh, lid]
     lid_zip = 0.75 * (2 * (ll - lw) + 3.1416 * lw)
-    strip_len = a + band_drop + 60
-    strips += [dict(name="Dikey kayış (sap kökü)", material=f"Koyu vegan deri, iki kat, kenar boyalı", size=f"30 × {strip_len} mm",
-                    qty=4, note="Her uzun yanda iki; üst banttan tabana iner, iki kenardan çıkılır; üst ucunda sapın "
-                                "geçtiği toka. Duovera'daki siyah dikey şeritler"),
-               dict(name="Uç kayışı (perçinli)", material="Koyu vegan deri, iki kat, kenar boyalı", size=f"30 × {strip_len} mm",
-                    qty=4, note="Her uzun yanın iki ucunda; 4 dekoratif perçin, üstte D halka, altta toka"),
-               dict(name="Arka yatay kayış (bavul geçişi)", material="Koyu vegan deri, iki kat, kenar boyalı",
-                    size=f"30 × {round(D * 0.55)} mm", qty=1,
-                    note="Arka yanda iki dikey kayış arasında, yalnız uçlarından dikilir: bavul kolu altından geçer"),
-               dict(name="Uç çerçeve biyesi", material="Koyu vegan deri biye 20 mm",
-                    size=f"20 × {round(4 * info['zip_seam'] + 4 * (W - 2 * 20)):.0f} mm", qty=1,
-                    note="İki ucun çevresi, kapı ve genişleme fermuarlarının iki yanı"),
-               dict(name="File biyesi", material="Koyu vegan deri biye 20 mm",
-                    size=f"20 × {round(2 * 2 * (W + H) + 2 * (2 * (ll - lw) + 3.1416 * lw)):.0f} mm", qty=1, note="")]
+    strips += [dict(name="File biyesi", material="Vegan deri biye 20 mm, gövde rengi (ton-sür-ton)",
+                    size=f"20 × {round(4 * (W + H) + 2 * (2 * (ll - lw) + 3.1416 * lw) + 80):.0f} mm", qty=1,
+                    note="Kapı ve uç boşlukları, üst oval file")]
     hardware += [dict(name="Kapı fermuarı", spec=f"#8 YKK metal diş, açık altın, {zipper(info['zip_seam']):.0f} mm, 2 sürgü",
                       qty=1, note="Kapı / gövde dikişinde, üç kenar"),
-                 dict(name="Genişleme fermuarı", spec=f"#8 YKK metal diş, açık altın, {zipper(info['zip_seam'] + 2 * HZ):.0f} mm, 1 sürgü",
-                      qty=2, note="Her uçta dış fermuar (Duovera'daki ikinci fermuar çizgisi)"),
                  dict(name="Üst file fermuarı", spec=f"#5 YKK metal diş, açık altın, {zipper(lid_zip):.0f} mm, 2 sürgü", qty=1,
-                      note="Oval file panelin 3/4 çevresi"),
-                 dict(name="Sap tokası", spec="25 mm, çinko alaşım, açık altın (mat)", qty=4, note="Dikey kayışların üst ucunda"),
-                 dict(name="Uç kayışı tokası", spec="25 mm, çinko alaşım, açık altın (mat)", qty=4, note=""),
-                 dict(name="Dekoratif perçin", spec="Ø7 mm kubbe perçin, açık altın (mat)", qty=16, note="Her uç kayışında 4"),
-                 dict(name="D halka", spec="25 mm, açık altın (mat)", qty=4, note="Uç kayışlarında; ikisi omuz askısı için"),
-                 dict(name="Fırdöndü kanca", spec="25 mm, açık altın (mat)", qty=2, note="Omuz askısı")]
+                      note="Oval filenin 3/4 çevresi")]
     sequence[:0] = ["Uçlar: kapı ve arka uç panelin ortasını kesin, fileleri içeriden çift dikin, boşlukları deri biyeyle sarın.",
-                    "Üst bant: oval açıklığı kesin, file paneli biyeleyip 3/4 fermuarla takın, bandı gövdenin üstüne yerleştirip "
-                    "kenarlarından çıkın.",
-                    "Kaplamalar: dikey kayışları, uç kayışlarını (perçin, D halka, toka) ve arka yatay kayışı işaretlere "
-                    "çift dikişle dikin; sapları tokalardan geçirin.",
-                    "Genişleme körükleri: körüğü uç panel ile gövde arasına, iç ve dış fermuarlarla birlikte dikin."]
+                    "Üst file: gövdedeki oval açıklığı kesip kenarını biyeyle temizleyin; fileyi biyeleyip 3/4 fermuarla "
+                    "takın, kalan kenarı menteşe dikişiyle dikin."]
     return a
 
 
-def _body(p, W, H, D, RT, RB, s, end_cuts, ring_cuts):
-    pieces, info = boxed_body(p, W, H, D, RT, RB, HZ, "edge", end_cuts, end_cuts, ring_cuts, s,
+def _body(p, W, H, D, RT, RB, shell, frame_mat, s, door_cuts, ring_cuts):
+    pieces, info = boxed_body(p, W, H, D, RT, RB, HZ, "edge", door_cuts, [(frame_mat, 1), ("lining", 1)], ring_cuts, s,
                               front_name="Yan kapı (uç panel)", back_name="Arka uç panel")
     pieces[2].name = "Gövde (iki uzun yan + üst)"
-    pieces[2].note = ("Açık renk gövde, tek parça: iki uzun yan ve üst; üstüne koyu deri üst bant ve kayışlar dikilir. "
-                      "Kayış, cep ve üst file yerleri işaretli")
+    pieces[2].note = ("Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda "
+                      "cep ve sap yerleri işaretli")
     pieces[3].name = "Alt körük (taban + kapı menteşesi)"
     return pieces, info
-
-
-def _model(p, W, H, D, RT, RB, lid, body, trim, tether, pocket_w):
-    s = Seams()
-    pieces, info = _body(p, W, H, D, RT, RB, s, [(body, 1), ("lining", 1)], [(body, 1), ("lining", 1)])
-    door, back_end, up, lo = pieces
-    pieces[3].cuts = [(trim, 1), ("lining", 1)]
-    strips, hardware = [], []
-    sequence = ["Kesim: gövde ve uçlar açık renk dış yüz + astar; alt körük koyu deri + astar; gövdeye tela.",
-                "Ön cep: fermuarı üst bandın alt kenarına, cep torbasını içe dikin.",
-                "Halka: gövde ile alt körüğü birleştirin; kapı fermuarını gövdenin kapı kenarına dikin.",
-                "Uç panelleri takın, iç dikiş paylarını astar renginde biyeyle kapatın.",
-                "Kontrol: ölçüler, kapının aşağı inmesi, fermuar akışı, genişleme körüklerinin açılıp kapanması, sap ve "
-                "kayış punterizleri, perçinlerin sağlamlığı."]
-    a = _duovera(p, W, H, D, RT, door, back_end, up, info, body, trim, pieces, strips, hardware, sequence, lid)
-    up.box_mark("ön cep (fermuar üst bandın altında)", 55, (D - pocket_w) / 2, a - 60, pocket_w)
-    up.box_mark("marka", a / 2 - 11, D / 2 - 22, 22, 45)
-    pocket = self_lined_pocket(f"{p}17", "Ön cep (fermuarlı)", pocket_w, a - 60, [("lining", 1)], zip_bag=True,
-                               note="Gövdenin içine asılı torba; fermuar ön yanın üstünde, üst bandın alt kenarında")
-    tela = foam(f"{p}18", "Gövde telası", up, [("tela", 1)], note="Gövde dik dursun; üst file açıklığı teladan da kesilir")
-    pieces += [pocket, tela]
-    strips += [dict(name="Sap", material="Koyu vegan deri 50 mm, içine Ø10 mm PE kordon (yuvarlak sap)", size="50 × 460 mm",
-                    qty=2, note="Uçları dikey kayışların tokalarından geçip kendi üstüne perçinlenir"),
-               dict(name="Omuz askısı", material="Koyu vegan deri, iki kat, kenar boyalı, bitmiş 25 mm", size="25 × 1300 mm",
-                    qty=1, note="Çıkarılabilir, ayarlanabilir"),
-               dict(name="Bagaj etiketi", material="Koyu vegan deri, iki kat, kenar boyalı", size="60 × 100 mm", qty=1,
-                    note="Ön sağ uç kayışının D halkasından sarkar; içine köpeğin adı ve telefon kartı girer")]
-    hardware += [dict(name="Ön cep fermuarı", spec=f"#5 YKK metal diş, açık altın, {pocket_w:.0f} mm", qty=1, note=""),
-                 dict(name="Marka", spec="Ön yanın ortasında logo (seçenek L1/L2/L3)", qty=1, note="")]
-    return s, pieces, info, lo, back_end, strips, hardware, sequence
 
 
 def sirius():
     W, H, D = 270, 225, 390          # width (end panel), height, length of the carrier
     RT, RB = 50, 20
-    s, pieces, info, lo, back_end, strips, hardware, sequence = _model("S", W, H, D, RT, RB, (150, 240), "nubuck", "pu", 260, 220)
-    hardware.append(dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe; max. köpek ağırlığı 6 kg yazılı", qty=1, note=""))
-    pom = [("Uzunluk (genişleme kapalı)", D, 5), ("Genişlik (uç panel)", W, 5), ("Yükseklik (taban → üst, saplar hariç)", H, 5),
-           ("THY kabin sınırı (U × G × Y)", "400 × 300 × 230", "—"), ("Uzunluk (iki uç genişlemiş)", D + 120, 10),
-           ("Kapı fermuarı (dikiş boyu)", round(info["zip_seam"]), 10), ("Üst file (uzunluk × genişlik)", "240 × 150", 3),
-           ("Emniyet kordonu (kanca dahil)", 260, 10), ("En fazla köpek ağırlığı", "6 kg", "—")]
+    s = Seams()
+    pieces, info = _body("S", W, H, D, RT, RB, "shell", "pu", s,
+                         [("pu", 1), ("lining", 1)], [("shell", 1), ("lining", 1)])
+    door, back_end, up, lo = pieces
+    pieces[3].cuts = [("shell", 1), ("lining", 1)]
+    strips, hardware, sequence = [], [], [
+        "Kesim: gövde ve alt körük dış kumaş + astar + dolgu; kapı ve arka uç panel vegan deri + astar.",
+        "Bavul geçişi ve ön cep; sap ve D halka kulaklarını işaretlere teyelleyin.",
+        "Halka: gövde ile alt körüğü birleştirin; kapı fermuarını gövdenin kapı kenarına dikin.",
+        "Uç panelleri takın: arka uç düz dikiş, kapı fermuarın öbür tarafına ve alt körüğe (menteşe); iç dikiş "
+        "paylarını astar renginde biyeyle kapatın.",
+        "Kontrol: ölçüler (THY sınırının altında), kapının rampa gibi yere inmesi, fermuar akışı, sap punterizleri, "
+        "kapının düz yere inmesi, üst filenin fermuarla açılıp kapanması.",
+    ]
+    a = _openings("S", W, H, D, RT, door, back_end, up, info, "shell", "pu", pieces, strips, hardware, sequence, (150, 240))
+    Lu = info["upper"]
+    # front long side (gusset start): zipped slip pocket, handle roots; back long side: luggage sleeve
+    up.box_mark("ön cep (fermuarlı)", 20, 70, a - 45, D - 140)
+    up.box_mark("bavul kolu geçişi", Lu - a + 25, 0, 105, D)
+    for x in (a - 25, Lu - a + 25):
+        for y in (D / 2 - 95, D / 2 + 95):
+            up.box_mark("sap", x - 25, y - 12.5, 30, 25)
+    foam_f = foam("S17", "Gövde dolgusu", up, [("foam5", 1)], note="Gövde dikiş çizgisi boyutunda; kapak açıklığı dolgudan da kesilir")
+    pocket = self_lined_pocket("S18", "Ön cep (fermuarlı)", D - 140, a - 45, [("shell", 1)], zip_bag=True,
+                               note="Telefon, dışkı torbası, ödül maması")
+    sleeve = flat_piece("S19", "Bavul kolu geçişi", D, 105, [("shell", 1)],
+                        note="Arka uzun yana; üst ve alt kenarı kıvrılıp çıkılır, iki ucuna 150 mm fermuar: kapatınca evrak "
+                             "cebi olur (pasaport, aşı karnesi)")
+    pieces += [foam_f, pocket, sleeve]
+    strips += [
+        dict(name="Sap", material="Vegan deri, iki kat + 6 mm EVA, kenar boyalı", size="30 × 400 mm", qty=2,
+             note="Uçları uzun yanların üst işaretlerine; iki sap üstte deri kuşakla birleşir"),
+        dict(name="Sap birleşim kuşağı", material="Vegan deri, çıtçıtlı", size="70 × 110 mm", qty=1, note=""),
+        dict(name="Omuz askısı", material="Kolon 38 mm gövde rengi, omuzda 60 × 220 mm dolgulu vegan deri ped",
+             size="38 × 1350 mm", qty=1, note="Ayarlanabilir 800–1300 mm"),
+        dict(name="D halka kulağı", material="Vegan deri 25 mm", size="25 × 80 mm", qty=2,
+             note="Gövdenin üstünde, iki uçtan 25 mm içeride"),
+    ]
+    hardware += [
+        dict(name="D halka", spec="38 mm, açık altın (mat)", qty=2, note=""),
+        dict(name="Fırdöndü kanca", spec="38 mm, açık altın (mat)", qty=2, note="Omuz askısı"),
+        dict(name="Ayar tokası", spec="38 mm, açık altın (mat)", qty=1, note=""),
+        dict(name="Ön cep fermuarı", spec=f"#5 YKK metal diş, açık altın, {D - 140:.0f} mm", qty=1, note=""),
+        dict(name="Bavul geçişi uç fermuarları", spec="#5 YKK metal diş, açık altın, 150 mm", qty=2, note="Evrak cebi"),
+        dict(name="Marka etiketi", spec="Spacehugo vegan deri yama 45 × 22 mm, renksiz kabartma", qty=1, note="Ön cebin köşesi"),
+        dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe; max. köpek ağırlığı 6 kg yazılı", qty=1, note=""),
+    ]
+    pom = [("Uzunluk", D, 5), ("Genişlik (uç panel)", W, 5), ("Yükseklik (taban → üst, saplar hariç)", H, 5),
+           ("THY kabin sınırı (U × G × Y)", "400 × 300 × 230", "—"),
+           ("Kapı fermuarı (dikiş boyu)", round(info["zip_seam"]), 10), ("Üst oval file (uzunluk × genişlik)", "240 × 150", 3),
+           ("Emniyet kordonu (kanca dahil)", 260, 10),
+           ("En fazla köpek ağırlığı", "6 kg", "—")]
     assumptions = [
-        "Ölçüler THY kabin sınırından 10 mm (uzunluk), 30 mm (genişlik) ve 5 mm (yükseklik) pay bırakır; genişleme "
-        "körükleri uçakta kapalı tutulur. Numune doluyken ölçülür.",
-        "6 kg köpek + ≤ 1,5 kg çanta = THY 8 kg toplam sınırının altında; çanta numunede tartılır.",
-        "Duovera'daki uçlardaki ikinci fermuar çizgisi fotoğraftan genişleme körüğü olarak yorumlandı; ürün sayfasında açıklama yok.",
+        "Ölçüler THY kabin sınırından 10 mm (uzunluk), 30 mm (genişlik) ve 5 mm (yükseklik) pay bırakır; numune "
+        "doluyken ölçülür.",
+        "6 kg köpek + ≤ 1,5 kg çanta = THY 8 kg toplam sınırının altında; çanta (pedler dahil) numunede tartılır.",
+        "Termal iç duvarın ve iklim pedlerinin etkisi varsayım: numune içinde 30 °C ve 5 °C'de "
+        "sıcaklık kaydıyla ölçülür. Tek pedde iki işlev (faz değiştiren malzeme, PCM) sonraki sürüm için araştırılır.",
         "Evcil file tedarikçisi ve yırtılma dayanımı: bulunamadı, numuneyle test (pençe ve diş).",
         "Kaza/çarpışma testi standardı yok; araçta emniyet kemeri geçişi bu sürümde yok.",
     ]
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
-    _common("S", W, D, H, strips, hardware, pieces, sequence, 260, "nubuck")
-    return signature.apply(data, "S", W, RB, D, lo, "pu", kind="pet", base_trim=False, weight_g=1500, zips=8, H=H,
+    _common("S", W, D, H, strips, hardware, pieces, sequence, 260, "shell")
+    return signature.apply(data, "S", W, RB, D, lo, "shell", kind="pet", base_trim=True, weight_g=1500, zips=7, H=H,
                            back=back_end, trolley=False)
 
 
 def lyra():
     W, H, D = 250, 280, 420
-    RT, RB = 60, 25
-    s, pieces, info, lo, back_end, strips, hardware, sequence = _model("Y", W, H, D, RT, RB, (140, 260), "nubuck", "pu", 220, 250)
-    hardware.append(dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe; max. köpek ağırlığı 4 kg yazılı", qty=1, note=""))
-    pom = [("Uzunluk (genişleme kapalı)", D, 5), ("Genişlik (uç panel)", W, 5), ("Yükseklik (saplar hariç)", H, 5),
-           ("Pegasus kabin sınırı (U × G × Y)", "500 × 320 × 320", "—"), ("Uzunluk (iki uç genişlemiş)", D + 120, 10),
-           ("Kapı fermuarı (dikiş boyu)", round(info["zip_seam"]), 10), ("Üst file (uzunluk × genişlik)", "260 × 140", 3),
+    RT, RB = 80, 25
+    s = Seams()
+    pieces, info = _body("Y", W, H, D, RT, RB, "pu", "pu", s, [("pu", 1), ("lining", 1)], [("pu", 1), ("lining", 1)])
+    door, back_end, up, lo = pieces
+    pieces[3].cuts = [("pu", 1), ("lining", 1)]
+    strips, hardware, sequence = [], [], [
+        "Kesim; gövdeye tela.",
+        "Ön cep ve logo; sap ve D halka kulaklarını işaretlere teyelleyin.",
+        "Halka: gövde ile alt körüğü birleştirin; kapı fermuarını gövdenin kapı kenarına dikin.",
+        "Uç panelleri takın, iç dikiş paylarını biyeyle kapatın; ters çevirip elle şekillendirin (ütü yok).",
+        "Kontrol: ölçüler, kapının rampa gibi inmesi, fermuar akışı, sap punterizleri, üst filenin açılıp kapanması.",
+    ]
+    a = _openings("Y", W, H, D, RT, door, back_end, up, info, "pu", "pu", pieces, strips, hardware, sequence, (140, 260))
+    Lu = info["upper"]
+    up.box_mark("ön cep (gizli mıknatıslı)", 20, 80, a - 40, D - 160)
+    up.box_mark("logo", a / 2 - 6, D / 2 - 25, 12, 50)
+    for x in (a - 25, Lu - a + 25):
+        for y in (D / 2 - 75, D / 2 + 75):
+            up.box_mark("sap", x - 25, y - 12.5, 30, 25)
+    pocket = self_lined_pocket("Y17", "Ön dış cep", D - 160, a - 40, [("pu", 1)],
+                               note="Gizli mıknatıslı; telefon, dışkı torbası, ödül maması")
+    tela = foam("Y18", "Gövde telası", up, [("tela", 1)], note="Gövde dik dursun; kapak açıklığı teladan da kesilir")
+    pieces += [pocket, tela]
+    strips += [
+        dict(name="Sap", material="Vegan deri 50 mm, içine Ø10 mm PE kordon (yuvarlak sap)", size="50 × 440 mm", qty=2,
+             note="Sap boşluğu ~140 mm, omuza alınabilir"),
+        dict(name="Omuz askısı", material="Vegan deri, iki kat, kenar boyalı, bitmiş 25 mm", size="25 × 1250 mm", qty=1,
+             note="Çıkarılabilir, ayarlanabilir 750–1200 mm"),
+        dict(name="D halka kulağı", material="Vegan deri 20 mm", size="20 × 70 mm", qty=2, note="Gövdenin üstünde, iki uçta"),
+        dict(name="Bagaj etiketi", material="Vegan deri, iki kat, kenar boyalı", size="55 × 90 mm", qty=1,
+             note="Sap köküne kayışla; içine kartvizit girer (köpeğin adı, telefon)"),
+    ]
+    hardware += [
+        dict(name="D halka", spec="25 mm, açık altın (mat)", qty=2, note=""),
+        dict(name="Fırdöndü kanca", spec="25 mm, açık altın (mat)", qty=2, note="Omuz askısı"),
+        dict(name="Mıknatıslı çıtçıt", spec="14 mm gizli", qty=1, note="Ön cep"),
+        dict(name="Marka", spec="Ön uzun yanda logo (seçenek L1/L2/L3)", qty=1, note=""),
+        dict(name="Bakım ve içerik etiketi", spec="Saten baskı, Türkçe; max. köpek ağırlığı 4 kg yazılı", qty=1, note=""),
+    ]
+    pom = [("Uzunluk", D, 5), ("Genişlik (uç panel)", W, 5), ("Yükseklik (saplar hariç)", H, 5),
+           ("Pegasus kabin sınırı (U × G × Y)", "500 × 320 × 320", "—"), ("Sap boşluğu", 140, 10),
+           ("Kapı fermuarı (dikiş boyu)", round(info["zip_seam"]), 10), ("Üst oval file (uzunluk × genişlik)", "260 × 140", 3),
            ("En fazla köpek ağırlığı", "4 kg", "—")]
     assumptions = [
         "Yükseklik 280 mm THY kabin sınırını (230) aşar; Lyra şehir çantasıdır, Pegasus kabin ölçüsüne sığar.",
         "4 kg sınırı yuvarlak saplı yapı için öneri; numunede 6 kg ile çekme testi yapılır.",
-        "Duovera'daki uçlardaki ikinci fermuar çizgisi fotoğraftan genişleme körüğü olarak yorumlandı.",
+        "Termal iç duvarın ve iklim pedlerinin etkisi varsayım; numunede 30 °C ve 5 °C'de ölçülür.",
     ]
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
-    _common("Y", W, D, H, strips, hardware, pieces, sequence, 220, "nubuck")
-    return signature.apply(data, "Y", W, RB, D, lo, "pu", kind="pet", base_trim=False, weight_g=1600, zips=8, H=H,
+    _common("Y", W, D, H, strips, hardware, pieces, sequence, 220, "pu")
+    return signature.apply(data, "Y", W, RB, D, lo, "pu", kind="pet", base_trim=False, weight_g=1600, zips=5, H=H,
                            back=back_end, trolley=False)

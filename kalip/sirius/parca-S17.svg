@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244.0 154.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 581.1 394.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,152.00 242.00,152.00 242.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,142.00 232.00,142.00 232.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="2.00,77.00 7.00,77.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="242.00,77.00 237.00,77.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="12.00,77.00 232.00,77.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="16.00" y="75.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
-<polyline points="147.00,116.00 147.00,38.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="147.00,116.00 149.06,110.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="147.00,116.00 144.94,110.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="147.00,38.00 144.94,43.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="147.00,38.00 149.06,43.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="112.00" y="67.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S17</text>
-<text x="112.00" y="72.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön cep (fermuarlı)</text>
-<text x="112.00" y="78.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="112.00" y="84.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="112.00" y="89.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Gövdenin içine asılı torba; fermuar ön yanın üstünde, üst bandın alt kenarında</text>
+<polygon points="2.00,392.00 579.08,392.00 579.08,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="315.54,314.00 315.54,80.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="315.54,314.00 317.60,308.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="315.54,314.00 313.48,308.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="315.54,80.00 313.48,85.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="315.54,80.00 317.60,85.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="280.54" y="187.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S17</text>
+<text x="280.54" y="192.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde dolgusu</text>
+<text x="280.54" y="198.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 1</text>
+<text x="280.54" y="204.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="280.54" y="209.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Gövde dikiş çizgisi boyutunda; kapak açıklığı dolgudan da kesilir</text>
 </svg>
