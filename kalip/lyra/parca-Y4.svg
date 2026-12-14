@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 682.5 214.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,212.00 680.54,212.00 680.54,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,202.00 670.54,202.00 670.54,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="137.00,212.00 137.00,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="137.00,2.00 137.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="176.27,212.00 176.27,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="176.27,2.00 176.27,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="341.27,212.00 341.27,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="341.27,2.00 341.27,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="506.27,212.00 506.27,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="506.27,2.00 506.27,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="545.54,212.00 545.54,207.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="545.54,2.00 545.54,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="206.27" cy="172.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="203.27,172.00 209.27,172.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="206.27,175.00 206.27,169.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="206.27" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="203.27,42.00 209.27,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="206.27,45.00 206.27,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="476.27" cy="172.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="473.27,172.00 479.27,172.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="476.27,175.00 476.27,169.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<circle cx="476.27" cy="42.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="473.27,42.00 479.27,42.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="476.27,45.00 476.27,39.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<text x="74.50" y="120.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<text x="341.27" y="120.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">taban</text>
+<text x="608.04" y="120.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="341.27" y="27.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">4 metal ayak (Ø12)</text>
+<polyline points="191.27,129.00 491.27,129.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="191.27,129.00 196.91,131.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="191.27,129.00 196.91,126.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="491.27,129.00 485.63,126.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="491.27,129.00 485.63,131.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="341.27" y="97.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y4</text>
+<text x="341.27" y="102.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Alt körük (yanlar + taban)</text>
+<text x="341.27" y="108.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="341.27" y="114.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="341.27" y="119.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+</svg>

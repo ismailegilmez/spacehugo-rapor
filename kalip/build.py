@@ -12,7 +12,7 @@ sys.path[:0] = [str(HERE), str(HERE / "models")]
 
 import render                     # noqa: E402
 from materials import M           # noqa: E402
-import orbit, luna, nova, vega, atlas   # noqa: E402
+import orbit, luna, nova, vega, atlas, pets   # noqa: E402
 
 VERSION = "2.1"
 MODELS = [
@@ -30,6 +30,10 @@ MODELS = [
          size="210 × 290 × 140", colours="krem, konyak, kakao, siyah", build=lambda: orbit.build(lux=True)),
     dict(id="atlas", name="Atlas", old="Po'Bag", type="Laptop sırt çantası", size="420 × 400 × 140",
          colours="gece mavisi, siyah, kum, adaçayı", build=atlas.build),
+    dict(id="sirius", name="Sirius", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (kabin)", size="225 × 390 × 270",
+         colours="kakao, kum, siyah, adaçayı", build=pets.sirius),
+    dict(id="lyra", name="Lyra", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (şehir)", size="270 × 380 × 190",
+         colours="krem, konyak, siyah, kum", build=pets.lyra),
 ]
 
 MARKER_EFF = 0.80      # marker efficiency (unsourced planning value, see techpack-bags.md section 5)

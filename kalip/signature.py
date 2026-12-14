@@ -85,7 +85,7 @@ def feet_marks(lo, lower_len, W, rb, D):
 
 
 def apply(data, prefix, W, rb, D, lo, shell, kind="backpack", mat=True, base_trim=False, weight_g=None,
-          zips=1, H=None, back=None):
+          zips=1, H=None, back=None, trolley=True):
     pieces, strips, hw, seq, pom = (data[k] for k in ("pieces", "strips", "hardware", "sequence", "pom"))
 
     for h in hw:
@@ -128,15 +128,18 @@ def apply(data, prefix, W, rb, D, lo, shell, kind="backpack", mat=True, base_tri
 
     names = " ".join([pc.name.lower() for pc in pieces] + [x["name"].lower() for x in strips])
     has_foil = any(m == "foil" for pc in pieces for m, _ in pc.cuts)
-    # stroller straps: every bag hangs on a pram
-    strips.append(dict(name="Puset askısı", material="Vegan deri, iki kat, kenar boyalı", size="25 × 240 mm (bitmiş)",
-                       qty=2, note="Uçlarında fırdöndü kanca; çantanın sap köklerindeki D halkalara takılır"))
-    hw.append(dict(name="Fırdöndü kanca (puset askısı)", spec="20 mm, çinko alaşım, açık altın (mat)", qty=4,
-                   note="Her askının iki ucuna"))
+    # stroller straps: every baby bag hangs on a pram (not the pet carriers)
+    if kind != "pet":
+      strips.append(dict(name="Puset askısı", material="Vegan deri, iki kat, kenar boyalı", size="25 × 240 mm (bitmiş)",
+                         qty=2, note="Uçlarında fırdöndü kanca; çantanın sap köklerindeki D halkalara takılır"))
+      hw.append(dict(name="Fırdöndü kanca (puset askısı)", spec="20 mm, çinko alaşım, açık altın (mat)", qty=4,
+                     note="Her askının iki ucuna"))
     # luggage sleeve: every bag slides over a suitcase handle
-    if "bavul" not in names:
+    if trolley and "bavul" not in names:
         sh = 80 if kind == "lunch" else 105
         y0 = 50 if kind == "lunch" else 90
+        if kind == "pet":
+            y0 = 60
         pieces.append(flat_piece(f"{prefix}25", "Bavul kolu geçişi", W, sh, [(shell, 1)],
                                  note=f"Üst ve alt kenarı 10 mm kıvırıp çıkın; arka panele işaretten iki yatay dikişle, yanları "
                                       f"körük dikişine; içinden {sh - 25} mm yüksekliğinde açıklık kalır (bavul kolu girsin)"))
@@ -196,5 +199,9 @@ def apply(data, prefix, W, rb, D, lo, shell, kind="backpack", mat=True, base_tri
                "yerleştirin; bakım ve teşekkür kartını kapağın altına koyun.")
     if weight_g:
         pom.append(("Ağırlık (hedef, numunede tartılır)", f"≤ {weight_g} g", "—"))
-    data["packaging"] = PACKAGING
+    data["packaging"] = PACKAGING if kind != "pet" else [
+        x.replace("set parçaları (ped, puset askıları) ayrı küçük kesede", "yastık ve taban levhası çantanın içinde yerinde")
+        .replace("Teşekkür kartı ve çantanın cep haritası (her cebin önerilen kullanımı).",
+                 "Teşekkür kartı ve ilk yolculuk kartı (çantaya alıştırma, emniyet kordonu, havayolu ölçüleri).")
+        for x in PACKAGING]
     return data

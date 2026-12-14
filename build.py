@@ -25,6 +25,7 @@ BRAND = (R / "brand.html").read_text()
 TOP = (R / "top.html").read_text()
 PLAN = (R / "plan.html").read_text()
 PREMIUM = (R / "premium.html").read_text()
+PETS = (R / "pets.html").read_text()
 CSS = (R / "style.css").read_text()
 
 page = f"""<!DOCTYPE html>
@@ -39,10 +40,11 @@ page = f"""<!DOCTYPE html>
 <style>{CSS}</style>
 </head>
 <body>
-<nav class="toc" aria-label="Bölümler"><a href="#ozet">Özet</a><a href="#premium">Premium v2</a><a href="#neden-biz">Neden biz</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="kalip/">Kalıplar</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
+<nav class="toc" aria-label="Bölümler"><a href="#ozet">Özet</a><a href="#premium">Premium v2</a><a href="#neden-biz">Neden biz</a><a href="#pets">Pets</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="kalip/">Kalıplar</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
 <div class="wrap">
 {TOP}
 {PREMIUM}
+{PETS}
 {BRAND}
 {SALES}
 <section id="pazar-maliyet">

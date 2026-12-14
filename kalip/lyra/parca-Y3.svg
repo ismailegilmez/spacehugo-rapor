@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566.7 116.5" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,114.50 564.74,114.50 564.74,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,104.50 554.74,104.50 554.74,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="42.00,114.50 42.00,109.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="183.37,114.50 183.37,109.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="283.37,114.50 283.37,109.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="383.37,114.50 383.37,109.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="524.74,114.50 524.74,109.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<text x="283.37" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
+<text x="283.37" y="97.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
+<polyline points="133.37,80.25 433.37,80.25" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="133.37,80.25 139.01,82.31" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="133.37,80.25 139.01,78.19" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="433.37,80.25 427.74,78.19" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="433.37,80.25 427.74,82.31" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="283.37" y="48.38" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y3</text>
+<text x="283.37" y="54.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Fermuar körüğü (yarım)</text>
+<text x="283.37" y="59.72" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Evcil file × 2</text>
+<text x="283.37" y="65.39" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="283.37" y="71.06" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">File üst bant: iki yarım arasında #8 fermuar; kenarlar vegan deri biyeli. Açılınca köpek başını dışarı çıkarır, emniyet kordonu atlamasını önler</text>
+</svg>

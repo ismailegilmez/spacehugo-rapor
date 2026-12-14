@@ -35,4 +35,11 @@ M = {
     "tpu": dict(short="Su geçirmez kumaş", label="Su geçirmez kumaş (TPU kaplı polyester)",
                 spec="TPU laminasyonlu polyester, alt açma pedi ve kirli çantası iç yüzü için; en 150 cm",
                 width=1500, unit="m"),
+    "petmesh": dict(short="Evcil file", label="Evcil file: tırnağa dayanıklı ince polyester file",
+                    spec="Sık örgülü, tırnak ve dişe dayanıklı polyester file (pet screen tipi), 1–2 mm göz; gövde "
+                         "rengine yakın koyu ton (içerisi dışarıdan az görünür); en 150 cm (varsayım: tedarikçi "
+                         "numunesiyle yırtılma testi)", width=1500, unit="m"),
+    "teddy": dict(short="Peluş", label="Yastık kılıfı: vegan kuzu yünü (teddy) peluş",
+                  spec="Polyester teddy/sherpa peluş, krem; 30 °C makinede yıkanır; OEKO-TEX Standard 100 belgesi "
+                       "istenir; en 150 cm", width=1500, unit="m"),
 }

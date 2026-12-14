@@ -134,10 +134,7 @@ rengi silinebilir imza astar, iç dikiş payları astar renginde biyeyle temiz; 
 gizli mıknatıs; toz torbası ve hediye kutusuyla teslim. Gerekçeler: rakip ve lüks marka araştırması
 (research/premium).</div>
 
-<div class="box"><b>Aile özellikleri (v2.1, bütün modellerde).</b> Bavul koluna geçen arka bant; puset askıları;
-termal (folyolu) biberon bölmesi; biberonlardan ayrı, içi silinebilir emzik cebi; kirli bezler için içi su geçirmez,
-fermuarlı, çıkarılabilir torba; telefon cebinin arkasında manyetik kablosuz powerbank için şarj cebi. Logo ve
-fermuar çekeceği maliyete göre seçilir (bölüm 5'in altındaki seçenek tablosu).</div>
+{FAMILY if 'Köpek' not in meta['type'] else PETBOX}
 
 <h2>1. Teknik çizim</h2>
 <div class="flats">{''.join(views)}</div>
@@ -201,6 +198,14 @@ rehberi, KS 2660:2023. "Etiket no" ile Tex arasındaki dönüşümü iplik tedar
                    check=True, capture_output=True, timeout=120)
 
 
+FAMILY = """<div class="box"><b>Aile özellikleri (v2.1, bütün modellerde).</b> Bavul koluna geçen arka bant; puset askıları;
+termal (folyolu) biberon bölmesi; biberonlardan ayrı, içi silinebilir emzik cebi; kirli bezler için içi su geçirmez,
+fermuarlı, çıkarılabilir torba; telefon cebinin arkasında manyetik kablosuz powerbank için şarj cebi. Logo ve
+fermuar çekeceği maliyete göre seçilir (bölüm 5'in altındaki seçenek tablosu).</div>"""
+PETBOX = """<div class="box"><b>Spacehugo Pets.</b> Çıkarılabilir taban levhası (kendi kılıfında) ve makinede yıkanan peluş
+yastık; iç emniyet kordonu ve fırdöndü kanca; köpeğin burnuyla açamayacağı, deri tırnağa kilitlenen fermuar çekecekleri;
+evcil file (tırnağa dayanıklı). Havayolu ölçüleri ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
+
 def index(results):
     rows = []
     for meta, d in results:
@@ -216,7 +221,7 @@ def index(results):
 <nav class="top"><a href="../">← Ana rapor</a></nav>
 <div class="kicker">SPACEHUGO · KALIPLAR v{VERSION} · {DATE}</div>
 <h1>Kalıplar ve teknik föyler</h1>
-<p>Yedi modelin 1:1 kalıpları, CAD dosyaları ve atölyeye verilecek teknik föyleri. Her modelin sayfasında teknik
+<p>Dokuz modelin (yedi çanta + iki Spacehugo Pets) 1:1 kalıpları, CAD dosyaları ve atölyeye verilecek teknik föyleri. Her modelin sayfasında teknik
 çizim, ölçü tablosu, kesim föyü, malzeme ve aksesuar listesi, dikiş sırası, kalite şartları ve ilk numunede kontrol
 edilecekler var.</p>
 {section_table(['Model', 'Eski adı', 'Tip', 'Ölçü (mm)', 'Kalıp parçası', 'A4 sayfa', 'Dosyalar'], rows)}
