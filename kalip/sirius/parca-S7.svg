@@ -1,14 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394.0 229.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284.0 194.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="22.00,227.00 372.00,227.00 375.13,226.75 378.18,226.02 381.08,224.82 383.76,223.18 386.14,221.14 388.18,218.76 389.82,216.08 391.02,213.18 391.75,210.13 392.00,207.00 392.00,42.00 391.88,38.86 391.51,35.74 390.89,32.66 390.04,29.64 388.96,26.69 387.64,23.84 386.11,21.10 384.36,18.49 382.42,16.02 380.28,13.72 377.98,11.58 375.51,9.64 372.90,7.89 370.16,6.36 367.31,5.04 364.36,3.96 361.34,3.11 358.26,2.49 355.14,2.12 352.00,2.00 42.00,2.00 38.86,2.12 35.74,2.49 32.66,3.11 29.64,3.96 26.69,5.04 23.84,6.36 21.10,7.89 18.49,9.64 16.02,11.58 13.72,13.72 11.58,16.02 9.64,18.49 7.89,21.10 6.36,23.84 5.04,26.69 3.96,29.64 3.11,32.66 2.49,35.74 2.12,38.86 2.00,42.00 2.00,207.00 2.25,210.13 2.98,213.18 4.18,216.08 5.82,218.76 7.86,221.14 10.24,223.18 12.92,224.82 15.82,226.02 18.87,226.75" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="222.00,182.00 222.00,47.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="222.00,182.00 224.06,176.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="222.00,182.00 219.94,176.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="222.00,47.00 219.94,52.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="222.00,47.00 224.06,52.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="187.00" y="104.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S7</text>
-<text x="187.00" y="110.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan panel dolgusu</text>
-<text x="187.00" y="115.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">PE köpük 5 mm × 2</text>
-<text x="187.00" y="121.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="187.00" y="127.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş çizgisi boyutunda; ön panelin pencere boşluğu dolgudan da kesilir</text>
+<polygon points="19.02,192.00 264.98,192.00 270.96,190.81 276.87,186.87 280.81,180.96 282.00,174.98 282.00,56.83 281.88,53.25 281.49,49.51 280.86,45.81 279.97,42.16 278.83,38.58 277.45,35.09 275.84,31.69 274.00,28.42 271.94,25.28 269.67,22.29 267.20,19.46 264.54,16.80 261.71,14.33 258.72,12.06 255.58,10.00 252.31,8.16 248.91,6.55 245.42,5.17 241.84,4.03 238.19,3.14 234.49,2.51 230.75,2.12 227.17,2.00 56.83,2.00 53.25,2.12 49.51,2.51 45.81,3.14 42.16,4.03 38.58,5.17 35.09,6.55 31.69,8.16 28.42,10.00 25.28,12.06 22.29,14.33 19.46,16.80 16.80,19.46 14.33,22.29 12.06,25.28 10.00,28.42 8.16,31.69 6.55,35.09 5.17,38.58 4.03,42.16 3.14,45.81 2.51,49.51 2.12,53.25 2.00,56.83 2.00,174.98 3.19,180.96 7.13,186.87 13.04,190.81" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="20.00,182.00 264.00,182.00 267.06,181.39 269.66,179.66 271.39,177.06 272.00,174.00 272.00,57.00 271.90,53.93 271.58,50.87 271.06,47.84 270.33,44.86 269.40,41.93 268.27,39.07 266.95,36.30 265.45,33.62 263.76,31.05 261.91,28.60 259.89,26.29 257.71,24.11 255.40,22.09 252.95,20.24 250.38,18.55 247.70,17.05 244.93,15.73 242.07,14.60 239.14,13.67 236.16,12.94 233.13,12.42 230.07,12.10 227.00,12.00 57.00,12.00 53.93,12.10 50.87,12.42 47.84,12.94 44.86,13.67 41.93,14.60 39.07,15.73 36.30,17.05 33.62,18.55 31.05,20.24 28.60,22.09 26.29,24.11 24.11,26.29 22.09,28.60 20.24,31.05 18.55,33.62 17.05,36.30 15.73,39.07 14.60,41.93 13.67,44.86 12.94,47.84 12.42,50.87 12.10,53.93 12.00,57.00 12.00,174.00 12.61,177.06 14.34,179.66 16.94,181.39" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="282.00,182.00 277.00,182.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,182.00 7.00,182.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="142.00,2.00 142.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="142.00,192.00 142.00,187.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="282.00,57.00 277.00,57.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="227.00,2.00 227.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="57.00,2.00 57.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,57.00 7.00,57.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,174.00 7.00,174.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="20.00,192.00 20.00,187.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="264.00,192.00 264.00,187.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="282.00,174.00 277.00,174.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="167.00,148.00 167.00,46.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="167.00,148.00 169.06,142.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="167.00,148.00 164.94,142.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="167.00,46.00 164.94,51.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="167.00,46.00 169.06,51.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="132.00" y="81.46" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S7</text>
+<text x="132.00" y="87.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Mevsim kapağı (çift yüzlü)</text>
+<text x="132.00" y="92.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="132.00" y="98.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Yaz yüzü kumaşı × 1</text>
+<text x="132.00" y="104.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Isı yalıtım vatkası × 1</text>
+<text x="132.00" y="109.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="132.00" y="115.48" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">KIŞ yüzü: vegan deri/kumaş, 40 mm baklava kapitone, arasında ısı yalıtım vatkası. YAZ yüzü: açık renk ısı yansıtan kumaş, Ø3 mm lazer delikli. Kenarlar deri biyeli; çevrede 6 gizli mıknatıs, kapı çerçevesine iki yüzü de tutar; çıkarınca üst kapağın altındaki cebe yassı girer</text>
 </svg>

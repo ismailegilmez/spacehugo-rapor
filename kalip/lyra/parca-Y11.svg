@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400.0 396.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270.0 856.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,394.00 398.00,394.00 398.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,384.00 388.00,384.00 388.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="225.00,309.60 225.00,86.40" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="225.00,309.60 227.06,303.96" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="225.00,309.60 222.94,303.96" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="225.00,86.40 222.94,92.04" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="225.00,86.40 227.06,92.04" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="190.00" y="188.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y11</text>
-<text x="190.00" y="193.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Taban levhası kılıfı</text>
-<text x="190.00" y="199.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="190.00" y="205.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="190.00" y="210.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ortadan katlanır, bir ucu açık zarf; levha içine girer, yıkarken çıkar</text>
+<polygon points="2.00,854.00 268.00,854.00 268.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,844.00 258.00,844.00 258.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="160.00,578.00 160.00,278.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="160.00,578.00 162.06,572.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="160.00,578.00 157.94,572.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="160.00,278.00 157.94,283.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="160.00,278.00 162.06,283.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="125.00" y="418.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y11</text>
+<text x="125.00" y="423.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Taban levhası kılıfı</text>
+<text x="125.00" y="429.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="125.00" y="435.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="125.00" y="440.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Ortadan katlanır, bir ucu açık zarf; levha içine girer, yıkarken çıkar</text>
 </svg>

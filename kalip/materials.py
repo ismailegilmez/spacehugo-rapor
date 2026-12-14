@@ -42,4 +42,10 @@ M = {
     "teddy": dict(short="Peluş", label="Yastık kılıfı: vegan kuzu yünü (teddy) peluş",
                   spec="Polyester teddy/sherpa peluş, krem; 30 °C makinede yıkanır; OEKO-TEX Standard 100 belgesi "
                        "istenir; en 150 cm", width=1500, unit="m"),
+    "thermo": dict(short="Isı yalıtım vatkası", label="Isı yalıtım vatkası (mevsim kapağı, termal iç duvar)",
+                   spec="İnce mikrolif ısı yalıtım vatkası ~100 g/m², 3–5 mm (Thinsulate tipi ya da muadili; tedarikçi ve "
+                        "ısı direnci numunede seçilir, varsayım); 30 °C yıkamaya dayanıklı; en 150 cm", width=1500, unit="m"),
+    "reflect": dict(short="Yaz yüzü kumaşı", label="Yaz yüzü: açık renk, ısı yansıtan kaplamalı kumaş",
+                    spec="Açık bej/gümüşi, güneş ışığını yansıtan kaplamalı polyester (varsayım: tedarikçi yansıtma "
+                         "değerini verir), Ø3 mm lazer delikli; en 150 cm", width=1500, unit="m"),
 }

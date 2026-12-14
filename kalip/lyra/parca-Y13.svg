@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364.0 174.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234.0 404.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="12.00,172.00 352.00,172.00 355.09,171.51 357.88,170.09 360.09,167.88 361.51,165.09 362.00,162.00 362.00,12.00 361.51,8.91 360.09,6.12 357.88,3.91 355.09,2.49 352.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,162.00 2.49,165.09 3.91,167.88 6.12,170.09 8.91,171.51" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="207.00,138.00 207.00,36.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="207.00,138.00 209.06,132.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="207.00,138.00 204.94,132.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="207.00,36.00 204.94,41.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="207.00,36.00 209.06,41.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="172.00" y="77.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y13</text>
-<text x="172.00" y="82.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yastık dolgusu</text>
-<text x="172.00" y="88.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm × 1</text>
-<text x="172.00" y="94.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="172.00" y="99.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm; dikiş payı yok</text>
+<polygon points="12.00,402.00 222.00,402.00 225.09,401.51 227.88,400.09 230.09,397.88 231.51,395.09 232.00,392.00 232.00,12.00 231.51,8.91 230.09,6.12 227.88,3.91 225.09,2.49 222.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,392.00 2.49,395.09 3.91,397.88 6.12,400.09 8.91,401.51" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="142.00,322.00 142.00,82.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,322.00 144.06,316.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,322.00 139.94,316.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,82.00 139.94,87.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,82.00 144.06,87.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="107.00" y="192.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y13</text>
+<text x="107.00" y="197.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yastık dolgusu</text>
+<text x="107.00" y="203.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm × 1</text>
+<text x="107.00" y="209.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="107.00" y="214.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm; dikiş payı yok</text>
 </svg>

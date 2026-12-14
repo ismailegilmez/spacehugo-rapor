@@ -1,37 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414.0 249.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294.0 249.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="31.61,247.00 382.39,247.00 386.70,246.66 391.28,245.56 395.63,243.76 399.65,241.30 403.24,238.24 406.30,234.65 408.76,230.63 410.56,226.28 411.66,221.70 412.00,217.39 412.00,51.80 411.85,48.08 411.39,44.18 410.63,40.33 409.56,36.55 408.20,32.86 406.56,29.30 404.64,25.87 402.46,22.61 400.03,19.52 397.36,16.64 394.48,13.97 391.39,11.54 388.13,9.36 384.70,7.44 381.14,5.80 377.45,4.44 373.67,3.37 369.82,2.61 365.92,2.15 362.20,2.00 51.80,2.00 48.08,2.15 44.18,2.61 40.33,3.37 36.55,4.44 32.86,5.80 29.30,7.44 25.87,9.36 22.61,11.54 19.52,13.97 16.64,16.64 13.97,19.52 11.54,22.61 9.36,25.87 7.44,29.30 5.80,32.86 4.44,36.55 3.37,40.33 2.61,44.18 2.15,48.08 2.00,51.80 2.00,217.39 2.34,221.70 3.44,226.28 5.24,230.63 7.70,234.65 10.76,238.24 14.35,241.30 18.37,243.76 22.72,245.56 27.30,246.66" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="32.00,237.00 382.00,237.00 385.13,236.75 388.18,236.02 391.08,234.82 393.76,233.18 396.14,231.14 398.18,228.76 399.82,226.08 401.02,223.18 401.75,220.13 402.00,217.00 402.00,52.00 401.88,48.86 401.51,45.74 400.89,42.66 400.04,39.64 398.96,36.69 397.64,33.84 396.11,31.10 394.36,28.49 392.42,26.02 390.28,23.72 387.98,21.58 385.51,19.64 382.90,17.89 380.16,16.36 377.31,15.04 374.36,13.96 371.34,13.11 368.26,12.49 365.14,12.12 362.00,12.00 52.00,12.00 48.86,12.12 45.74,12.49 42.66,13.11 39.64,13.96 36.69,15.04 33.84,16.36 31.10,17.89 28.49,19.64 26.02,21.58 23.72,23.72 21.58,26.02 19.64,28.49 17.89,31.10 16.36,33.84 15.04,36.69 13.96,39.64 13.11,42.66 12.49,45.74 12.12,48.86 12.00,52.00 12.00,217.00 12.25,220.13 12.98,223.18 14.18,226.08 15.82,228.76 17.86,231.14 20.24,233.18 22.92,234.82 25.82,236.02 28.87,236.75" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="412.00,127.00 407.00,127.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,127.00 7.00,127.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="207.00,2.00 207.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="207.00,247.00 207.00,242.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="412.00,52.00 407.00,52.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="362.00,2.00 362.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="52.00,2.00 52.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,52.00 7.00,52.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="31.61,247.00 262.39,247.00 266.70,246.66 271.28,245.56 275.63,243.76 279.65,241.30 283.24,238.24 286.30,234.65 288.76,230.63 290.56,226.28 291.66,221.70 292.00,217.39 292.00,61.85 291.90,58.38 291.57,54.77 291.02,51.18 290.26,47.64 289.29,44.15 288.11,40.72 286.72,37.37 285.13,34.11 283.35,30.96 281.38,27.91 279.23,24.99 276.91,22.21 274.43,19.57 271.79,17.09 269.01,14.77 266.09,12.62 263.04,10.65 259.89,8.87 256.63,7.28 253.28,5.89 249.85,4.71 246.36,3.74 242.82,2.98 239.23,2.43 235.62,2.10 232.15,2.00 61.85,2.00 58.38,2.10 54.77,2.43 51.18,2.98 47.64,3.74 44.15,4.71 40.72,5.89 37.37,7.28 34.11,8.87 30.96,10.65 27.91,12.62 24.99,14.77 22.21,17.09 19.57,19.57 17.09,22.21 14.77,24.99 12.62,27.91 10.65,30.96 8.87,34.11 7.28,37.37 5.89,40.72 4.71,44.15 3.74,47.64 2.98,51.18 2.43,54.77 2.10,58.38 2.00,61.85 2.00,217.39 2.34,221.70 3.44,226.28 5.24,230.63 7.70,234.65 10.76,238.24 14.35,241.30 18.37,243.76 22.72,245.56 27.30,246.66" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="32.00,237.00 262.00,237.00 265.13,236.75 268.18,236.02 271.08,234.82 273.76,233.18 276.14,231.14 278.18,228.76 279.82,226.08 281.02,223.18 281.75,220.13 282.00,217.00 282.00,62.00 281.91,58.98 281.64,55.97 281.18,52.99 280.55,50.03 279.74,47.12 278.75,44.27 277.59,41.48 276.27,38.76 274.79,36.13 273.15,33.60 271.36,31.16 269.43,28.84 267.36,26.64 265.16,24.57 262.84,22.64 260.40,20.85 257.87,19.21 255.24,17.73 252.52,16.41 249.73,15.25 246.88,14.26 243.97,13.45 241.01,12.82 238.03,12.36 235.02,12.09 232.00,12.00 62.00,12.00 58.98,12.09 55.97,12.36 52.99,12.82 50.03,13.45 47.12,14.26 44.27,15.25 41.48,16.41 38.76,17.73 36.13,19.21 33.60,20.85 31.16,22.64 28.84,24.57 26.64,26.64 24.57,28.84 22.64,31.16 20.85,33.60 19.21,36.13 17.73,38.76 16.41,41.48 15.25,44.27 14.26,47.12 13.45,50.03 12.82,52.99 12.36,55.97 12.09,58.98 12.00,62.00 12.00,217.00 12.25,220.13 12.98,223.18 14.18,226.08 15.82,228.76 17.86,231.14 20.24,233.18 22.92,234.82 25.82,236.02 28.87,236.75" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="292.00,187.00 287.00,187.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,187.00 7.00,187.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="147.00,2.00 147.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="147.00,247.00 147.00,242.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="292.00,62.00 287.00,62.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="232.00,2.00 232.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="62.00,2.00 62.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="2.00,62.00 7.00,62.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="2.00,217.00 7.00,217.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
 <polyline points="32.00,247.00 32.00,242.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="382.00,247.00 382.00,242.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="412.00,217.00 407.00,217.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="87.00,182.00 327.00,182.00 327.00,67.00 87.00,67.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="207.00" y="125.62" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">file pencere (kesilip açılır)</text>
-<polygon points="82.00,59.00 332.00,59.00 332.00,53.00 82.00,53.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="207.00" y="57.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">gizlilik perdesi üst dikişi</text>
-<polygon points="79.50,42.00 104.50,42.00 104.50,12.00 79.50,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="92.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<polygon points="309.50,42.00 334.50,42.00 334.50,12.00 309.50,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="322.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<polygon points="312.00,217.00 357.00,217.00 357.00,195.00 312.00,195.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="334.50" y="207.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">etiket</text>
-<polyline points="232.00,192.00 232.00,57.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="232.00,192.00 234.06,186.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="232.00,192.00 229.94,186.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="232.00,57.00 229.94,62.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="232.00,57.00 234.06,62.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="197.00" y="114.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S1</text>
-<text x="197.00" y="120.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan panel (ön)</text>
-<text x="197.00" y="125.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
-<text x="197.00" y="131.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="197.00" y="137.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<polyline points="262.00,247.00 262.00,242.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="292.00,217.00 287.00,217.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="47.00,187.00 247.00,187.00 247.00,47.00 47.00,47.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="147.00" y="118.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">kapı filesi (kesilip açılır)</text>
+<polyline points="172.00,192.00 172.00,57.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="172.00,192.00 174.06,186.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="172.00,192.00 169.94,186.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="172.00,57.00 169.94,62.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="172.00,57.00 174.06,62.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="137.00" y="111.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S1</text>
+<text x="137.00" y="117.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yan kapı (uç panel)</text>
+<text x="137.00" y="123.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="137.00" y="128.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="137.00" y="134.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="137.00" y="140.15" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">YAN KAPI: dış pu çerçeve 35 mm, ortası kesilip file takılır. Üstten iki yana 50 mm'ye kadar fermuar; alt bant menteşedir, kapı rampa gibi yere iner. Çerçevede 6 gizli mıknatıs (mevsim kapağının karşılığı)</text>
 </svg>

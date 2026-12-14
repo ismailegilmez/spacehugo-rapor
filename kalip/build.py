@@ -14,7 +14,7 @@ import render                     # noqa: E402
 from materials import M           # noqa: E402
 import orbit, luna, nova, vega, atlas, pets   # noqa: E402
 
-VERSION = "2.1"
+VERSION = "2.2"
 MODELS = [
     dict(id="luna-lux", name="Luna Lux", old="Bosphore Elegante", type="Bebek bakım sırt çantası", size="400 × 300 × 170",
          colours="kum, kakao, siyah, gül kurusu", build=lambda: luna.build(lux=True)),
@@ -32,7 +32,7 @@ MODELS = [
          colours="gece mavisi, siyah, kum, adaçayı", build=atlas.build),
     dict(id="sirius", name="Sirius", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (kabin)", size="225 × 390 × 270",
          colours="kakao, kum, siyah, adaçayı", build=pets.sirius),
-    dict(id="lyra", name="Lyra", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (şehir)", size="270 × 380 × 190",
+    dict(id="lyra", name="Lyra", old="— (yeni, Spacehugo Pets)", type="Köpek taşıma çantası (şehir)", size="280 × 420 × 250",
          colours="krem, konyak, siyah, kum", build=pets.lyra),
 ]
 

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380.0 260.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260.0 380.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="14.00,258.00 366.00,258.00 369.11,257.59 372.00,256.39 374.49,254.49 376.39,252.00 377.59,249.11 378.00,246.00 378.00,14.00 377.59,10.89 376.39,8.00 374.49,5.51 372.00,3.61 369.11,2.41 366.00,2.00 14.00,2.00 10.89,2.41 8.00,3.61 5.51,5.51 3.61,8.00 2.41,10.89 2.00,14.00 2.00,246.00 2.41,249.11 3.61,252.00 5.51,254.49 8.00,256.39 10.89,257.59" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<text x="190.00" y="120.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S10</text>
-<text x="190.00" y="125.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Taban levhası (çıkarılabilir)</text>
-<text x="190.00" y="131.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Taban levhası × 1</text>
-<text x="190.00" y="137.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="190.00" y="142.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">2 mm PP levha; yastığın altında, kendi kılıfında; dikiş payı yok</text>
+<polygon points="14.00,378.00 246.00,378.00 249.11,377.59 252.00,376.39 254.49,374.49 256.39,372.00 257.59,369.11 258.00,366.00 258.00,14.00 257.59,10.89 256.39,8.00 254.49,5.51 252.00,3.61 249.11,2.41 246.00,2.00 14.00,2.00 10.89,2.41 8.00,3.61 5.51,5.51 3.61,8.00 2.41,10.89 2.00,14.00 2.00,366.00 2.41,369.11 3.61,372.00 5.51,374.49 8.00,376.39 10.89,377.59" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<text x="130.00" y="180.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S10</text>
+<text x="130.00" y="185.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Taban levhası (çıkarılabilir)</text>
+<text x="130.00" y="191.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Taban levhası × 1</text>
+<text x="130.00" y="197.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="130.00" y="202.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">2 mm PP levha; yastığın altında, kendi kılıfında; dikiş payı yok</text>
 </svg>

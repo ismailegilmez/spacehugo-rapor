@@ -1,24 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 609.7 156.5" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 601.1 414.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,154.50 607.66,154.50 607.66,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,144.50 597.66,144.50 597.66,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="87.00,154.50 87.00,149.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="149.83,154.50 149.83,149.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="304.83,154.50 304.83,149.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="459.83,154.50 459.83,149.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="522.66,154.50 522.66,149.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<text x="304.83" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
-<text x="304.83" y="137.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
-<text x="49.50" y="78.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<text x="560.16" y="78.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<polyline points="154.83,100.25 454.83,100.25" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="154.83,100.25 160.47,102.31" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="154.83,100.25 160.47,98.19" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="454.83,100.25 449.20,98.19" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="454.83,100.25 449.20,102.31" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="304.83" y="68.38" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S3</text>
-<text x="304.83" y="74.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Fermuar körüğü (yarım)</text>
-<text x="304.83" y="79.72" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Evcil file × 2</text>
-<text x="304.83" y="85.39" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="304.83" y="91.06" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">File üst: iki yarım arasında #8 fermuar; file kenarları 20 mm vegan deri biyeyle sarılır (fermuar ve körük dikişine girer)</text>
+<polygon points="2.00,412.00 599.08,412.00 599.08,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,402.00 589.08,402.00 589.08,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="137.00,412.00 137.00,407.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="137.00,2.00 137.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="215.54,412.00 215.54,407.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="215.54,2.00 215.54,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="300.54,412.00 300.54,407.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="300.54,2.00 300.54,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="385.54,412.00 385.54,407.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="385.54,2.00 385.54,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="464.08,412.00 464.08,407.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="464.08,2.00 464.08,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<circle cx="122.00" cy="87.00" r="1.5" fill="none" stroke="rgb(178,25,25)" stroke-width="0.3"/>
+<polyline points="119.00,87.00 125.00,87.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polyline points="122.00,90.00 122.00,84.00" fill="none" stroke="rgb(178,25,25)" stroke-width="0.25"/>
+<polygon points="225.54,327.00 375.54,327.00 375.54,87.00 225.54,87.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="300.54" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst kapak açıklığı (kesilir)</text>
+<polygon points="32.00,332.00 112.00,332.00 112.00,82.00 32.00,82.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="72.00" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön cep (fermuarlı)</text>
+<polygon points="489.08,402.00 594.08,402.00 594.08,12.00 489.08,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="541.58" y="208.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">bavul kolu geçişi</text>
+<polygon points="87.00,314.50 117.00,314.50 117.00,289.50 87.00,289.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="102.00" y="303.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="87.00,124.50 117.00,124.50 117.00,99.50 87.00,99.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="102.00" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="464.08,314.50 494.08,314.50 494.08,289.50 464.08,289.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="479.08" y="303.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="464.08,124.50 494.08,124.50 494.08,99.50 464.08,99.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="479.08" y="113.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<text x="300.54" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
+<text x="300.54" y="395.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
+<text x="74.50" y="208.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="526.58" y="208.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<text x="122.00" y="73.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">konfor göstergesi Ø8 kuşgözü</text>
+<polyline points="150.54,229.00 450.54,229.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="150.54,229.00 156.18,231.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="150.54,229.00 156.18,226.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="450.54,229.00 444.90,226.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="450.54,229.00 444.90,231.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="300.54" y="194.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S3</text>
+<text x="300.54" y="199.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde (iki uzun yan + üst)</text>
+<text x="300.54" y="205.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="300.54" y="211.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="300.54" y="216.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="300.54" y="222.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda cep, gösterge ve sap yerleri işaretli</text>
 </svg>

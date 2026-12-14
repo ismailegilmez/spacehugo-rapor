@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274.0 149.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184.0 144.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="21.21,147.00 252.79,147.00 258.22,146.14 263.83,143.28 268.28,138.83 271.14,133.22 272.00,127.79 272.00,21.21 271.14,15.78 268.28,10.17 263.83,5.72 258.22,2.86 252.79,2.00 21.21,2.00 15.78,2.86 10.17,5.72 5.72,10.17 2.86,15.78 2.00,21.21 2.00,127.79 2.86,133.22 5.72,138.83 10.17,143.28 15.78,146.14" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="22.00,137.00 252.00,137.00 255.09,136.51 257.88,135.09 260.09,132.88 261.51,130.09 262.00,127.00 262.00,22.00 261.51,18.91 260.09,16.12 257.88,13.91 255.09,12.49 252.00,12.00 22.00,12.00 18.91,12.49 16.12,13.91 13.91,16.12 12.49,18.91 12.00,22.00 12.00,127.00 12.49,130.09 13.91,132.88 16.12,135.09 18.91,136.51" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="162.00,112.00 162.00,37.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="162.00,112.00 164.06,106.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="162.00,112.00 159.94,106.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="162.00,37.00 159.94,42.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="162.00,37.00 164.06,42.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="127.00" y="61.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S6</text>
-<text x="127.00" y="67.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gizlilik perdesi</text>
-<text x="127.00" y="73.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
-<text x="127.00" y="78.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="127.00" y="84.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="127.00" y="90.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Kumaş + astar; yukarı sarılır, iki deri kayış ve gizli mıknatısla tutturulur; uyurken indirilir (karanlık köpeği sakinleştirir)</text>
+<polygon points="2.00,142.00 182.00,142.00 182.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,132.00 172.00,132.00 172.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="117.00,108.00 117.00,36.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="117.00,108.00 119.06,102.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="117.00,108.00 114.94,102.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="117.00,36.00 114.94,41.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="117.00,36.00 119.06,41.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="82.00" y="62.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S6</text>
+<text x="82.00" y="67.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Arka pencere filesi</text>
+<text x="82.00" y="73.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Evcil file × 1</text>
+<text x="82.00" y="79.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="82.00" y="84.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Pencereden 15 mm taşar; bu pencere hiçbir mevsimde örtülmez (sürekli hava girişi)</text>
 </svg>

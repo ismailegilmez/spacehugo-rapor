@@ -221,85 +221,123 @@ def atlas_flats():
 
 
 
-def sirius_flats():
-    W, H, D, RT, RB, HZ = 390, 225, 270, 40, 20, 110
-    ww, wh, wy = 240, 115, 55
-    f = View("Önden (yan uzun yüz)", W + 120, H + 150)
-    x, y = 60, 130
-    handle(f, x + W / 2 - 115, x + W / 2 + 115, y + 4, 90)
-    f.rrect(x, y, W, H, RT, RB)
-    f.stitch(x, y, W, H, RT, RB)
-    f.rrect(x + (W - ww) / 2, y + H - wy - wh, ww, wh, 8, 8, fill="#e9e9e9", width=1.4)
+def _pet_flats(L, W, H, RT, RB, lid, sirius):
+    """Doctor-bag dog carrier: long side, door end (door shut and with the season cover), top, awning open."""
+    HZ, FR = pets.HZ, pets.FRAME
+    lw, ll = lid
+    calls = []
+    # long side
+    f = View("Önden (uzun yan)", L + 120, H + 170)
+    x, y = 60, 150
+    handle(f, x + L / 2 - 95, x + L / 2 + 95, y + 14, 95, tube=not sirius)
+    f.rrect(x, y, L, H, 22, 10)
+    f.stitch(x, y, L, H, 22, 10)
+    a = H - RT - HZ
+    py = y + 30
+    f.rrect(x + 70, py + 12, L - 140, a - 45, 4, 4, width=1)
+    f.zip_line([(x + 74, py + 12), (x + L - 74, py + 12)], width=3)
+    f.path(f"M{x + L / 2 + (140 if not sirius else 120) + 17:.1f},{y + 22:.1f} a17,17 0 1 0 0.1,0", width=1.4)
+    f.path(f"M{x + L / 2 + (140 if not sirius else 120) + 6:.1f},{y + 22:.1f} a6,6 0 1 0 0.1,0", stroke=SOFT, width=0.6)
+    if sirius:
+        patch(f, x + L - 120, py + a - 70)
+        f.rrect(x, y + H - 24, L, 24, 0, 10, fill="#ddd", width=0.8)
+    else:
+        f.text(x + L / 2, py + a - 50, "spacehugo", 9)
+    for fx in (x + 30, x + L - 30):
+        f.rrect(fx - 6, y + H, 12, 5, 0, 2, fill="#bbb", width=0.6)
+    f.dim((x, y + H + 14), (x + L, y + H + 14), f"{L}", 6)
+    f.dim((x + L + 40, y), (x + L + 40, y + H), f"{H}", 0, vertical=True)
+    f.call(1, (x + L / 2 - 95, y - 50), (x + 20, y - 80))
+    f.call(2, (x + L / 2, py + 12), (x - 30, py + 5))
+    f.call(3, (x + L / 2 + (140 if not sirius else 120), y + 22), (x + L - 10, y - 40))
+    f.call(4, (x + L - 95, py + a - 60) if sirius else (x + L / 2, py + a - 53), (x + L + 25, py + a - 20))
+    # door end
+    d = View("Yan kapı (uç)", 2 * W + 130, H + 170)
+    dx, dy = 40, 150
+    d.rrect(dx, dy, W, H, RT, RB)
+    d.rrect(dx + FR, dy + FR, W - 2 * FR, H - 2 * FR - 15, max(RT - FR, 4), 4, fill="#e9e9e9", width=1.3)
+    for i in range(1, 10):
+        xx = dx + FR + i * (W - 2 * FR) / 10
+        d.line([(xx, dy + FR + 6), (xx, dy + H - FR - 21)], stroke=SOFT, width=0.4)
+    d.zip_line(edge_from(dx + 3, dy + 3, W - 6, H - 6, RT - 3, HZ - 3))
+    d.line([(dx, dy + H - HZ), (dx + W, dy + H - HZ)], stroke=SOFT, width=0.6, dash="4 3")
+    d.dim((dx, dy + H + 14), (dx + W, dy + H + 14), f"{W}", 6)
+    d.dim((dx - 22, dy + H - HZ), (dx - 22, dy + H), f"{HZ}", 0, vertical=True)
+    d.call(5, (dx + W / 2, dy + H / 2), (dx + W / 2, dy - 30))
+    d.call(6, (dx + W - 4, dy + H / 2), (dx + W + 25, dy + 30))
+    d.call(7, (dx + W / 2, dy + H - HZ / 2), (dx + W / 2 + 60, dy + H + 40))
+    cx = dx + W + 50
+    d.rrect(cx, dy, W, H, RT, RB, stroke=SOFT, width=0.8)
+    d.rrect(cx + 5, dy + 5, W - 10, H - HZ - 5, max(RT - 5, 4), 8, width=1.3)
+    for i in range(1, 7):
+        yy = dy + 5 + i * (H - HZ - 5) / 7
+        d.line([(cx + 12, yy), (cx + W - 12, yy)], stroke=SOFT, width=0.5)
+    for i in range(1, 6):
+        xx = cx + 5 + i * (W - 10) / 6
+        d.line([(xx, dy + 12), (xx, dy + H - HZ - 6)], stroke=SOFT, width=0.5)
+    d.text(cx + W / 2, dy + H + 22, "mevsim kapağı takılı (kış yüzü)", 8)
+    d.call(8, (cx + W / 2, dy + (H - HZ) / 2), (cx + W / 2, dy - 30))
+    # top
+    t = View("Üstten", L + 100, W + 110)
+    tx, ty = 50, 70
+    t.rrect(tx, ty, L, W, 20, 20)
+    t.stitch(tx, ty, L, W, 20, 20)
+    ox, oy = tx + (L - ll) / 2, ty + (W - lw) / 2
+    r = lw / 2 - 15
+    t.rrect(ox, oy, ll, lw, r, r, fill="#e9e9e9", width=1.3)
     for i in range(1, 12):
-        f.line([(x + (W - ww) / 2 + i * ww / 12, y + H - wy - wh), (x + (W - ww) / 2 + i * ww / 12, y + H - wy)], stroke=SOFT, width=0.4)
-    f.rrect(x + (W - ww) / 2 - 5, y + H - wy - wh - 22, ww + 10, 16, 8, 8, width=1)
-    f.rrect(x, y + H - 22, W, 22, 0, RB, fill="#ddd", width=0.8)
-    patch(f, x + W - 90, y + H - 42)
-    f.dim((x, y + H + 12), (x + W, y + H + 12), f"{W}", 6)
-    f.dim((x + W + 40, y), (x + W + 40, y + H), f"{H}", 0, vertical=True)
-    f.call(1, (x + W / 2, y + H - wy - wh / 2), (x - 35, y + H - wy - wh / 2))
-    f.call(2, (x + W / 2 + 60, y + H - wy - wh - 14), (x + W / 2 + 130, y - 20))
-    f.call(3, (x + W / 2 - 115, y - 40), (x + 20, y - 70))
-    f.call(4, (x + W - 70, y + H - 32), (x + W + 30, y + H + 30))
-    f.call(5, (x + 40, y + H - 10), (x - 30, y + H + 30))
-    s = View("Yandan (uç)", D + 90, H + 150)
-    sx, sy = 45, 130
-    s.rrect(sx, sy, D, H, RT, RB)
-    s.rrect(sx + 6, sy + 4, D - 12, H - HZ - 4, RT - 6, 0, fill="#e9e9e9", width=0.8)
-    s.zip_line([(sx + D / 2, sy + H - HZ), (sx + D / 2, sy)])
-    s.dim((sx, sy + H + 12), (sx + D, sy + H + 12), f"{D}", 6)
-    s.dim((sx + D + 28, sy + H - HZ), (sx + D + 28, sy + H), f"{HZ}", 0, vertical=True)
-    s.call(6, (sx + D / 2, sy + 30), (sx + D + 20, sy - 10))
-    s.call(7, (sx + 30, sy + 40), (sx - 25, sy + 20))
-    b = View("Arkadan", W + 100, H + 120)
-    bx, by = 50, 100
-    b.rrect(bx, by, W, H, RT, RB)
-    b.rrect(bx, by + H - 60 - 105, W, 105, 0, 0, width=0.9)
-    b.zip_line([(bx + 4, by + H - 150), (bx + 4, by + H - 70)], width=3)
-    b.zip_line([(bx + W - 4, by + H - 150), (bx + W - 4, by + H - 70)], width=3)
-    b.call(8, (bx + W / 2, by + H - 110), (bx + W / 2, by - 15))
-    calls = [(1, "Evcil file pencere, kenarı vegan deri biyeli"), (2, "Gizlilik perdesi: yukarı sarılır, deri kayış + mıknatıs"),
-             (3, "Vegan deri saplar (6 mm EVA), üstte çıtçıtlı birleşim kuşağı"), (4, "Marka yaması"),
-             (5, "Taban deri kaplaması, altında 4 metal ayak"),
-             (6, "#8 YKK metal fermuar, iki sürgü; üstten iki uca 110 mm'ye iner, çekecekler deri tırnağa kilitlenir"),
-             (7, "File üst ve uçlar: üç yönden havalandırma (THY şartı)"),
-             (8, "Bavul kolu geçişi; iki ucu fermuarla kapanınca evrak cebi")]
-    return [f.svg(), s.svg(), b.svg()], calls
+        xx = ox + i * ll / 12
+        t.line([(xx, oy + 8), (xx, oy + lw - 8)], stroke=SOFT, width=0.4)
+    t.zip_line([(ox + r, oy - 4), (ox + ll - r, oy - 4)], width=3)
+    t.line([(ox + r, oy + lw + 3), (ox + ll - r, oy + lw + 3)], stroke=ACC, width=1, dash="5 3")
+    for hx in (tx + L / 2 - 95, tx + L / 2 + 95):
+        t.line([(hx, ty - 6), (hx, ty + W + 6)], width=5)
+        t.line([(hx, ty - 6), (hx, ty + W + 6)], width=3, stroke="#fff")
+    t.dim((tx, ty + W + 14), (tx + L, ty + W + 14), f"{L}", 6)
+    t.dim((tx + L + 26, ty), (tx + L + 26, ty + W), f"{W}", 0, vertical=True)
+    t.call(9, (ox + ll / 2, oy + lw / 2), (tx + 30, ty - 30))
+    t.call(10, (ox + ll - r - 20, oy + lw + 3), (tx + L - 30, ty + W + 40))
+    # awning open
+    a2 = View("Tente açık (yaz)", L + 100, H + 210)
+    ax, ay = 50, 190
+    a2.rrect(ax, ay, L, H, 22, 10, stroke=SOFT, width=0.9)
+    vx0, vx1, vy = ax + (L - ll) / 2 - 5, ax + (L + ll) / 2 + 5, ay - 110
+    a2.line([(ax + (L - ll) / 2, ay + 2), (ax + (L + ll) / 2, ay + 2)], stroke=SOFT, width=2, dash="2 2")
+    a2.rrect(vx0, vy - 8, vx1 - vx0, 10, 5, 5, width=1.5)
+    for sx in (vx0 + 30, vx1 - 30):
+        a2.line([(sx, ay + 2), (sx + (8 if sx > ax + L / 2 else -8), vy + 2)], stroke=ACC, width=1.6)
+    a2.dim((vx1 + 30, vy), (vx1 + 30, ay), "~110", 0, vertical=True)
+    a2.call(11, (vx0 + 30, (ay + vy) / 2), (ax - 20, vy))
+    calls = [(1, "Vegan deri saplar" + (" (6 mm EVA), üstte çıtçıtlı birleşim kuşağı" if sirius else ", yuvarlak (içi Ø10 kordon)")),
+             (2, "Ön cep" + (", #5 YKK metal fermuar" if sirius else ", gizli mıknatıslı")),
+             (3, "Konfor göstergesi Ø35: rakamsız üç bölge (soğuk / uygun / sıcak), sonda içeriyi ölçer"),
+             (4, "Marka yaması" if sirius else "Logo (L1/L2/L3 seçeneği)"),
+             (5, f"Yan kapı: {FR} mm vegan deri çerçeve, evcil file"),
+             (6, f"#8 YKK metal kapı fermuarı, iki sürgü; üstten iki yana {HZ} mm'ye iner, çekecekler deri tırnağa kilitlenir"),
+             (7, "Alt bant = menteşe: kapı rampa gibi yere iner"),
+             (8, "Mevsim kapağı: 6 gizli mıknatıs; kış yüzü kapitone yalıtımlı, yaz yüzü ısı yansıtan delikli"),
+             (9, f"Üst kapak: file {ll} × {lw}, 3/4 çevresi #5 metal fermuar; köpek üstten alınır"),
+             (10, "Menteşe kenarı: tente buraya dikili"),
+             (11, "Güneş tentesi: iki katlanır kol, ~110 mm; kışın fileye yatar, mıknatısla kapanır")]
+    if sirius:
+        b = View("Arkadan (uzun yan)", L + 100, H + 120)
+        bx, by = 50, 100
+        b.rrect(bx, by, L, H, 22, 10)
+        b.rrect(bx, by + 40, L, 105 - 25, 0, 0, width=0.9)
+        b.zip_line([(bx + 4, by + 45), (bx + 4, by + 115)], width=3)
+        b.zip_line([(bx + L - 4, by + 45), (bx + L - 4, by + 115)], width=3)
+        b.call(12, (bx + L / 2, by + 80), (bx + L / 2, by - 15))
+        calls.append((12, "Bavul kolu geçişi; iki ucu fermuarla kapanınca evrak cebi"))
+        return [f.svg(), d.svg(), t.svg(), a2.svg(), b.svg()], calls
+    return [f.svg(), d.svg(), t.svg(), a2.svg()], calls
+
+
+def sirius_flats():
+    return _pet_flats(390, 270, 225, 50, 20, (150, 240), True)
 
 
 def lyra_flats():
-    W, H, D, RT, RB, HZ = 380, 270, 190, 90, 25, 150
-    f = View("Önden", W + 100, H + 160)
-    x, y = 50, 140
-    handle(f, x + W / 2 - 60, x + W / 2 + 60, y + 4, 105, tube=True)
-    f.rrect(x, y, W, H, RT, RB)
-    f.stitch(x, y, W, H, RT, RB)
-    f.rrect(x + (W - 240) / 2, y + H - 160, 240, 130, 0, 10, width=1.5)
-    f.text(x + W / 2, y + H - 175, "spacehugo", 9)
-    f.dim((x, y + H + 12), (x + W, y + H + 12), f"{W}", 6)
-    f.dim((x + W + 30, y), (x + W + 30, y + H), f"{H}", 0, vertical=True)
-    f.call(1, (x + W / 2 - 60, y - 60), (x + 20, y - 90))
-    f.call(2, (x + W / 2, y + H - 100), (x - 30, y + H - 100))
-    f.call(3, (x + W / 2, y + H - 178), (x + W / 2 + 120, y + 40))
-    s = View("Yandan", D + 90, H + 160)
-    sx, sy = 45, 140
-    s.rrect(sx, sy, D, H, 20, RB)
-    s.rrect(sx + 6, sy + 4, D - 12, H - HZ - 4, 16, 0, fill="#e9e9e9", width=0.8)
-    s.zip_line([(sx + D / 2, sy + H - HZ), (sx + D / 2, sy)])
-    d_ring(s, sx + D / 2, sy + H - HZ + 20, 1)
-    s.dim((sx, sy + H + 12), (sx + D, sy + H + 12), f"{D}", 6)
-    s.call(4, (sx + D / 2, sy + 30), (sx + D + 20, sy - 10))
-    s.call(5, (sx + D / 2, sy + H - HZ + 20), (sx + D + 20, sy + H - HZ + 40))
-    b = View("Arkadan", W + 100, H + 120)
-    bx, by = 50, 100
-    b.rrect(bx, by, W, H, RT, RB)
-    b.rrect(bx + (W - 220) / 2, by + H - 60 - 110, 220, 110, 8, 8, fill="#e9e9e9", width=1.4)
-    b.call(6, (bx + W / 2, by + H - 115), (bx - 30, by + 40))
-    calls = [(1, "Yuvarlak vegan deri saplar (içi Ø10 kordon)"), (2, "Ön dış cep, gizli mıknatıslı"),
-             (3, "Logo (L1/L2/L3 seçeneği)"),
-             (4, "File üst bant, #8 YKK metal fermuar; açılınca köpek başını çıkarır, emniyet kordonu atlamayı önler"),
-             (5, "D halka, çıkarılabilir deri omuz askısı"), (6, "Arka file pencere, deri biyeli")]
-    return [f.svg(), s.svg(), b.svg()], calls
+    return _pet_flats(420, 250, 280, 80, 25, (140, 260), False)
 
 FLATS = {
     "orbit": lambda: orbit_flats(False), "orbit-lux": lambda: orbit_flats(True),

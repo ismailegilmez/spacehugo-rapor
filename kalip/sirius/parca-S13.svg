@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374.0 254.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254.0 374.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="12.00,252.00 362.00,252.00 365.09,251.51 367.88,250.09 370.09,247.88 371.51,245.09 372.00,242.00 372.00,12.00 371.51,8.91 370.09,6.12 367.88,3.91 365.09,2.49 362.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,242.00 2.49,245.09 3.91,247.88 6.12,250.09 8.91,251.51" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="212.00,202.00 212.00,52.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="212.00,202.00 214.06,196.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="212.00,202.00 209.94,196.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="212.00,52.00 209.94,57.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="212.00,52.00 214.06,57.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="177.00" y="117.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S13</text>
-<text x="177.00" y="122.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yastık dolgusu</text>
-<text x="177.00" y="128.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm × 1</text>
-<text x="177.00" y="134.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="177.00" y="139.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm; dikiş payı yok</text>
+<polygon points="12.00,372.00 242.00,372.00 245.09,371.51 247.88,370.09 250.09,367.88 251.51,365.09 252.00,362.00 252.00,12.00 251.51,8.91 250.09,6.12 247.88,3.91 245.09,2.49 242.00,2.00 12.00,2.00 8.91,2.49 6.12,3.91 3.91,6.12 2.49,8.91 2.00,12.00 2.00,362.00 2.49,365.09 3.91,367.88 6.12,370.09 8.91,371.51" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="152.00,298.00 152.00,76.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,298.00 154.06,292.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,298.00 149.94,292.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,76.00 149.94,81.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="152.00,76.00 154.06,81.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="117.00" y="177.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S13</text>
+<text x="117.00" y="182.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Yastık dolgusu</text>
+<text x="117.00" y="188.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm × 1</text>
+<text x="117.00" y="194.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="117.00" y="199.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Hafızalı köpük 10 mm; dikiş payı yok</text>
 </svg>

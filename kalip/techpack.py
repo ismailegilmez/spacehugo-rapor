@@ -112,7 +112,7 @@ def techpack(meta, d):
     W, H = d["sheet"]
     page = f"""<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Spacehugo · {e(meta['name'])} · Teknik föy v2.1</title>
+<title>Spacehugo · {e(meta['name'])} · Teknik föy v{VERSION}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>{CSS}</style></head><body><main>
 <nav class="top"><a href="../">← Bütün kalıplar</a><a href="../../">Ana rapor</a></nav>
@@ -202,9 +202,13 @@ FAMILY = """<div class="box"><b>Aile özellikleri (v2.1, bütün modellerde).</b
 termal (folyolu) biberon bölmesi; biberonlardan ayrı, içi silinebilir emzik cebi; kirli bezler için içi su geçirmez,
 fermuarlı, çıkarılabilir torba; telefon cebinin arkasında manyetik kablosuz powerbank için şarj cebi. Logo ve
 fermuar çekeceği maliyete göre seçilir (bölüm 5'in altındaki seçenek tablosu).</div>"""
-PETBOX = """<div class="box"><b>Spacehugo Pets.</b> Çıkarılabilir taban levhası (kendi kılıfında) ve makinede yıkanan peluş
-yastık; iç emniyet kordonu ve fırdöndü kanca; köpeğin burnuyla açamayacağı, deri tırnağa kilitlenen fermuar çekecekleri;
-evcil file (tırnağa dayanıklı). Havayolu ölçüleri ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
+PETBOX = """<div class="box"><b>Spacehugo Pets (v2.2).</b> Doktor çantası formu, iki açılış: <b>yan kapı</b> (uç panel,
+üstten iki yana fermuar, alt bant menteşe, rampa gibi yere iner) ve <b>üst kapak</b> (oval file, 3/4 fermuar). İklim: çift yüzlü
+mıknatıslı <b>mevsim kapağı</b> (kış: kapitone yalıtımlı, yaz: ısı yansıtan delikli); üst kapakta <b>güneş tentesi</b> (yazın
+katlanır kollarla gölge, kışın kapanır); dışta <b>konfor göstergesi</b> (içerinin sıcaklığı, rakamsız üç bölge); <b>kış
+yuvası</b> (çıkarılabilir termal iç duvar, peluş battaniye kapağı, yastık altında iklim pedi cebi: yazın serinletici jel,
+kışın yalıtım pedi). Arka uçtaki file pencere hiç örtülmez. Ayrıca çıkarılabilir taban levhası, yıkanan peluş yastık, iç
+emniyet kordonu, kilitlenen fermuar çekecekleri. Havayolu ölçüleri ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
 
 def index(results):
     rows = []
