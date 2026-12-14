@@ -137,4 +137,4 @@ def build():
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
     return signature.apply(data, "N", W, RB, D, lo, "shell", kind="backpack", base_trim=True, weight_g=1000,
-                           zips=5, H=H)
+                           zips=5, H=H, back=back)

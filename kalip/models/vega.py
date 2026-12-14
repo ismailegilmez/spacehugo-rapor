@@ -138,4 +138,4 @@ def build():
     assumptions.append("v2: püsküller kaldırıldı, yerine ince deri çekecek kuyrukları; alt açma pedi hafızalı köpüklü.")
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
-    return signature.apply(data, "V", W, RB, D, lo, "pu", kind="backpack", mat=False, weight_g=1200, zips=6, H=H)
+    return signature.apply(data, "V", W, RB, D, lo, "pu", kind="backpack", mat=False, weight_g=1200, zips=6, H=H, back=back)

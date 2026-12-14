@@ -6,7 +6,12 @@ apply(data, ...) adds to a model's build result:
   - the set: padded changing mat with memory foam (diaper bags), stroller straps, key leash,
   - a natural cotton dust bag cut from two panels,
   - the premium hardware wording (YKK metal light-gold zips, engraved pulls, metal buckles),
-  - the extra sewing steps, the packaging list and the target weight row."""
+  - the extra sewing steps, the packaging list and the target weight row.
+v2.1 (owner's list, 2026-12-14) adds the family features every bag must have, only where the model lacks them:
+  - a luggage sleeve on the back, stroller straps (lunch bags too),
+  - an insulated bottle pocket, a separate hygienic pacifier pocket, a removable wet bag for used nappies,
+  - a charging sleeve behind the phone pocket for a magnetic wireless power bank (Qi2 / MagSafe type),
+  - the logo and zip-pull options by cost (data["options"])."""
 import math
 
 from core import Piece, rect
@@ -42,6 +47,34 @@ PACKAGING = [
 ]
 
 
+# logo and zip-pull options, cheapest first; prices come from the workshop's and suppliers' quotes
+OPTIONS = [
+    dict(feature="Logo", code="L1", name="Deri yama (standart, şu anki)",
+         spec="Krem vegan deri yama 45 × 22 mm, renksiz kabartma (blind deboss) \"spacehugo\", dört kenardan dikiş",
+         cost="En düşük. Bir kez kabartma klişesi.", where="Bütün modeller"),
+    dict(feature="Logo", code="L2", name="Doğrudan baskı (Vikose tarzı)",
+         spec="Gövde panelinin kendisine küçük logo: vegan deride açık altın ya da renksiz sıcak varak, kumaşta ton sür ton "
+              "serigrafi; 50 × 12 mm. Kesimden sonra, dikimden önce panele basılır",
+         cost="Düşük-orta. Varak klişesi ya da serigrafi kalıbı; fire riski (hatalı baskıda panel atılır).",
+         where="Bütün modeller; vegan deri gövdede en şık sonuç"),
+    dict(feature="Logo", code="L3", name="Metal logo plakası (MCD BAG tarzı)",
+         spec="Çinko döküm plaka 40 × 10 mm, açık altın (mat), içi oyma \"spacehugo\"; arkasında 2 tırnak, gövdeye "
+              "tela + pul ile kilitlenir. Plakanın arkasına 30 × 50 mm takviye tela",
+         cost="En yüksek. Döküm kalıbı + en az sipariş adedi; adet fiyatı yüksek.", where="Lux modeller için önerilir"),
+    dict(feature="Fermuar çekeceği", code="Z1", name="Standart sürgü + vegan deri kuyruk (şu anki görünüm)",
+         spec="YKK metal sürgünün kendi çekeceği, açık altın; ucunda 12 × 70 mm vegan deri kuyruk, kenar boyalı",
+         cost="Düşük. Kalıp yok.", where="Bütün modeller"),
+    dict(feature="Fermuar çekeceği", code="Z2", name="Logolu metal çekecek (MCD BAG tarzı)",
+         spec="Özel döküm çinko çekecek 35 × 10 mm, açık altın (mat), üzerinde gravür \"spacehugo\"; deri yok",
+         cost="Orta-yüksek. Döküm kalıbı + en az sipariş adedi; çekecek başına adet fiyatı.",
+         where="Lux modeller ve ana bölme fermuarları için önerilir"),
+]
+CHARGE_NOTE = ("Telefon cebinin çanta tarafındaki iç yüzüne, cebin dibinden 25 mm yukarıdan başlayarak dikilir; "
+               "manyetik kablosuz powerbank (Qi2 / MagSafe tipi) buraya girer, telefon cebe konunca arkası ona yaslanır. "
+               "Telefonla powerbank arasında yalnız 2 kat ince kumaş kalır (toplam ≤ 2 mm): burada folyo, köpük, tela, "
+               "mıknatıs, metal YOK, çünkü kablosuz şarjı keser. Powerbank çanta ile satılmaz.")
+
+
 def feet_marks(lo, lower_len, W, rb, D):
     """Four feet on the flat base of the lower gusset, 30 mm in from the base corners."""
     half = W / 2 - rb - 30
@@ -52,7 +85,7 @@ def feet_marks(lo, lower_len, W, rb, D):
 
 
 def apply(data, prefix, W, rb, D, lo, shell, kind="backpack", mat=True, base_trim=False, weight_g=None,
-          zips=1, H=None):
+          zips=1, H=None, back=None):
     pieces, strips, hw, seq, pom = (data[k] for k in ("pieces", "strips", "hardware", "sequence", "pom"))
 
     for h in hw:
@@ -87,15 +120,62 @@ def apply(data, prefix, W, rb, D, lo, shell, kind="backpack", mat=True, base_tri
             strips.append(dict(name="Ped biyesi", material="Biye 25 mm, gövde rengi", size="25 × 1950 mm", qty=1,
                                note="Pedin çevresi + 30 mm"))
             pom.append(("Alt açma pedi (açık)", "600 × 340", 5))
-        strips.append(dict(name="Puset askısı", material="Vegan deri, iki kat, kenar boyalı", size="25 × 240 mm (bitmiş)",
-                           qty=2, note="Uçlarında fırdöndü kanca; çantanın sap köklerindeki D halkalara takılır"))
         strips.append(dict(name="Anahtar kordonu", material="Kolon 15 mm, gövde rengi", size="15 × 300 mm", qty=1,
                            note="İç cebin yanına dikilir, ucunda küçük fırdöndü kanca"))
-        hw += [dict(name="Fırdöndü kanca (puset askısı)", spec="20 mm, çinko alaşım, açık altın (mat)", qty=4,
-                    note="Her askının iki ucuna"),
-               dict(name="Küçük fırdöndü kanca", spec="12 mm, açık altın", qty=1, note="Anahtar kordonu"),
+        hw += [dict(name="Küçük fırdöndü kanca", spec="12 mm, açık altın", qty=1, note="Anahtar kordonu"),
                dict(name="Mıknatıslı çıtçıt", spec="18 mm, gizli (kumaş içine)", qty=1,
                     note="Islak mendil cebi kapağı")]
+
+    names = " ".join([pc.name.lower() for pc in pieces] + [x["name"].lower() for x in strips])
+    has_foil = any(m == "foil" for pc in pieces for m, _ in pc.cuts)
+    # stroller straps: every bag hangs on a pram
+    strips.append(dict(name="Puset askısı", material="Vegan deri, iki kat, kenar boyalı", size="25 × 240 mm (bitmiş)",
+                       qty=2, note="Uçlarında fırdöndü kanca; çantanın sap köklerindeki D halkalara takılır"))
+    hw.append(dict(name="Fırdöndü kanca (puset askısı)", spec="20 mm, çinko alaşım, açık altın (mat)", qty=4,
+                   note="Her askının iki ucuna"))
+    # luggage sleeve: every bag slides over a suitcase handle
+    if "bavul" not in names:
+        sh = 80 if kind == "lunch" else 105
+        y0 = 50 if kind == "lunch" else 90
+        pieces.append(flat_piece(f"{prefix}25", "Bavul kolu geçişi", W, sh, [(shell, 1)],
+                                 note=f"Üst ve alt kenarı 10 mm kıvırıp çıkın; arka panele işaretten iki yatay dikişle, yanları "
+                                      f"körük dikişine; içinden {sh - 25} mm yüksekliğinde açıklık kalır (bavul kolu girsin)"))
+        if back is not None:
+            back.box_mark("bavul kolu geçişi", 0, y0, W, sh - 25)
+        seq.insert(1, "Bavul kolu geçişi: kenarlarını kıvırıp çıkın, arka paneldeki işarete üst ve alt kenardan dikin; "
+                      "yan kenarlar körük dikişine girer.")
+    if kind == "backpack":
+        # insulated bottle pocket where the model has none
+        if not has_foil:
+            pieces.append(flat_piece(f"{prefix}26", "Termal biberon cebi (2 bölme)", 220, 180, [("lining", 1), ("foil", 1)],
+                                     note="Astar + folyo üst kenardan birleştirilir, 20 mm lastik kanalı; ortadan bölme dikişi; "
+                                          "arka astara dikilir"))
+            strips.append(dict(name="Termal cep lastiği", material="Lastik 20 mm", size="20 × 150 mm", qty=1, note=""))
+        # pacifier: its own hygienic pocket, apart from bottles and nappies
+        pieces.append(flat_piece(f"{prefix}27", "Emzik cebi", 100, 250, [("lining", 1), ("tpu", 1)],
+                                 note="Ortadan katlanır (100 × 120 cep + 10 mm pay); iç yüzü silinebilir TPU; ağzı vegan deri "
+                                      "tırnak + mıknatıslı çıtçıtla kapanır; biberon ceplerinden uzakta, ön astara dikilir"))
+        strips.append(dict(name="Emzik cebi tırnağı", material="Vegan deri, iki kat, kenar boyalı", size="20 × 60 mm", qty=1,
+                           note="Cebin üst ortasına"))
+        hw.append(dict(name="Mıknatıslı çıtçıt (emzik cebi)", spec="14 mm, gizli", qty=1, note="Tırnak ile cep arası"))
+        # used nappies: a removable wet bag where the model has none
+        if "kirli" not in names:
+            pieces.append(Piece(f"{prefix}28", "Kirli bezi torbası (ön/arka)", rect(250, 200, rb=20), [(shell, 2), ("tpu", 2)], SA,
+                                note="Dış kumaş + su geçirmez TPU iç kat; dikişler içeriden su geçirmez bantla kapatılır; "
+                                     "üstte fermuar; yan dikişte 25 mm kulak + çıtçıt, çantanın içindeki D halkaya bağlanır"))
+            hw += [dict(name="Kirli bezi torbası fermuarı", spec="#5 YKK metal diş, açık altın, 260 mm", qty=1, note=""),
+                   dict(name="Dikiş bandı", spec="Su geçirmez TPU dikiş bandı 20 mm", qty=1, note="Torbanın iç dikişleri, ~800 mm")]
+            pom.append(("Kirli bezi torbası", "250 × 200", 3))
+            pull["qty"] += 1
+            seq.insert(len(seq) - 1, "Kirli bezi torbası: fermuarı iki kata dikin, yan ve alt kenarları kapatın, iç dikişlere "
+                                     "TPU dikiş bandını sıcak presle yapıştırın; kulağı ve çıtçıtı takın.")
+        # charging sleeve behind the phone pocket
+        pieces.append(flat_piece(f"{prefix}29", "Şarj cebi (powerbank kılıfı)", 85, 250, [("lining", 1)],
+                                 note="Ortadan katlanır: 85 × 120 kılıf, 75 × 110 mm iç ölçü (çoğu manyetik powerbank "
+                                      "~70 × 105 × 13 mm). " + CHARGE_NOTE))
+        seq.insert(len(seq) - 1, "Şarj cebi: kılıfı katlayıp yanlarını dikin, telefon cebinin çanta tarafındaki iç yüzüne dibinden "
+                                 "25 mm yukarıdan dikin. Araya tela ya da köpük koymayın.")
+    data["options"] = OPTIONS
     cw = W + D + 60
     ch = (H or W) + D // 2 + 80
     dust = flat_piece(f"{prefix}24", "Toz torbası", cw, ch, [("cotton", 2)],

@@ -130,4 +130,4 @@ def build(lux=False):
                        "Orbit renkleri 8 canlı renkten 4 sakin renge indirildi.")
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
-    return signature.apply(data, "A", W, RB, D, lo, shell, kind="lunch", weight_g=420 if lux else 330, zips=2, H=H)
+    return signature.apply(data, "A", W, RB, D, lo, shell, kind="lunch", weight_g=420 if lux else 330, zips=2, H=H, back=back)

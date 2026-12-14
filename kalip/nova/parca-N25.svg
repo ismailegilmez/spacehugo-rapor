@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324.0 129.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,127.00 322.00,127.00 322.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,117.00 312.00,117.00 312.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="187.00,96.00 187.00,33.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,96.00 189.06,90.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,96.00 184.94,90.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,33.00 184.94,38.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="187.00,33.00 189.06,38.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="152.00" y="54.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Nova · N25</text>
+<text x="152.00" y="60.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Bavul kolu geçişi</text>
+<text x="152.00" y="65.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış kumaş × 1</text>
+<text x="152.00" y="71.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="152.00" y="77.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üst ve alt kenarı 10 mm kıvırıp çıkın; arka panele işaretten iki yatay dikişle, yanları körük dikişine; içinden 80 mm yüksekliğinde açıklık kalır (bavul kolu girsin)</text>
+</svg>

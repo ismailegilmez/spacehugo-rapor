@@ -23,7 +23,7 @@
 <polygon points="352.00,432.00 377.00,432.00 377.00,402.00 352.00,402.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="364.50" y="418.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">alt bağlantı</text>
 <polygon points="12.00,232.00 412.00,232.00 412.00,194.00 12.00,194.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="212.00" y="214.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sırt kolonu bandı</text>
+<text x="212.00" y="214.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sırt kolonu bandı = bavul kolu geçişi</text>
 <polygon points="162.00,32.00 262.00,32.00 262.00,12.00 162.00,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="212.00" y="23.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">tutma sapı</text>
 <polyline points="237.00,348.00 237.00,96.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>

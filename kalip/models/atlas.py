@@ -58,7 +58,7 @@ def build():
         back.box_mark("askı üst (38 mm kolon)", x - 19, H - 50, 38, 30)
     for x in (35, W - 60):
         back.box_mark("alt bağlantı", x, 0, 25, 30)
-    back.box_mark("sırt kolonu bandı", 0, 200, W, 38)
+    back.box_mark("sırt kolonu bandı = bavul kolu geçişi", 0, 200, W, 38)
     back.box_mark("tutma sapı", W / 2 - 50, H - 20, 100, 20)
     strap = Piece("T13", "Sırt askısı", rect(65, 420, rb=30, rt=10), [("shell", 4)], SA, mirror=True,
                   note="Her askı için iki kat")
@@ -80,7 +80,7 @@ def build():
         dict(name="Yan cep biyesi", material="Biye 20 mm, gövde rengi", size=f"20 × {binding_length(2 * (D + 30)):.0f} mm",
              qty=1, note="İki cep ağzı"),
         dict(name="Yan cep lastiği", material="Lastik 15 mm", size="15 × 100 mm", qty=2, note="0,6 × 170 mm"),
-        dict(name="Sırt kolonu", material="Vegan deri bant 38 mm, gövde rengi", size=f"38 × {W + 20} mm", qty=1, note="Arka panelde"),
+        dict(name="Sırt kolonu (bavul kolu geçişi)", material="Vegan deri bant 38 mm, gövde rengi", size=f"38 × {W + 20} mm", qty=1, note="Arka panelde; yalnız iki ucundan dikilir, bavul kolu arasından geçer"),
         dict(name="Askı üst kolonu", material="Kolon 38 mm, gövde rengi", size="38 × 100 mm", qty=2, note=""),
         dict(name="Tutma sapı dolgusu", material="EVA 8 mm", size="30 × 180 mm", qty=1, note="T15'in içine"),
         dict(name="Askı ayar kolonu", material="Kolon 25 mm, gövde rengi", size="25 × 500 mm", qty=2, note=""),
@@ -130,4 +130,4 @@ def build():
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
     return signature.apply(data, "T", W, RB, D, lo, "shell", kind="backpack", base_trim=True, weight_g=1050,
-                           zips=3, H=H)
+                           zips=3, H=H, back=back)

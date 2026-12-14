@@ -14,7 +14,7 @@ import render                     # noqa: E402
 from materials import M           # noqa: E402
 import orbit, luna, nova, vega, atlas   # noqa: E402
 
-VERSION = "2.0"
+VERSION = "2.1"
 MODELS = [
     dict(id="luna-lux", name="Luna Lux", old="Bosphore Elegante", type="Bebek bakım sırt çantası", size="400 × 300 × 170",
          colours="kum, kakao, siyah, gül kurusu", build=lambda: luna.build(lux=True)),

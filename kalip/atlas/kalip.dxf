@@ -445,7 +445,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461389.1037847223
+2461389.3573726853
   9
 $TDUCREATE
  40
@@ -453,7 +453,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461389.1037847223
+2461389.3573726853
   9
 $TDUUPDATE
  40
@@ -505,7 +505,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-1B6
+1D7
   9
 $SURFTAB1
  70
@@ -885,11 +885,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{AEA6B0E5-5B01-47C0-A593-6F8C2EB449AF}
+{B3F4540D-7B12-4AA5-B2FF-F5AB7330397B}
   9
 $VERSIONGUID
   2
-{70DA25A2-5597-4102-BB6B-3C05B8D510D5}
+{4F63E8D2-D902-4F5D-B774-492D34A8E43A}
   9
 $EXTNAMES
 290
@@ -3023,7 +3023,7 @@ ACAD
   0
 APPID
   5
-1B3
+1D4
 330
 3
 100
@@ -3037,7 +3037,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-1B4
+1D5
 330
 3
 100
@@ -4691,7 +4691,7 @@ BLOCK_RECORD
 100
 AcDbSymbolTable
  70
-25
+28
   0
 BLOCK_RECORD
   5
@@ -4941,7 +4941,7 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
-ATLAS-T15
+ATLAS-T27
 340
 0
   0
@@ -4955,13 +4955,55 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
+ATLAS-T29
+340
+0
+  0
+BLOCK_RECORD
+  5
+158
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+ATLAS-T15
+340
+0
+  0
+BLOCK_RECORD
+  5
+163
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+ATLAS-T28
+340
+0
+  0
+BLOCK_RECORD
+  5
+16E
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
 ATLAS-T16
 340
 0
   0
 BLOCK_RECORD
   5
-15A
+17B
 330
 9
 100
@@ -4975,7 +5017,7 @@ ATLAS-T8
   0
 BLOCK_RECORD
   5
-165
+186
 330
 9
 100
@@ -4989,7 +5031,7 @@ ATLAS-T9
   0
 BLOCK_RECORD
   5
-170
+191
 330
 9
 100
@@ -5003,7 +5045,7 @@ ATLAS-T4
   0
 BLOCK_RECORD
   5
-18C
+1AD
 330
 9
 100
@@ -5017,7 +5059,7 @@ ATLAS-T21
   0
 BLOCK_RECORD
   5
-197
+1B8
 330
 9
 100
@@ -5031,7 +5073,7 @@ ATLAS-T7
   0
 BLOCK_RECORD
   5
-1A3
+1C4
 330
 9
 100
@@ -13395,7 +13437,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-ATLAS-T15
+ATLAS-T27
  70
 0
  10
@@ -13405,7 +13447,7 @@ ATLAS-T15
  30
 0.0
   3
-ATLAS-T15
+ATLAS-T27
   1
 
   0
@@ -13429,17 +13471,17 @@ AcDbPolyline
  20
 -10.0
  10
-60.0
+110.00000000000001
  20
 -10.0
  10
-60.0
+110.0
  20
-210.0
+260.0
  10
--10.0
+-10.000000000000014
  20
-210.0
+260.0
   0
 LWPOLYLINE
   5
@@ -13461,17 +13503,17 @@ AcDbPolyline
  20
 0.0
  10
-50.0
+100.0
  20
 0.0
  10
-50.0
+100.0
  20
-200.0
+250.0
  10
 0.0
  20
-200.0
+250.0
   0
 LINE
   5
@@ -13485,15 +13527,15 @@ AcDbEntity
 100
 AcDbLine
  10
-25.0
+50.0
  20
 20.0
  30
 0.0
  11
-25.0
+50.0
  21
-180.0
+230.0
  31
 0.0
   0
@@ -13515,9 +13557,9 @@ AcDbText
  30
 0.0
  40
-1.5
+2.2222222222222223
   1
-PIECE NAME: T15 Tutma sap\U+0131
+PIECE NAME: T27 Emzik cebi
 100
 AcDbText
   0
@@ -13535,13 +13577,13 @@ AcDbText
  10
 3.0
  20
-12.25
+13.333333333333334
  30
 0.0
  40
-1.5
+2.2222222222222223
   1
-MATERIAL: D\U+0131\U+015f kuma\U+015f x2
+MATERIAL: Astar x1, Su geçirmez kuma\U+015f x1
 100
 AcDbText
   0
@@ -13559,11 +13601,11 @@ AcDbText
  10
 3.0
  20
-14.5
+16.666666666666668
  30
 0.0
  40
-1.5
+2.2222222222222223
   1
 STYLE NAME: Atlas
 100
@@ -13593,7 +13635,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-ATLAS-T16
+ATLAS-T29
  70
 0
  10
@@ -13603,7 +13645,7 @@ ATLAS-T16
  30
 0.0
   3
-ATLAS-T16
+ATLAS-T29
   1
 
   0
@@ -13627,17 +13669,17 @@ AcDbPolyline
  20
 -10.0
  10
-330.0
+95.0
  20
 -10.0
  10
-330.0
+95.0
  20
-170.0
+260.0
  10
 -10.0
  20
-170.0
+260.0
   0
 LWPOLYLINE
   5
@@ -13659,6 +13701,760 @@ AcDbPolyline
  20
 0.0
  10
+85.0
+ 20
+0.0
+ 10
+85.0
+ 20
+250.0
+ 10
+0.0
+ 20
+250.0
+  0
+LINE
+  5
+152
+330
+14D
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+42.5
+ 20
+20.0
+ 30
+0.0
+ 11
+42.5
+ 21
+230.0
+ 31
+0.0
+  0
+TEXT
+  5
+153
+330
+14D
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+PIECE NAME: T29 \U+015earj cebi (powerbank k\U+0131l\U+0131f\U+0131)
+100
+AcDbText
+  0
+TEXT
+  5
+154
+330
+14D
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+12.833333333333332
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+MATERIAL: Astar x1
+100
+AcDbText
+  0
+TEXT
+  5
+155
+330
+14D
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+15.666666666666666
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+STYLE NAME: Atlas
+100
+AcDbText
+  0
+ENDBLK
+  5
+14F
+330
+14D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+159
+330
+158
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+ATLAS-T15
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+ATLAS-T15
+  1
+
+  0
+LWPOLYLINE
+  5
+15B
+330
+158
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+60.0
+ 20
+-10.0
+ 10
+60.0
+ 20
+210.0
+ 10
+-10.0
+ 20
+210.0
+  0
+LWPOLYLINE
+  5
+15C
+330
+158
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+50.0
+ 20
+0.0
+ 10
+50.0
+ 20
+200.0
+ 10
+0.0
+ 20
+200.0
+  0
+LINE
+  5
+15D
+330
+158
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+25.0
+ 20
+20.0
+ 30
+0.0
+ 11
+25.0
+ 21
+180.0
+ 31
+0.0
+  0
+TEXT
+  5
+15E
+330
+158
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+1.5
+  1
+PIECE NAME: T15 Tutma sap\U+0131
+100
+AcDbText
+  0
+TEXT
+  5
+15F
+330
+158
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+12.25
+ 30
+0.0
+ 40
+1.5
+  1
+MATERIAL: D\U+0131\U+015f kuma\U+015f x2
+100
+AcDbText
+  0
+TEXT
+  5
+160
+330
+158
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+14.5
+ 30
+0.0
+ 40
+1.5
+  1
+STYLE NAME: Atlas
+100
+AcDbText
+  0
+ENDBLK
+  5
+15A
+330
+158
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+164
+330
+163
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+ATLAS-T28
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+ATLAS-T28
+  1
+
+  0
+LWPOLYLINE
+  5
+166
+330
+163
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+24
+ 70
+1
+ 10
+19.60709892992331
+ 20
+-10.0
+ 10
+230.39290107007673
+ 20
+-10.0
+ 10
+234.69787121536152
+ 20
+-9.661191501737063
+ 10
+239.28006525006018
+ 20
+-8.561104044022294
+ 10
+243.63375327953153
+ 20
+-6.7577474158738635
+ 10
+247.65173305542783
+ 20
+-4.295526242474304
+ 10
+251.23506858075623
+ 20
+-1.2350685807562338
+ 10
+254.29552624247424
+ 20
+2.348266944572101
+ 10
+256.7577474158738
+ 20
+6.366246720468279
+ 10
+258.5611040440223
+ 20
+10.719934749939775
+ 10
+259.66119150173705
+ 20
+15.302128784638388
+ 10
+260.0
+ 20
+19.60709892992363
+ 10
+260.0
+ 20
+210.0
+ 10
+-10.0
+ 20
+210.0
+ 10
+-10.0
+ 20
+19.607098929923268
+ 10
+-9.661191501737067
+ 20
+15.302128784638505
+ 10
+-8.561104044022297
+ 20
+10.71993474993984
+ 10
+-6.757747415873866
+ 20
+6.366246720468485
+ 10
+-4.295526242474281
+ 20
+2.3482669445721434
+ 10
+-1.235068580756248
+ 20
+-1.23506858075622
+ 10
+2.3482669445721536
+ 20
+-4.295526242474288
+ 10
+6.366246720468476
+ 20
+-6.757747415873867
+ 10
+10.719934749939842
+ 20
+-8.561104044022297
+ 10
+15.302128784638468
+ 20
+-9.661191501737056
+  0
+LWPOLYLINE
+  5
+167
+330
+163
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+24
+ 70
+1
+ 10
+20.0
+ 20
+0.0
+ 10
+230.0
+ 20
+0.0
+ 10
+233.1286893008046
+ 20
+0.24623318809724282
+ 10
+236.18033988749895
+ 20
+0.9788696740969307
+ 10
+239.07980999479093
+ 20
+2.1798695162326425
+ 10
+241.75570504584945
+ 20
+3.819660112501051
+ 10
+244.14213562373095
+ 20
+5.857864376269051
+ 10
+246.18033988749895
+ 20
+8.244294954150536
+ 10
+247.82013048376734
+ 20
+10.920190005209063
+ 10
+249.02113032590307
+ 20
+13.819660112501051
+ 10
+249.75376681190275
+ 20
+16.871310699195384
+ 10
+250.0
+ 20
+20.0
+ 10
+250.0
+ 20
+200.0
+ 10
+0.0
+ 20
+200.0
+ 10
+0.0
+ 20
+20.0
+ 10
+0.24623318809724282
+ 20
+16.871310699195384
+ 10
+0.9788696740969272
+ 20
+13.819660112501055
+ 10
+2.1798695162326425
+ 20
+10.920190005209067
+ 10
+3.819660112501051
+ 20
+8.24429495415054
+ 10
+5.857864376269045
+ 20
+5.857864376269051
+ 10
+8.244294954150535
+ 20
+3.8196601125010545
+ 10
+10.920190005209061
+ 20
+2.1798695162326425
+ 10
+13.81966011250105
+ 20
+0.9788696740969307
+ 10
+16.87131069919538
+ 20
+0.24623318809724637
+  0
+LINE
+  5
+168
+330
+163
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+125.0
+ 20
+20.0
+ 30
+0.0
+ 11
+125.0
+ 21
+180.0
+ 31
+0.0
+  0
+TEXT
+  5
+169
+330
+163
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+4.0
+  1
+PIECE NAME: T28 Kirli bezi torbas\U+0131 (ön/arka)
+100
+AcDbText
+  0
+TEXT
+  5
+16A
+330
+163
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.0
+ 30
+0.0
+ 40
+4.0
+  1
+MATERIAL: D\U+0131\U+015f kuma\U+015f x2, Su geçirmez kuma\U+015f x2
+100
+AcDbText
+  0
+TEXT
+  5
+16B
+330
+163
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+22.0
+ 30
+0.0
+ 40
+4.0
+  1
+STYLE NAME: Atlas
+100
+AcDbText
+  0
+ENDBLK
+  5
+165
+330
+163
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+16F
+330
+16E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+ATLAS-T16
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+ATLAS-T16
+  1
+
+  0
+LWPOLYLINE
+  5
+171
+330
+16E
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+330.0
+ 20
+-10.0
+ 10
+330.0
+ 20
+170.0
+ 10
+-10.0
+ 20
+170.0
+  0
+LWPOLYLINE
+  5
+172
+330
+16E
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
 320.0
  20
 0.0
@@ -13673,9 +14469,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-152
+173
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13697,9 +14493,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-153
+174
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13721,9 +14517,9 @@ AcDbPolyline
   0
 LINE
   5
-154
+175
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13745,9 +14541,9 @@ AcDbLine
   0
 TEXT
   5
-155
+176
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13769,9 +14565,9 @@ AcDbText
   0
 TEXT
   5
-156
+177
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13793,9 +14589,9 @@ AcDbText
   0
 TEXT
   5
-157
+178
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13817,9 +14613,9 @@ AcDbText
   0
 ENDBLK
   5
-14F
+170
 330
-14D
+16E
 100
 AcDbEntity
   8
@@ -13829,9 +14625,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-15B
+17C
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -13855,9 +14651,9 @@ ATLAS-T8
   0
 LWPOLYLINE
   5
-15D
+17E
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -13887,9 +14683,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15E
+17F
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -13919,9 +14715,9 @@ AcDbPolyline
   0
 LINE
   5
-15F
+180
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -13943,9 +14739,9 @@ AcDbLine
   0
 TEXT
   5
-160
+181
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -13967,9 +14763,9 @@ AcDbText
   0
 TEXT
   5
-161
+182
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -13991,9 +14787,9 @@ AcDbText
   0
 TEXT
   5
-162
+183
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -14015,9 +14811,9 @@ AcDbText
   0
 ENDBLK
   5
-15C
+17D
 330
-15A
+17B
 100
 AcDbEntity
   8
@@ -14027,9 +14823,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-166
+187
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14053,9 +14849,9 @@ ATLAS-T9
   0
 LWPOLYLINE
   5
-168
+189
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14085,9 +14881,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-169
+18A
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14117,9 +14913,9 @@ AcDbPolyline
   0
 LINE
   5
-16A
+18B
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14141,9 +14937,9 @@ AcDbLine
   0
 TEXT
   5
-16B
+18C
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14165,9 +14961,9 @@ AcDbText
   0
 TEXT
   5
-16C
+18D
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14189,9 +14985,9 @@ AcDbText
   0
 TEXT
   5
-16D
+18E
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14213,9 +15009,9 @@ AcDbText
   0
 ENDBLK
   5
-167
+188
 330
-165
+186
 100
 AcDbEntity
   8
@@ -14225,9 +15021,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-171
+192
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14251,9 +15047,9 @@ ATLAS-T4
   0
 LWPOLYLINE
   5
-173
+194
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14283,9 +15079,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-174
+195
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14315,9 +15111,9 @@ AcDbPolyline
   0
 LINE
   5
-175
+196
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14339,9 +15135,9 @@ AcDbLine
   0
 LINE
   5
-176
+197
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14363,9 +15159,9 @@ AcDbLine
   0
 LINE
   5
-177
+198
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14387,9 +15183,9 @@ AcDbLine
   0
 LINE
   5
-178
+199
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14411,9 +15207,9 @@ AcDbLine
   0
 LINE
   5
-179
+19A
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14435,9 +15231,9 @@ AcDbLine
   0
 LINE
   5
-17A
+19B
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14459,9 +15255,9 @@ AcDbLine
   0
 LINE
   5
-17B
+19C
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14483,9 +15279,9 @@ AcDbLine
   0
 LINE
   5
-17C
+19D
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14507,9 +15303,9 @@ AcDbLine
   0
 LINE
   5
-17D
+19E
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14531,9 +15327,9 @@ AcDbLine
   0
 LINE
   5
-17E
+19F
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14555,9 +15351,9 @@ AcDbLine
   0
 POINT
   5
-17F
+1A0
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14573,9 +15369,9 @@ AcDbPoint
   0
 POINT
   5
-180
+1A1
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14591,9 +15387,9 @@ AcDbPoint
   0
 POINT
   5
-181
+1A2
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14609,9 +15405,9 @@ AcDbPoint
   0
 POINT
   5
-182
+1A3
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14627,9 +15423,9 @@ AcDbPoint
   0
 LWPOLYLINE
   5
-183
+1A4
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14659,9 +15455,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-184
+1A5
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14691,9 +15487,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-185
+1A6
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14723,9 +15519,9 @@ AcDbPolyline
   0
 LINE
   5
-186
+1A7
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14747,9 +15543,9 @@ AcDbLine
   0
 TEXT
   5
-187
+1A8
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14771,9 +15567,9 @@ AcDbText
   0
 TEXT
   5
-188
+1A9
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14795,9 +15591,9 @@ AcDbText
   0
 TEXT
   5
-189
+1AA
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14819,9 +15615,9 @@ AcDbText
   0
 ENDBLK
   5
-172
+193
 330
-170
+191
 100
 AcDbEntity
   8
@@ -14831,9 +15627,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-18D
+1AE
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -14857,9 +15653,9 @@ ATLAS-T21
   0
 LWPOLYLINE
   5
-18F
+1B0
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -14889,9 +15685,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-190
+1B1
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -14921,9 +15717,9 @@ AcDbPolyline
   0
 LINE
   5
-191
+1B2
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -14945,9 +15741,9 @@ AcDbLine
   0
 TEXT
   5
-192
+1B3
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -14969,9 +15765,9 @@ AcDbText
   0
 TEXT
   5
-193
+1B4
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -14993,9 +15789,9 @@ AcDbText
   0
 TEXT
   5
-194
+1B5
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -15017,9 +15813,9 @@ AcDbText
   0
 ENDBLK
   5
-18E
+1AF
 330
-18C
+1AD
 100
 AcDbEntity
   8
@@ -15029,9 +15825,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-198
+1B9
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15055,9 +15851,9 @@ ATLAS-T7
   0
 LWPOLYLINE
   5
-19A
+1BB
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15167,9 +15963,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-19B
+1BC
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15279,9 +16075,9 @@ AcDbPolyline
   0
 LINE
   5
-19C
+1BD
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15303,9 +16099,9 @@ AcDbLine
   0
 LINE
   5
-19D
+1BE
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15327,9 +16123,9 @@ AcDbLine
   0
 TEXT
   5
-19E
+1BF
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15351,9 +16147,9 @@ AcDbText
   0
 TEXT
   5
-19F
+1C0
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15375,9 +16171,9 @@ AcDbText
   0
 TEXT
   5
-1A0
+1C1
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15399,9 +16195,9 @@ AcDbText
   0
 ENDBLK
   5
-199
+1BA
 330
-197
+1B8
 100
 AcDbEntity
   8
@@ -15411,9 +16207,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-1A4
+1C5
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15437,9 +16233,9 @@ ATLAS-T3
   0
 LWPOLYLINE
   5
-1A6
+1C7
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15469,9 +16265,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1A7
+1C8
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15501,9 +16297,9 @@ AcDbPolyline
   0
 LINE
   5
-1A8
+1C9
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15525,9 +16321,9 @@ AcDbLine
   0
 LINE
   5
-1A9
+1CA
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15549,9 +16345,9 @@ AcDbLine
   0
 LINE
   5
-1AA
+1CB
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15573,9 +16369,9 @@ AcDbLine
   0
 LINE
   5
-1AB
+1CC
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15597,9 +16393,9 @@ AcDbLine
   0
 LINE
   5
-1AC
+1CD
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15621,9 +16417,9 @@ AcDbLine
   0
 LINE
   5
-1AD
+1CE
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15645,9 +16441,9 @@ AcDbLine
   0
 TEXT
   5
-1AE
+1CF
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15669,9 +16465,9 @@ AcDbText
   0
 TEXT
   5
-1AF
+1D0
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15693,9 +16489,9 @@ AcDbText
   0
 TEXT
   5
-1B0
+1D1
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15717,9 +16513,9 @@ AcDbText
   0
 ENDBLK
   5
-1A5
+1C6
 330
-1A3
+1C4
 100
 AcDbEntity
   8
@@ -15985,9 +16781,49 @@ AcDbEntity
 100
 AcDbBlockReference
   2
+ATLAS-T27
+ 10
+28.000000000000014
+ 20
+-3164.0
+ 30
+0.0
+  0
+INSERT
+  5
+156
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+ATLAS-T29
+ 10
+166.00000000000003
+ 20
+-3164.0
+ 30
+0.0
+  0
+INSERT
+  5
+161
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
 ATLAS-T15
  10
-28.0
+289.0
  20
 -3114.0
  30
@@ -15995,7 +16831,27 @@ ATLAS-T15
   0
 INSERT
   5
-158
+16C
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+ATLAS-T28
+ 10
+377.0
+ 20
+-3114.0
+ 30
+0.0
+  0
+INSERT
+  5
+179
 330
 17
 100
@@ -16007,15 +16863,15 @@ AcDbBlockReference
   2
 ATLAS-T16
  10
-116.0
+28.0
  20
--3074.0
+-3362.0
  30
 0.0
   0
 INSERT
   5
-163
+184
 330
 17
 100
@@ -16027,15 +16883,15 @@ AcDbBlockReference
   2
 ATLAS-T8
  10
-474.0
+386.0
  20
--3064.0
+-3352.0
  30
 0.0
   0
 INSERT
   5
-16E
+18F
 330
 17
 100
@@ -16047,15 +16903,15 @@ AcDbBlockReference
   2
 ATLAS-T9
  10
-682.0
+594.0
  20
--3064.0
+-3352.0
  30
 0.0
   0
 INSERT
   5
-18A
+1AB
 330
 17
 100
@@ -16069,13 +16925,13 @@ ATLAS-T4
  10
 28.0
  20
--3292.0
+-3540.0
  30
 0.0
   0
 INSERT
   5
-195
+1B6
 330
 17
 100
@@ -16089,13 +16945,13 @@ ATLAS-T21
  10
 28.0
  20
--3470.0
+-3718.0
  30
 0.0
   0
 INSERT
   5
-1A1
+1C2
 330
 17
 100
@@ -16109,13 +16965,13 @@ ATLAS-T7
  10
 561.6637061435918
  20
--3415.0
+-3663.0
  30
 0.0
   0
 INSERT
   5
-1B1
+1D2
 330
 17
 100
@@ -16129,7 +16985,7 @@ ATLAS-T3
  10
 28.0
  20
--3573.5
+-3821.5
  30
 0.0
   0
@@ -17223,7 +18079,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-1B5
+1D6
   0
 DICTIONARYVAR
   5
@@ -17235,7 +18091,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-13T23:29:27.951830+00:00
+1.4.2 @ 2026-12-14T05:34:37.047771+00:00
   0
 VISUALSTYLE
   5
@@ -17939,7 +18795,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-1B5
+1D6
 330
 2D
 100
@@ -17947,7 +18803,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-13T23:29:27.968084+00:00
+1.4.2 @ 2026-12-14T05:34:37.064790+00:00
   0
 ENDSEC
   0

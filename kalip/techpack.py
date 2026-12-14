@@ -112,7 +112,7 @@ def techpack(meta, d):
     W, H = d["sheet"]
     page = f"""<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<title>Spacehugo · {e(meta['name'])} · Teknik föy v2</title>
+<title>Spacehugo · {e(meta['name'])} · Teknik föy v2.1</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>{CSS}</style></head><body><main>
 <nav class="top"><a href="../">← Bütün kalıplar</a><a href="../../">Ana rapor</a></nav>
@@ -133,6 +133,11 @@ biye yok, biyeler gövde renginde; deri detaylarda kenar boyası ve 3,5 mm ton s
 rengi silinebilir imza astar, iç dikiş payları astar renginde biyeyle temiz; tabanda 4 metal ayak; cırt yerine
 gizli mıknatıs; toz torbası ve hediye kutusuyla teslim. Gerekçeler: rakip ve lüks marka araştırması
 (research/premium).</div>
+
+<div class="box"><b>Aile özellikleri (v2.1, bütün modellerde).</b> Bavul koluna geçen arka bant; puset askıları;
+termal (folyolu) biberon bölmesi; biberonlardan ayrı, içi silinebilir emzik cebi; kirli bezler için içi su geçirmez,
+fermuarlı, çıkarılabilir torba; telefon cebinin arkasında manyetik kablosuz powerbank için şarj cebi. Logo ve
+fermuar çekeceği maliyete göre seçilir (bölüm 5'in altındaki seçenek tablosu).</div>
 
 <h2>1. Teknik çizim</h2>
 <div class="flats">{''.join(views)}</div>
@@ -156,6 +161,10 @@ gizli mıknatıs; toz torbası ve hediye kutusuyla teslim. Gerekçeler: rakip ve
 
 <h2>5. Aksesuar listesi</h2>
 {section_table(['Aksesuar', 'Şartname', 'Adet', 'Not'], hw)}
+<h3>Seçenekler: logo ve fermuar çekeceği (maliyete göre, ucuzdan pahalıya)</h3>
+{section_table(['Konu', 'Kod', 'Seçenek', 'Şartname', 'Maliyet', 'Nerede'], [[e(o["feature"]), e(o["code"]), e(o["name"]), e(o["spec"]), e(o["cost"]), e(o["where"])] for o in d.get("options", [])])}
+<p class="kicker">Siparişte her renk için bir logo kodu (L1/L2/L3) ve bir çekecek kodu (Z1/Z2) yazılır. Fiyatlar tedarikçi
+tekliflerinden gelecek; burada yalnız sıralama var.</p>
 
 <h2>6. Dikiş sırası</h2>
 <ol>{seq}</ol>

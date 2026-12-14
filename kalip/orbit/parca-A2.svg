@@ -18,6 +18,8 @@
 <text x="102.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
 <polygon points="199.50,42.00 224.50,42.00 224.50,12.00 199.50,12.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="212.00" y="28.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
+<polygon points="12.00,172.00 302.00,172.00 302.00,117.00 12.00,117.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="157.00" y="145.62" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">bavul kolu geçişi</text>
 <polyline points="182.00,180.00 182.00,54.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="182.00,180.00 184.06,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="182.00,180.00 179.94,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>

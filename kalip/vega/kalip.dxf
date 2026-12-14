@@ -445,7 +445,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461389.1037268518
+2461389.357303241
   9
 $TDUCREATE
  40
@@ -453,7 +453,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461389.1037268518
+2461389.357303241
   9
 $TDUUPDATE
  40
@@ -505,7 +505,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-199
+1C6
   9
 $SURFTAB1
  70
@@ -885,11 +885,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{0A7B69E3-F897-423E-9C2D-B4387B7AA134}
+{D34BDCD5-FD2D-43F1-9D5A-235E9B1F7F20}
   9
 $VERSIONGUID
   2
-{1A6BC443-0A4A-4B66-B07B-E32F00F32E5D}
+{9A436C58-4D3C-46A9-9F71-3E5D5FDCF054}
   9
 $EXTNAMES
 290
@@ -3023,7 +3023,7 @@ ACAD
   0
 APPID
   5
-196
+1C3
 330
 3
 100
@@ -3037,7 +3037,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-197
+1C4
 330
 3
 100
@@ -4691,7 +4691,7 @@ BLOCK_RECORD
 100
 AcDbSymbolTable
  70
-22
+26
   0
 BLOCK_RECORD
   5
@@ -4835,7 +4835,7 @@ VEGA-V2
   0
 BLOCK_RECORD
   5
-EE
+EF
 330
 9
 100
@@ -4849,7 +4849,7 @@ VEGA-V7
   0
 BLOCK_RECORD
   5
-F9
+FA
 330
 9
 100
@@ -4863,7 +4863,7 @@ VEGA-V8
   0
 BLOCK_RECORD
   5
-104
+105
 330
 9
 100
@@ -4877,7 +4877,7 @@ VEGA-V9
   0
 BLOCK_RECORD
   5
-10F
+110
 330
 9
 100
@@ -4891,7 +4891,7 @@ VEGA-V6
   0
 BLOCK_RECORD
   5
-11F
+120
 330
 9
 100
@@ -4905,7 +4905,35 @@ VEGA-V12
   0
 BLOCK_RECORD
   5
-12D
+12E
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+VEGA-V27
+340
+0
+  0
+BLOCK_RECORD
+  5
+139
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+VEGA-V29
+340
+0
+  0
+BLOCK_RECORD
+  5
+144
 330
 9
 100
@@ -4919,7 +4947,7 @@ VEGA-V5
   0
 BLOCK_RECORD
   5
-13D
+154
 330
 9
 100
@@ -4933,7 +4961,21 @@ VEGA-V16
   0
 BLOCK_RECORD
   5
-148
+15F
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+VEGA-V26
+340
+0
+  0
+BLOCK_RECORD
+  5
+16A
 330
 9
 100
@@ -4947,7 +4989,7 @@ VEGA-V4
   0
 BLOCK_RECORD
   5
-163
+185
 330
 9
 100
@@ -4961,7 +5003,7 @@ VEGA-V11
   0
 BLOCK_RECORD
   5
-170
+192
 330
 9
 100
@@ -4975,7 +5017,7 @@ VEGA-V10
   0
 BLOCK_RECORD
   5
-17A
+19C
 330
 9
 100
@@ -4989,7 +5031,21 @@ VEGA-V15
   0
 BLOCK_RECORD
   5
-185
+1A7
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+VEGA-V25
+340
+0
+  0
+BLOCK_RECORD
+  5
+1B2
 330
 9
 100
@@ -11071,9 +11127,41 @@ AcDbPolyline
  20
 30.0
   0
-LINE
+LWPOLYLINE
   5
 E8
+330
+D1
+100
+AcDbEntity
+  8
+8
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+90.0
+ 10
+300.0
+ 20
+90.0
+ 10
+300.0
+ 20
+170.0
+ 10
+0.0
+ 20
+170.0
+  0
+LINE
+  5
+E9
 330
 D1
 100
@@ -11097,7 +11185,7 @@ AcDbLine
   0
 TEXT
   5
-E9
+EA
 330
 D1
 100
@@ -11121,7 +11209,7 @@ AcDbText
   0
 TEXT
   5
-EA
+EB
 330
 D1
 100
@@ -11145,7 +11233,7 @@ AcDbText
   0
 TEXT
   5
-EB
+EC
 330
 D1
 100
@@ -11181,9 +11269,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-EF
+F0
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -11207,9 +11295,9 @@ VEGA-V7
   0
 LWPOLYLINE
   5
-F1
+F2
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -11943,9 +12031,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-F2
+F3
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -12679,9 +12767,9 @@ AcDbPolyline
   0
 LINE
   5
-F3
+F4
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -12703,9 +12791,9 @@ AcDbLine
   0
 TEXT
   5
-F4
+F5
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -12727,9 +12815,9 @@ AcDbText
   0
 TEXT
   5
-F5
+F6
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -12751,9 +12839,9 @@ AcDbText
   0
 TEXT
   5
-F6
+F7
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -12775,9 +12863,9 @@ AcDbText
   0
 ENDBLK
   5
-F0
+F1
 330
-EE
+EF
 100
 AcDbEntity
   8
@@ -12787,9 +12875,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-FA
+FB
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -12813,9 +12901,9 @@ VEGA-V8
   0
 LWPOLYLINE
   5
-FC
+FD
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -12989,9 +13077,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-FD
+FE
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -13165,9 +13253,9 @@ AcDbPolyline
   0
 LINE
   5
-FE
+FF
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -13189,9 +13277,9 @@ AcDbLine
   0
 TEXT
   5
-FF
+100
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -13213,9 +13301,9 @@ AcDbText
   0
 TEXT
   5
-100
+101
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -13237,9 +13325,9 @@ AcDbText
   0
 TEXT
   5
-101
+102
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -13261,9 +13349,9 @@ AcDbText
   0
 ENDBLK
   5
-FB
+FC
 330
-F9
+FA
 100
 AcDbEntity
   8
@@ -13273,9 +13361,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-105
+106
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13299,9 +13387,9 @@ VEGA-V9
   0
 LWPOLYLINE
   5
-107
+108
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13475,9 +13563,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-108
+109
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13651,9 +13739,9 @@ AcDbPolyline
   0
 LINE
   5
-109
+10A
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13675,9 +13763,9 @@ AcDbLine
   0
 TEXT
   5
-10A
+10B
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13699,9 +13787,9 @@ AcDbText
   0
 TEXT
   5
-10B
+10C
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13723,9 +13811,9 @@ AcDbText
   0
 TEXT
   5
-10C
+10D
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13747,9 +13835,9 @@ AcDbText
   0
 ENDBLK
   5
-106
+107
 330
-104
+105
 100
 AcDbEntity
   8
@@ -13759,9 +13847,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-110
+111
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13785,9 +13873,9 @@ VEGA-V6
   0
 LWPOLYLINE
   5
-112
+113
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13817,9 +13905,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-113
+114
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13849,9 +13937,9 @@ AcDbPolyline
   0
 LINE
   5
-114
+115
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13873,9 +13961,9 @@ AcDbLine
   0
 LINE
   5
-115
+116
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13897,9 +13985,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-116
+117
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13921,9 +14009,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-117
+118
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13945,9 +14033,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-118
+119
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13969,9 +14057,9 @@ AcDbPolyline
   0
 LINE
   5
-119
+11A
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -13993,9 +14081,9 @@ AcDbLine
   0
 TEXT
   5
-11A
+11B
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -14017,9 +14105,9 @@ AcDbText
   0
 TEXT
   5
-11B
+11C
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -14041,9 +14129,9 @@ AcDbText
   0
 TEXT
   5
-11C
+11D
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -14065,9 +14153,9 @@ AcDbText
   0
 ENDBLK
   5
-111
+112
 330
-10F
+110
 100
 AcDbEntity
   8
@@ -14077,9 +14165,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-120
+121
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14103,9 +14191,9 @@ VEGA-V12
   0
 LWPOLYLINE
   5
-122
+123
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14135,9 +14223,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-123
+124
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14167,9 +14255,9 @@ AcDbPolyline
   0
 LINE
   5
-124
+125
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14191,9 +14279,9 @@ AcDbLine
   0
 LINE
   5
-125
+126
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14215,9 +14303,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-126
+127
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14239,9 +14327,9 @@ AcDbPolyline
   0
 LINE
   5
-127
+128
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14263,9 +14351,9 @@ AcDbLine
   0
 TEXT
   5
-128
+129
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14287,9 +14375,9 @@ AcDbText
   0
 TEXT
   5
-129
+12A
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14311,9 +14399,9 @@ AcDbText
   0
 TEXT
   5
-12A
+12B
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14335,9 +14423,9 @@ AcDbText
   0
 ENDBLK
   5
-121
+122
 330
-11F
+120
 100
 AcDbEntity
   8
@@ -14347,9 +14435,405 @@ AcDbBlockEnd
   0
 BLOCK
   5
-12E
+12F
 330
-12D
+12E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+VEGA-V27
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+VEGA-V27
+  1
+
+  0
+LWPOLYLINE
+  5
+131
+330
+12E
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+110.00000000000001
+ 20
+-10.0
+ 10
+110.0
+ 20
+260.0
+ 10
+-10.000000000000014
+ 20
+260.0
+  0
+LWPOLYLINE
+  5
+132
+330
+12E
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+100.0
+ 20
+0.0
+ 10
+100.0
+ 20
+250.0
+ 10
+0.0
+ 20
+250.0
+  0
+LINE
+  5
+133
+330
+12E
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+50.0
+ 20
+20.0
+ 30
+0.0
+ 11
+50.0
+ 21
+230.0
+ 31
+0.0
+  0
+TEXT
+  5
+134
+330
+12E
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+2.2222222222222223
+  1
+PIECE NAME: V27 Emzik cebi
+100
+AcDbText
+  0
+TEXT
+  5
+135
+330
+12E
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+13.333333333333334
+ 30
+0.0
+ 40
+2.2222222222222223
+  1
+MATERIAL: Astar x1, Su geçirmez kuma\U+015f x1
+100
+AcDbText
+  0
+TEXT
+  5
+136
+330
+12E
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.666666666666668
+ 30
+0.0
+ 40
+2.2222222222222223
+  1
+STYLE NAME: Vega
+100
+AcDbText
+  0
+ENDBLK
+  5
+130
+330
+12E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+13A
+330
+139
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+VEGA-V29
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+VEGA-V29
+  1
+
+  0
+LWPOLYLINE
+  5
+13C
+330
+139
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+95.0
+ 20
+-10.0
+ 10
+95.0
+ 20
+260.0
+ 10
+-10.0
+ 20
+260.0
+  0
+LWPOLYLINE
+  5
+13D
+330
+139
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+85.0
+ 20
+0.0
+ 10
+85.0
+ 20
+250.0
+ 10
+0.0
+ 20
+250.0
+  0
+LINE
+  5
+13E
+330
+139
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+42.5
+ 20
+20.0
+ 30
+0.0
+ 11
+42.5
+ 21
+230.0
+ 31
+0.0
+  0
+TEXT
+  5
+13F
+330
+139
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+PIECE NAME: V29 \U+015earj cebi (powerbank k\U+0131l\U+0131f\U+0131)
+100
+AcDbText
+  0
+TEXT
+  5
+140
+330
+139
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+12.833333333333332
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+MATERIAL: Astar x1
+100
+AcDbText
+  0
+TEXT
+  5
+141
+330
+139
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+15.666666666666666
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+STYLE NAME: Vega
+100
+AcDbText
+  0
+ENDBLK
+  5
+13B
+330
+139
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+145
+330
+144
 100
 AcDbEntity
   8
@@ -14373,9 +14857,9 @@ VEGA-V5
   0
 LWPOLYLINE
   5
-130
+147
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14565,9 +15049,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-131
+148
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14757,9 +15241,9 @@ AcDbPolyline
   0
 LINE
   5
-132
+149
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14781,9 +15265,9 @@ AcDbLine
   0
 LINE
   5
-133
+14A
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14805,9 +15289,9 @@ AcDbLine
   0
 LINE
   5
-134
+14B
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14829,9 +15313,9 @@ AcDbLine
   0
 LINE
   5
-135
+14C
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14853,9 +15337,9 @@ AcDbLine
   0
 LINE
   5
-136
+14D
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14877,9 +15361,9 @@ AcDbLine
   0
 LINE
   5
-137
+14E
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14901,9 +15385,9 @@ AcDbLine
   0
 TEXT
   5
-138
+14F
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14925,9 +15409,9 @@ AcDbText
   0
 TEXT
   5
-139
+150
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14949,9 +15433,9 @@ AcDbText
   0
 TEXT
   5
-13A
+151
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14973,9 +15457,9 @@ AcDbText
   0
 ENDBLK
   5
-12F
+146
 330
-12D
+144
 100
 AcDbEntity
   8
@@ -14985,9 +15469,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-13E
+155
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15011,9 +15495,9 @@ VEGA-V16
   0
 LWPOLYLINE
   5
-140
+157
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15123,9 +15607,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-141
+158
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15235,9 +15719,9 @@ AcDbPolyline
   0
 LINE
   5
-142
+159
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15259,9 +15743,9 @@ AcDbLine
   0
 TEXT
   5
-143
+15A
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15283,9 +15767,9 @@ AcDbText
   0
 TEXT
   5
-144
+15B
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15307,9 +15791,9 @@ AcDbText
   0
 TEXT
   5
-145
+15C
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15331,9 +15815,9 @@ AcDbText
   0
 ENDBLK
   5
-13F
+156
 330
-13D
+154
 100
 AcDbEntity
   8
@@ -15343,9 +15827,207 @@ AcDbBlockEnd
   0
 BLOCK
   5
-149
+160
 330
-148
+15F
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+VEGA-V26
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+VEGA-V26
+  1
+
+  0
+LWPOLYLINE
+  5
+162
+330
+15F
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+230.0
+ 20
+-10.0
+ 10
+230.0
+ 20
+190.0
+ 10
+-10.0
+ 20
+190.0
+  0
+LWPOLYLINE
+  5
+163
+330
+15F
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+220.0
+ 20
+0.0
+ 10
+220.0
+ 20
+180.0
+ 10
+0.0
+ 20
+180.0
+  0
+LINE
+  5
+164
+330
+15F
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+110.0
+ 20
+20.0
+ 30
+0.0
+ 11
+110.0
+ 21
+160.0
+ 31
+0.0
+  0
+TEXT
+  5
+165
+330
+15F
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+4.0
+  1
+PIECE NAME: V26 Termal biberon cebi (2 bölme)
+100
+AcDbText
+  0
+TEXT
+  5
+166
+330
+15F
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.0
+ 30
+0.0
+ 40
+4.0
+  1
+MATERIAL: Astar x1, Termal astar x1
+100
+AcDbText
+  0
+TEXT
+  5
+167
+330
+15F
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+22.0
+ 30
+0.0
+ 40
+4.0
+  1
+STYLE NAME: Vega
+100
+AcDbText
+  0
+ENDBLK
+  5
+161
+330
+15F
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+16B
+330
+16A
 100
 AcDbEntity
   8
@@ -15369,9 +16051,9 @@ VEGA-V4
   0
 LWPOLYLINE
   5
-14B
+16D
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15401,9 +16083,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14C
+16E
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15433,9 +16115,9 @@ AcDbPolyline
   0
 LINE
   5
-14D
+16F
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15457,9 +16139,9 @@ AcDbLine
   0
 LINE
   5
-14E
+170
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15481,9 +16163,9 @@ AcDbLine
   0
 LINE
   5
-14F
+171
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15505,9 +16187,9 @@ AcDbLine
   0
 LINE
   5
-150
+172
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15529,9 +16211,9 @@ AcDbLine
   0
 LINE
   5
-151
+173
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15553,9 +16235,9 @@ AcDbLine
   0
 LINE
   5
-152
+174
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15577,9 +16259,9 @@ AcDbLine
   0
 LINE
   5
-153
+175
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15601,9 +16283,9 @@ AcDbLine
   0
 LINE
   5
-154
+176
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15625,9 +16307,9 @@ AcDbLine
   0
 LINE
   5
-155
+177
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15649,9 +16331,9 @@ AcDbLine
   0
 LINE
   5
-156
+178
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15673,9 +16355,9 @@ AcDbLine
   0
 POINT
   5
-157
+179
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15691,9 +16373,9 @@ AcDbPoint
   0
 POINT
   5
-158
+17A
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15709,9 +16391,9 @@ AcDbPoint
   0
 POINT
   5
-159
+17B
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15727,9 +16409,9 @@ AcDbPoint
   0
 POINT
   5
-15A
+17C
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15745,9 +16427,9 @@ AcDbPoint
   0
 LWPOLYLINE
   5
-15B
+17D
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15777,9 +16459,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-15C
+17E
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15809,9 +16491,9 @@ AcDbPolyline
   0
 LINE
   5
-15D
+17F
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15833,9 +16515,9 @@ AcDbLine
   0
 TEXT
   5
-15E
+180
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15857,9 +16539,9 @@ AcDbText
   0
 TEXT
   5
-15F
+181
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15881,9 +16563,9 @@ AcDbText
   0
 TEXT
   5
-160
+182
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15905,9 +16587,9 @@ AcDbText
   0
 ENDBLK
   5
-14A
+16C
 330
-148
+16A
 100
 AcDbEntity
   8
@@ -15917,9 +16599,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-164
+186
 330
-163
+185
 100
 AcDbEntity
   8
@@ -15943,9 +16625,9 @@ VEGA-V11
   0
 LWPOLYLINE
   5
-166
+188
 330
-163
+185
 100
 AcDbEntity
   8
@@ -15975,9 +16657,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-167
+189
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16007,9 +16689,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-168
+18A
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16031,9 +16713,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-169
+18B
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16055,9 +16737,9 @@ AcDbPolyline
   0
 LINE
   5
-16A
+18C
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16079,9 +16761,9 @@ AcDbLine
   0
 TEXT
   5
-16B
+18D
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16103,9 +16785,9 @@ AcDbText
   0
 TEXT
   5
-16C
+18E
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16127,9 +16809,9 @@ AcDbText
   0
 TEXT
   5
-16D
+18F
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16151,9 +16833,9 @@ AcDbText
   0
 ENDBLK
   5
-165
+187
 330
-163
+185
 100
 AcDbEntity
   8
@@ -16163,9 +16845,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-171
+193
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16189,9 +16871,9 @@ VEGA-V10
   0
 LWPOLYLINE
   5
-173
+195
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16301,9 +16983,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-174
+196
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16413,9 +17095,9 @@ AcDbPolyline
   0
 TEXT
   5
-175
+197
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16437,9 +17119,9 @@ AcDbText
   0
 TEXT
   5
-176
+198
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16461,9 +17143,9 @@ AcDbText
   0
 TEXT
   5
-177
+199
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16485,9 +17167,9 @@ AcDbText
   0
 ENDBLK
   5
-172
+194
 330
-170
+192
 100
 AcDbEntity
   8
@@ -16497,9 +17179,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-17B
+19D
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16523,9 +17205,9 @@ VEGA-V15
   0
 LWPOLYLINE
   5
-17D
+19F
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16611,9 +17293,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-17E
+1A0
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16699,9 +17381,9 @@ AcDbPolyline
   0
 LINE
   5
-17F
+1A1
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16723,9 +17405,9 @@ AcDbLine
   0
 TEXT
   5
-180
+1A2
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16747,9 +17429,9 @@ AcDbText
   0
 TEXT
   5
-181
+1A3
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16771,9 +17453,9 @@ AcDbText
   0
 TEXT
   5
-182
+1A4
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16795,9 +17477,9 @@ AcDbText
   0
 ENDBLK
   5
-17C
+19E
 330
-17A
+19C
 100
 AcDbEntity
   8
@@ -16807,9 +17489,207 @@ AcDbBlockEnd
   0
 BLOCK
   5
-186
+1A8
 330
-185
+1A7
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+VEGA-V25
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+VEGA-V25
+  1
+
+  0
+LWPOLYLINE
+  5
+1AA
+330
+1A7
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.000000000000014
+ 10
+310.00000000000006
+ 20
+-10.0
+ 10
+310.0
+ 20
+115.00000000000001
+ 10
+-10.000000000000057
+ 20
+115.0
+  0
+LWPOLYLINE
+  5
+1AB
+330
+1A7
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+300.0
+ 20
+0.0
+ 10
+300.0
+ 20
+105.0
+ 10
+0.0
+ 20
+105.0
+  0
+LINE
+  5
+1AC
+330
+1A7
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+150.0
+ 20
+20.0
+ 30
+0.0
+ 11
+150.0
+ 21
+85.0
+ 31
+0.0
+  0
+TEXT
+  5
+1AD
+330
+1A7
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+4.0
+  1
+PIECE NAME: V25 Bavul kolu geçi\U+015fi
+100
+AcDbText
+  0
+TEXT
+  5
+1AE
+330
+1A7
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.0
+ 30
+0.0
+ 40
+4.0
+  1
+MATERIAL: Vegan deri x1
+100
+AcDbText
+  0
+TEXT
+  5
+1AF
+330
+1A7
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+22.0
+ 30
+0.0
+ 40
+4.0
+  1
+STYLE NAME: Vega
+100
+AcDbText
+  0
+ENDBLK
+  5
+1A9
+330
+1A7
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1B3
+330
+1B2
 100
 AcDbEntity
   8
@@ -16833,9 +17713,9 @@ VEGA-V3
   0
 LWPOLYLINE
   5
-188
+1B5
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -16865,9 +17745,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-189
+1B6
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -16897,9 +17777,9 @@ AcDbPolyline
   0
 LINE
   5
-18A
+1B7
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -16921,9 +17801,9 @@ AcDbLine
   0
 LINE
   5
-18B
+1B8
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -16945,9 +17825,9 @@ AcDbLine
   0
 LINE
   5
-18C
+1B9
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -16969,9 +17849,9 @@ AcDbLine
   0
 LINE
   5
-18D
+1BA
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -16993,9 +17873,9 @@ AcDbLine
   0
 LINE
   5
-18E
+1BB
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17017,9 +17897,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-18F
+1BC
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17049,9 +17929,9 @@ AcDbPolyline
   0
 LINE
   5
-190
+1BD
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17073,9 +17953,9 @@ AcDbLine
   0
 TEXT
   5
-191
+1BE
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17097,9 +17977,9 @@ AcDbText
   0
 TEXT
   5
-192
+1BF
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17121,9 +18001,9 @@ AcDbText
   0
 TEXT
   5
-193
+1C0
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17145,9 +18025,9 @@ AcDbText
   0
 ENDBLK
   5
-187
+1B4
 330
-185
+1B2
 100
 AcDbEntity
   8
@@ -17243,7 +18123,7 @@ VEGA-V1
   0
 INSERT
   5
-EC
+ED
 330
 17
 100
@@ -17263,7 +18143,7 @@ VEGA-V2
   0
 INSERT
   5
-F7
+F8
 330
 17
 100
@@ -17283,7 +18163,7 @@ VEGA-V7
   0
 INSERT
   5
-102
+103
 330
 17
 100
@@ -17303,7 +18183,7 @@ VEGA-V8
   0
 INSERT
   5
-10D
+10E
 330
 17
 100
@@ -17323,7 +18203,7 @@ VEGA-V9
   0
 INSERT
   5
-11D
+11E
 330
 17
 100
@@ -17343,7 +18223,7 @@ VEGA-V6
   0
 INSERT
   5
-12B
+12C
 330
 17
 100
@@ -17363,7 +18243,47 @@ VEGA-V12
   0
 INSERT
   5
-13B
+137
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+VEGA-V27
+ 10
+286.0
+ 20
+-2545.0
+ 30
+0.0
+  0
+INSERT
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+VEGA-V29
+ 10
+424.0
+ 20
+-2545.0
+ 30
+0.0
+  0
+INSERT
+  5
+152
 330
 17
 100
@@ -17375,7 +18295,7 @@ AcDbBlockReference
   2
 VEGA-V5
  10
-286.00000000000006
+547.0
  20
 -2525.0
  30
@@ -17383,7 +18303,7 @@ VEGA-V5
   0
 INSERT
   5
-146
+15D
 330
 17
 100
@@ -17403,7 +18323,27 @@ VEGA-V16
   0
 INSERT
   5
-161
+168
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+VEGA-V26
+ 10
+336.0
+ 20
+-2813.0
+ 30
+0.0
+  0
+INSERT
+  5
+183
 330
 17
 100
@@ -17423,7 +18363,7 @@ VEGA-V4
   0
 INSERT
   5
-16E
+190
 330
 17
 100
@@ -17443,7 +18383,7 @@ VEGA-V11
   0
 INSERT
   5
-178
+19A
 330
 17
 100
@@ -17463,7 +18403,7 @@ VEGA-V10
   0
 INSERT
   5
-183
+1A5
 330
 17
 100
@@ -17483,7 +18423,27 @@ VEGA-V15
   0
 INSERT
   5
-194
+1B0
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+VEGA-V25
+ 10
+226.00000000000006
+ 20
+-3382.0
+ 30
+0.0
+  0
+INSERT
+  5
+1C1
 330
 17
 100
@@ -17495,9 +18455,9 @@ AcDbBlockReference
   2
 VEGA-V3
  10
-226.0
+28.0
  20
--3358.75
+-3526.75
  30
 0.0
   0
@@ -18591,7 +19551,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-198
+1C5
   0
 DICTIONARYVAR
   5
@@ -18603,7 +19563,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-13T23:29:22.797522+00:00
+1.4.2 @ 2026-12-14T05:34:31.703797+00:00
   0
 VISUALSTYLE
   5
@@ -19307,7 +20267,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-198
+1C5
 330
 2D
 100
@@ -19315,7 +20275,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-13T23:29:22.818886+00:00
+1.4.2 @ 2026-12-14T05:34:31.724329+00:00
   0
 ENDSEC
   0

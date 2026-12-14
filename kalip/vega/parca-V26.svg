@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244.0 204.0" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="2.00,202.00 242.00,202.00 242.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,192.00 232.00,192.00 232.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="147.00,156.00 147.00,48.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="147.00,156.00 149.06,150.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="147.00,156.00 144.94,150.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="147.00,48.00 144.94,53.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="147.00,48.00 149.06,53.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="112.00" y="89.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Vega · V26</text>
+<text x="112.00" y="94.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Termal biberon cebi (2 bölme)</text>
+<text x="112.00" y="100.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="112.00" y="106.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 1</text>
+<text x="112.00" y="111.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="112.00" y="117.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar + folyo üst kenardan birleştirilir, 20 mm lastik kanalı; ortadan bölme dikişi; arka astara dikilir</text>
+</svg>

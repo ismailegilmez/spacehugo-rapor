@@ -185,11 +185,9 @@ def build(lux=False):
         "Toplam derinlik 170 mm, ana gövde 100 + ön bölme 70: 70 mm, Ø65 biberonun ön bölmeye sığması için.",
         "Ana fermuarın yanlarda inebileceği yer tabandan 230 mm; köşe yarıçapları üst 90, alt 30 mm (tahmin).",
         "Askı boyu ve klips/ayar tokası düzeni fotoğraftan; ölçüler önerilen değer.",
-        "Dış USB yuvası kaldırıldı (premium görünüm, arıza ve şikâyet riski); yerine iç powerbank cebi ve Ø10 kablo çıkışı.",
+        "Dış USB yuvası kaldırıldı (premium görünüm, arıza ve şikâyet riski); yerine sağ yan cepte manyetik powerbank için şarj cebi (L29) ve Ø10 kablo çıkışı.",
     ]
-    pieces.append(flat_piece("L20", "Powerbank cebi", 120, 170, [("lining", 1)],
-                             note="Sağ yan astarına, kablo çıkışının hizasına; üstte 15 mm lastik"))
     data = dict(pieces=pieces, seams=s, info=info, strips=strips, hardware=hardware, pom=pom,
                 sequence=sequence, assumptions=assumptions)
     return signature.apply(data, "L", W, RB, DM, lo, sh, kind="backpack", base_trim=not lux,
-                           weight_g=1150 if lux else 950, zips=6 if lux else 7, H=H)
+                           weight_g=1150 if lux else 950, zips=6 if lux else 7, H=H, back=back)

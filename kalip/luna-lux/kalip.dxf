@@ -445,7 +445,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461389.103657407
+2461389.3572106482
   9
 $TDUCREATE
  40
@@ -453,7 +453,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461389.103657407
+2461389.3572106482
   9
 $TDUUPDATE
  40
@@ -505,7 +505,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-205
+21B
   9
 $SURFTAB1
  70
@@ -885,11 +885,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{498B8814-0FBB-429A-9C46-7FFB82C4F8DB}
+{AA98FA40-C76A-440E-A2F4-BDAA20091CBC}
   9
 $VERSIONGUID
   2
-{D9311989-332A-4E97-AF7F-67BBEC0F5463}
+{728EA305-F02D-4510-8A49-7883EBA4CFC7}
   9
 $EXTNAMES
 290
@@ -3023,7 +3023,7 @@ ACAD
   0
 APPID
   5
-202
+218
 330
 3
 100
@@ -3037,7 +3037,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-203
+219
 330
 3
 100
@@ -4691,7 +4691,7 @@ BLOCK_RECORD
 100
 AcDbSymbolTable
  70
-28
+30
   0
 BLOCK_RECORD
   5
@@ -4913,13 +4913,55 @@ AcDbSymbolTableRecord
 100
 AcDbBlockTableRecord
   2
+LUNA-LUX-L27
+340
+0
+  0
+BLOCK_RECORD
+  5
+139
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+LUNA-LUX-L29
+340
+0
+  0
+BLOCK_RECORD
+  5
+144
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
 LUNA-LUX-LC1
 340
 0
   0
 BLOCK_RECORD
   5
-147
+15D
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+LUNA-LUX-L28
+340
+0
+  0
+BLOCK_RECORD
+  5
+168
 330
 9
 100
@@ -4933,21 +4975,7 @@ LUNA-LUX-L5
   0
 BLOCK_RECORD
   5
-155
-330
-9
-100
-AcDbSymbolTableRecord
-100
-AcDbBlockTableRecord
-  2
-LUNA-LUX-L20
-340
-0
-  0
-BLOCK_RECORD
-  5
-160
+176
 330
 9
 100
@@ -4961,7 +4989,7 @@ LUNA-LUX-L15
   0
 BLOCK_RECORD
   5
-16D
+183
 330
 9
 100
@@ -4975,7 +5003,7 @@ LUNA-LUX-L6
   0
 BLOCK_RECORD
   5
-17A
+190
 330
 9
 100
@@ -4989,7 +5017,7 @@ LUNA-LUX-L7
   0
 BLOCK_RECORD
   5
-187
+19D
 330
 9
 100
@@ -5003,7 +5031,7 @@ LUNA-LUX-L11
   0
 BLOCK_RECORD
   5
-192
+1A8
 330
 9
 100
@@ -5017,7 +5045,7 @@ LUNA-LUX-L3
   0
 BLOCK_RECORD
   5
-1A8
+1BE
 330
 9
 100
@@ -5031,7 +5059,7 @@ LUNA-LUX-L4
   0
 BLOCK_RECORD
   5
-1C3
+1D9
 330
 9
 100
@@ -5045,7 +5073,7 @@ LUNA-LUX-LC3
   0
 BLOCK_RECORD
   5
-1D8
+1EE
 330
 9
 100
@@ -5059,7 +5087,7 @@ LUNA-LUX-LC2
   0
 BLOCK_RECORD
   5
-1ED
+203
 330
 9
 100
@@ -5073,7 +5101,7 @@ LUNA-LUX-L10
   0
 BLOCK_RECORD
   5
-1F8
+20E
 330
 9
 100
@@ -13513,6 +13541,402 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
+LUNA-LUX-L27
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+LUNA-LUX-L27
+  1
+
+  0
+LWPOLYLINE
+  5
+131
+330
+12E
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+110.00000000000001
+ 20
+-10.0
+ 10
+110.0
+ 20
+260.0
+ 10
+-10.000000000000014
+ 20
+260.0
+  0
+LWPOLYLINE
+  5
+132
+330
+12E
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+100.0
+ 20
+0.0
+ 10
+100.0
+ 20
+250.0
+ 10
+0.0
+ 20
+250.0
+  0
+LINE
+  5
+133
+330
+12E
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+50.0
+ 20
+20.0
+ 30
+0.0
+ 11
+50.0
+ 21
+230.0
+ 31
+0.0
+  0
+TEXT
+  5
+134
+330
+12E
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+2.2222222222222223
+  1
+PIECE NAME: L27 Emzik cebi
+100
+AcDbText
+  0
+TEXT
+  5
+135
+330
+12E
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+13.333333333333334
+ 30
+0.0
+ 40
+2.2222222222222223
+  1
+MATERIAL: Astar x1, Su geçirmez kuma\U+015f x1
+100
+AcDbText
+  0
+TEXT
+  5
+136
+330
+12E
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.666666666666668
+ 30
+0.0
+ 40
+2.2222222222222223
+  1
+STYLE NAME: Luna Lux
+100
+AcDbText
+  0
+ENDBLK
+  5
+130
+330
+12E
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+13A
+330
+139
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+LUNA-LUX-L29
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+LUNA-LUX-L29
+  1
+
+  0
+LWPOLYLINE
+  5
+13C
+330
+139
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.0
+ 10
+95.0
+ 20
+-10.0
+ 10
+95.0
+ 20
+260.0
+ 10
+-10.0
+ 20
+260.0
+  0
+LWPOLYLINE
+  5
+13D
+330
+139
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+85.0
+ 20
+0.0
+ 10
+85.0
+ 20
+250.0
+ 10
+0.0
+ 20
+250.0
+  0
+LINE
+  5
+13E
+330
+139
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+42.5
+ 20
+20.0
+ 30
+0.0
+ 11
+42.5
+ 21
+230.0
+ 31
+0.0
+  0
+TEXT
+  5
+13F
+330
+139
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+PIECE NAME: L29 \U+015earj cebi (powerbank k\U+0131l\U+0131f\U+0131)
+100
+AcDbText
+  0
+TEXT
+  5
+140
+330
+139
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+12.833333333333332
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+MATERIAL: Astar x1
+100
+AcDbText
+  0
+TEXT
+  5
+141
+330
+139
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+15.666666666666666
+ 30
+0.0
+ 40
+1.8888888888888888
+  1
+STYLE NAME: Luna Lux
+100
+AcDbText
+  0
+ENDBLK
+  5
+13B
+330
+139
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+145
+330
+144
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
 LUNA-LUX-LC1
  70
 0
@@ -13529,9 +13953,9 @@ LUNA-LUX-LC1
   0
 LWPOLYLINE
   5
-131
+147
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -13769,9 +14193,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-132
+148
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14009,9 +14433,9 @@ AcDbPolyline
   0
 LINE
   5
-133
+149
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14033,9 +14457,9 @@ AcDbLine
   0
 LINE
   5
-134
+14A
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14057,9 +14481,9 @@ AcDbLine
   0
 LINE
   5
-135
+14B
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14081,9 +14505,9 @@ AcDbLine
   0
 LINE
   5
-136
+14C
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14105,9 +14529,9 @@ AcDbLine
   0
 LINE
   5
-137
+14D
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14129,9 +14553,9 @@ AcDbLine
   0
 LINE
   5
-138
+14E
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14153,9 +14577,9 @@ AcDbLine
   0
 LINE
   5
-139
+14F
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14177,9 +14601,9 @@ AcDbLine
   0
 LINE
   5
-13A
+150
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14201,9 +14625,9 @@ AcDbLine
   0
 LINE
   5
-13B
+151
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14225,9 +14649,9 @@ AcDbLine
   0
 LINE
   5
-13C
+152
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14249,9 +14673,9 @@ AcDbLine
   0
 LINE
   5
-13D
+153
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14273,9 +14697,9 @@ AcDbLine
   0
 LINE
   5
-13E
+154
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14297,9 +14721,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-13F
+155
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14329,9 +14753,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-140
+156
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14361,9 +14785,9 @@ AcDbPolyline
   0
 LINE
   5
-141
+157
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14385,9 +14809,9 @@ AcDbLine
   0
 TEXT
   5
-142
+158
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14409,9 +14833,9 @@ AcDbText
   0
 TEXT
   5
-143
+159
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14433,9 +14857,9 @@ AcDbText
   0
 TEXT
   5
-144
+15A
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14457,9 +14881,9 @@ AcDbText
   0
 ENDBLK
   5
-130
+146
 330
-12E
+144
 100
 AcDbEntity
   8
@@ -14469,9 +14893,367 @@ AcDbBlockEnd
   0
 BLOCK
   5
-148
+15E
 330
-147
+15D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+LUNA-LUX-L28
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+LUNA-LUX-L28
+  1
+
+  0
+LWPOLYLINE
+  5
+160
+330
+15D
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+24
+ 70
+1
+ 10
+19.60709892992331
+ 20
+-10.0
+ 10
+230.39290107007673
+ 20
+-10.0
+ 10
+234.69787121536152
+ 20
+-9.661191501737063
+ 10
+239.28006525006018
+ 20
+-8.561104044022294
+ 10
+243.63375327953153
+ 20
+-6.7577474158738635
+ 10
+247.65173305542783
+ 20
+-4.295526242474304
+ 10
+251.23506858075623
+ 20
+-1.2350685807562338
+ 10
+254.29552624247424
+ 20
+2.348266944572101
+ 10
+256.7577474158738
+ 20
+6.366246720468279
+ 10
+258.5611040440223
+ 20
+10.719934749939775
+ 10
+259.66119150173705
+ 20
+15.302128784638388
+ 10
+260.0
+ 20
+19.60709892992363
+ 10
+260.0
+ 20
+210.0
+ 10
+-10.0
+ 20
+210.0
+ 10
+-10.0
+ 20
+19.607098929923268
+ 10
+-9.661191501737067
+ 20
+15.302128784638505
+ 10
+-8.561104044022297
+ 20
+10.71993474993984
+ 10
+-6.757747415873866
+ 20
+6.366246720468485
+ 10
+-4.295526242474281
+ 20
+2.3482669445721434
+ 10
+-1.235068580756248
+ 20
+-1.23506858075622
+ 10
+2.3482669445721536
+ 20
+-4.295526242474288
+ 10
+6.366246720468476
+ 20
+-6.757747415873867
+ 10
+10.719934749939842
+ 20
+-8.561104044022297
+ 10
+15.302128784638468
+ 20
+-9.661191501737056
+  0
+LWPOLYLINE
+  5
+161
+330
+15D
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+24
+ 70
+1
+ 10
+20.0
+ 20
+0.0
+ 10
+230.0
+ 20
+0.0
+ 10
+233.1286893008046
+ 20
+0.24623318809724282
+ 10
+236.18033988749895
+ 20
+0.9788696740969307
+ 10
+239.07980999479093
+ 20
+2.1798695162326425
+ 10
+241.75570504584945
+ 20
+3.819660112501051
+ 10
+244.14213562373095
+ 20
+5.857864376269051
+ 10
+246.18033988749895
+ 20
+8.244294954150536
+ 10
+247.82013048376734
+ 20
+10.920190005209063
+ 10
+249.02113032590307
+ 20
+13.819660112501051
+ 10
+249.75376681190275
+ 20
+16.871310699195384
+ 10
+250.0
+ 20
+20.0
+ 10
+250.0
+ 20
+200.0
+ 10
+0.0
+ 20
+200.0
+ 10
+0.0
+ 20
+20.0
+ 10
+0.24623318809724282
+ 20
+16.871310699195384
+ 10
+0.9788696740969272
+ 20
+13.819660112501055
+ 10
+2.1798695162326425
+ 20
+10.920190005209067
+ 10
+3.819660112501051
+ 20
+8.24429495415054
+ 10
+5.857864376269045
+ 20
+5.857864376269051
+ 10
+8.244294954150535
+ 20
+3.8196601125010545
+ 10
+10.920190005209061
+ 20
+2.1798695162326425
+ 10
+13.81966011250105
+ 20
+0.9788696740969307
+ 10
+16.87131069919538
+ 20
+0.24623318809724637
+  0
+LINE
+  5
+162
+330
+15D
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+125.0
+ 20
+20.0
+ 30
+0.0
+ 11
+125.0
+ 21
+180.0
+ 31
+0.0
+  0
+TEXT
+  5
+163
+330
+15D
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+4.0
+  1
+PIECE NAME: L28 Kirli bezi torbas\U+0131 (ön/arka)
+100
+AcDbText
+  0
+TEXT
+  5
+164
+330
+15D
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.0
+ 30
+0.0
+ 40
+4.0
+  1
+MATERIAL: Vegan deri x2, Su geçirmez kuma\U+015f x2
+100
+AcDbText
+  0
+TEXT
+  5
+165
+330
+15D
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+22.0
+ 30
+0.0
+ 40
+4.0
+  1
+STYLE NAME: Luna Lux
+100
+AcDbText
+  0
+ENDBLK
+  5
+15F
+330
+15D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+169
+330
+168
 100
 AcDbEntity
   8
@@ -14495,9 +15277,9 @@ LUNA-LUX-L5
   0
 LWPOLYLINE
   5
-14A
+16B
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14527,9 +15309,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-14B
+16C
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14559,9 +15341,9 @@ AcDbPolyline
   0
 LINE
   5
-14C
+16D
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14583,9 +15365,9 @@ AcDbLine
   0
 LINE
   5
-14D
+16E
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14607,9 +15389,9 @@ AcDbLine
   0
 LWPOLYLINE
   5
-14E
+16F
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14631,9 +15413,9 @@ AcDbPolyline
   0
 LINE
   5
-14F
+170
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14655,9 +15437,9 @@ AcDbLine
   0
 TEXT
   5
-150
+171
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14679,9 +15461,9 @@ AcDbText
   0
 TEXT
   5
-151
+172
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14703,9 +15485,9 @@ AcDbText
   0
 TEXT
   5
-152
+173
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14727,9 +15509,9 @@ AcDbText
   0
 ENDBLK
   5
-149
+16A
 330
-147
+168
 100
 AcDbEntity
   8
@@ -14739,207 +15521,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-156
+177
 330
-155
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockBegin
-  2
-LUNA-LUX-L20
- 70
-0
- 10
-0.0
- 20
-0.0
- 30
-0.0
-  3
-LUNA-LUX-L20
-  1
-
-  0
-LWPOLYLINE
-  5
-158
-330
-155
-100
-AcDbEntity
-  8
-1
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
--10.0
- 20
--10.0
- 10
-130.0
- 20
--10.0
- 10
-130.0
- 20
-180.0
- 10
--10.0
- 20
-180.0
-  0
-LWPOLYLINE
-  5
-159
-330
-155
-100
-AcDbEntity
-  8
-14
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-0.0
- 20
-0.0
- 10
-120.0
- 20
-0.0
- 10
-120.0
- 20
-170.0
- 10
-0.0
- 20
-170.0
-  0
-LINE
-  5
-15A
-330
-155
-100
-AcDbEntity
-  8
-7
-100
-AcDbLine
- 10
-60.0
- 20
-20.0
- 30
-0.0
- 11
-60.0
- 21
-150.0
- 31
-0.0
-  0
-TEXT
-  5
-15B
-330
-155
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-10.0
- 30
-0.0
- 40
-2.6666666666666665
-  1
-PIECE NAME: L20 Powerbank cebi
-100
-AcDbText
-  0
-TEXT
-  5
-15C
-330
-155
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-14.0
- 30
-0.0
- 40
-2.6666666666666665
-  1
-MATERIAL: Astar x1
-100
-AcDbText
-  0
-TEXT
-  5
-15D
-330
-155
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-18.0
- 30
-0.0
- 40
-2.6666666666666665
-  1
-STYLE NAME: Luna Lux
-100
-AcDbText
-  0
-ENDBLK
-  5
-157
-330
-155
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockEnd
-  0
-BLOCK
-  5
-161
-330
-160
+176
 100
 AcDbEntity
   8
@@ -14963,9 +15547,9 @@ LUNA-LUX-L15
   0
 LWPOLYLINE
   5
-163
+179
 330
-160
+176
 100
 AcDbEntity
   8
@@ -14995,9 +15579,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-164
+17A
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15027,9 +15611,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-165
+17B
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15051,9 +15635,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-166
+17C
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15075,9 +15659,9 @@ AcDbPolyline
   0
 LINE
   5
-167
+17D
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15099,9 +15683,9 @@ AcDbLine
   0
 TEXT
   5
-168
+17E
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15123,9 +15707,9 @@ AcDbText
   0
 TEXT
   5
-169
+17F
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15147,9 +15731,9 @@ AcDbText
   0
 TEXT
   5
-16A
+180
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15171,9 +15755,9 @@ AcDbText
   0
 ENDBLK
   5
-162
+178
 330
-160
+176
 100
 AcDbEntity
   8
@@ -15183,9 +15767,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-16E
+184
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15209,9 +15793,9 @@ LUNA-LUX-L6
   0
 LWPOLYLINE
   5
-170
+186
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15241,9 +15825,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-171
+187
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15273,9 +15857,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-172
+188
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15297,9 +15881,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-173
+189
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15321,9 +15905,9 @@ AcDbPolyline
   0
 LINE
   5
-174
+18A
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15345,9 +15929,9 @@ AcDbLine
   0
 TEXT
   5
-175
+18B
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15369,9 +15953,9 @@ AcDbText
   0
 TEXT
   5
-176
+18C
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15393,9 +15977,9 @@ AcDbText
   0
 TEXT
   5
-177
+18D
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15417,9 +16001,9 @@ AcDbText
   0
 ENDBLK
   5
-16F
+185
 330
-16D
+183
 100
 AcDbEntity
   8
@@ -15429,9 +16013,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-17B
+191
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15455,9 +16039,9 @@ LUNA-LUX-L7
   0
 LWPOLYLINE
   5
-17D
+193
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15487,9 +16071,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-17E
+194
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15519,9 +16103,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-17F
+195
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15543,9 +16127,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-180
+196
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15567,9 +16151,9 @@ AcDbPolyline
   0
 LINE
   5
-181
+197
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15591,9 +16175,9 @@ AcDbLine
   0
 TEXT
   5
-182
+198
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15615,9 +16199,9 @@ AcDbText
   0
 TEXT
   5
-183
+199
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15639,9 +16223,9 @@ AcDbText
   0
 TEXT
   5
-184
+19A
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15663,9 +16247,9 @@ AcDbText
   0
 ENDBLK
   5
-17C
+192
 330
-17A
+190
 100
 AcDbEntity
   8
@@ -15675,9 +16259,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-188
+19E
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15701,9 +16285,9 @@ LUNA-LUX-L11
   0
 LWPOLYLINE
   5
-18A
+1A0
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15733,9 +16317,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-18B
+1A1
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15765,9 +16349,9 @@ AcDbPolyline
   0
 LINE
   5
-18C
+1A2
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15789,9 +16373,9 @@ AcDbLine
   0
 TEXT
   5
-18D
+1A3
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15813,9 +16397,9 @@ AcDbText
   0
 TEXT
   5
-18E
+1A4
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15837,9 +16421,9 @@ AcDbText
   0
 TEXT
   5
-18F
+1A5
 330
-187
+19D
 100
 AcDbEntity
   8
@@ -15860,466 +16444,10 @@ STYLE NAME: Luna Lux
 AcDbText
   0
 ENDBLK
-  5
-189
-330
-187
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockEnd
-  0
-BLOCK
-  5
-193
-330
-192
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockBegin
-  2
-LUNA-LUX-L3
- 70
-0
- 10
-0.0
- 20
-0.0
- 30
-0.0
-  3
-LUNA-LUX-L3
-  1
-
-  0
-LWPOLYLINE
-  5
-195
-330
-192
-100
-AcDbEntity
-  8
-1
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
--10.0
- 20
--10.000000000000014
- 10
-572.7433388230813
- 20
--10.0
- 10
-572.7433388230813
- 20
-110.00000000000001
- 10
--10.0
- 20
-110.0
-  0
-LWPOLYLINE
-  5
-196
-330
-192
-100
-AcDbEntity
-  8
-14
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-0.0
- 20
-0.0
- 10
-562.7433388230813
- 20
-0.0
- 10
-562.7433388230813
- 20
-100.0
- 10
-0.0
- 20
-100.0
-  0
-LINE
-  5
-197
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-80.0
- 20
--10.0
- 30
-0.0
- 11
-80.0
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-198
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-80.0
- 20
-110.0
- 30
-0.0
- 11
-80.0
- 21
-105.0
- 31
-0.0
-  0
-LINE
-  5
-199
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-221.3716694115407
- 20
--10.0
- 30
-0.0
- 11
-221.3716694115407
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-19A
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-221.3716694115407
- 20
-110.0
- 30
-0.0
- 11
-221.3716694115407
- 21
-105.0
- 31
-0.0
-  0
-LINE
-  5
-19B
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-281.37166941154067
- 20
--10.0
- 30
-0.0
- 11
-281.37166941154067
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-19C
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-281.37166941154067
- 20
-110.0
- 30
-0.0
- 11
-281.37166941154067
- 21
-105.0
- 31
-0.0
-  0
-LINE
-  5
-19D
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-341.37166941154067
- 20
--10.0
- 30
-0.0
- 11
-341.37166941154067
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-19E
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-341.37166941154067
- 20
-110.0
- 30
-0.0
- 11
-341.37166941154067
- 21
-105.0
- 31
-0.0
-  0
-LINE
   5
 19F
 330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-482.7433388230814
- 20
--10.0
- 30
-0.0
- 11
-482.7433388230814
- 21
--5.0
- 31
-0.0
-  0
-LINE
-  5
-1A0
-330
-192
-100
-AcDbEntity
-  8
-4
-100
-AcDbLine
- 10
-482.7433388230814
- 20
-110.0
- 30
-0.0
- 11
-482.7433388230814
- 21
-105.0
- 31
-0.0
-  0
-POINT
-  5
-1A1
-330
-192
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
- 10
-40.0
- 20
-50.0
- 30
-0.0
-  0
-LINE
-  5
-1A2
-330
-192
-100
-AcDbEntity
-  8
-7
-100
-AcDbLine
- 10
-20.0
- 20
-50.0
- 30
-0.0
- 11
-542.7433388230813
- 21
-50.0
- 31
-0.0
-  0
-TEXT
-  5
-1A3
-330
-192
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-10.0
- 30
-0.0
- 40
-4.0
-  1
-PIECE NAME: L3 Üst körük (ana fermuar ön kenarda)
-100
-AcDbText
-  0
-TEXT
-  5
-1A4
-330
-192
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-16.0
- 30
-0.0
- 40
-4.0
-  1
-MATERIAL: Vegan deri x1, Astar x1
-100
-AcDbText
-  0
-TEXT
-  5
-1A5
-330
-192
-100
-AcDbEntity
-  8
-15
-100
-AcDbText
- 10
-3.0
- 20
-22.0
- 30
-0.0
- 40
-4.0
-  1
-STYLE NAME: Luna Lux
-100
-AcDbText
-  0
-ENDBLK
-  5
-194
-330
-192
+19D
 100
 AcDbEntity
   8
@@ -16339,7 +16467,7 @@ AcDbEntity
 100
 AcDbBlockBegin
   2
-LUNA-LUX-L4
+LUNA-LUX-L3
  70
 0
  10
@@ -16349,7 +16477,7 @@ LUNA-LUX-L4
  30
 0.0
   3
-LUNA-LUX-L4
+LUNA-LUX-L3
   1
 
   0
@@ -16373,11 +16501,11 @@ AcDbPolyline
  20
 -10.000000000000014
  10
-744.2477796076938
+572.7433388230813
  20
 -10.0
  10
-744.2477796076938
+572.7433388230813
  20
 110.00000000000001
  10
@@ -16405,11 +16533,11 @@ AcDbPolyline
  20
 0.0
  10
-734.2477796076938
+562.7433388230813
  20
 0.0
  10
-734.2477796076938
+562.7433388230813
  20
 100.0
  10
@@ -16429,13 +16557,13 @@ AcDbEntity
 100
 AcDbLine
  10
-200.0
+80.0
  20
 -10.0
  30
 0.0
  11
-200.0
+80.0
  21
 -5.0
  31
@@ -16453,13 +16581,13 @@ AcDbEntity
 100
 AcDbLine
  10
-200.0
+80.0
  20
 110.0
  30
 0.0
  11
-200.0
+80.0
  21
 105.0
  31
@@ -16477,13 +16605,13 @@ AcDbEntity
 100
 AcDbLine
  10
-247.1238898038469
+221.3716694115407
  20
 -10.0
  30
 0.0
  11
-247.1238898038469
+221.3716694115407
  21
 -5.0
  31
@@ -16501,13 +16629,13 @@ AcDbEntity
 100
 AcDbLine
  10
-247.1238898038469
+221.3716694115407
  20
 110.0
  30
 0.0
  11
-247.1238898038469
+221.3716694115407
  21
 105.0
  31
@@ -16525,13 +16653,13 @@ AcDbEntity
 100
 AcDbLine
  10
-367.1238898038469
+281.37166941154067
  20
 -10.0
  30
 0.0
  11
-367.1238898038469
+281.37166941154067
  21
 -5.0
  31
@@ -16549,13 +16677,13 @@ AcDbEntity
 100
 AcDbLine
  10
-367.1238898038469
+281.37166941154067
  20
 110.0
  30
 0.0
  11
-367.1238898038469
+281.37166941154067
  21
 105.0
  31
@@ -16573,13 +16701,13 @@ AcDbEntity
 100
 AcDbLine
  10
-487.1238898038469
+341.37166941154067
  20
 -10.0
  30
 0.0
  11
-487.1238898038469
+341.37166941154067
  21
 -5.0
  31
@@ -16597,13 +16725,13 @@ AcDbEntity
 100
 AcDbLine
  10
-487.1238898038469
+341.37166941154067
  20
 110.0
  30
 0.0
  11
-487.1238898038469
+341.37166941154067
  21
 105.0
  31
@@ -16621,13 +16749,13 @@ AcDbEntity
 100
 AcDbLine
  10
-534.2477796076938
+482.7433388230814
  20
 -10.0
  30
 0.0
  11
-534.2477796076938
+482.7433388230814
  21
 -5.0
  31
@@ -16645,13 +16773,13 @@ AcDbEntity
 100
 AcDbLine
  10
-534.2477796076938
+482.7433388230814
  20
 110.0
  30
 0.0
  11
-534.2477796076938
+482.7433388230814
  21
 105.0
  31
@@ -16669,133 +16797,15 @@ AcDbEntity
 100
 AcDbPoint
  10
-277.1238898038469
+40.0
  20
-30.0
+50.0
  30
 0.0
-  0
-POINT
-  5
-1B8
-330
-1A8
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
- 10
-277.1238898038469
- 20
-70.0
- 30
-0.0
-  0
-POINT
-  5
-1B9
-330
-1A8
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
- 10
-457.1238898038469
- 20
-30.0
- 30
-0.0
-  0
-POINT
-  5
-1BA
-330
-1A8
-100
-AcDbEntity
-  8
-13
-100
-AcDbPoint
- 10
-457.1238898038469
- 20
-70.0
- 30
-0.0
-  0
-LWPOLYLINE
-  5
-1BB
-330
-1A8
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-12.0
- 20
-0.0
- 10
-162.0
- 20
-0.0
- 10
-162.0
- 20
-100.0
- 10
-12.0
- 20
-100.0
-  0
-LWPOLYLINE
-  5
-1BC
-330
-1A8
-100
-AcDbEntity
-  8
-8
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-572.2477796076938
- 20
-0.0
- 10
-722.2477796076938
- 20
-0.0
- 10
-722.2477796076938
- 20
-100.0
- 10
-572.2477796076938
- 20
-100.0
   0
 LINE
   5
-1BD
+1B8
 330
 1A8
 100
@@ -16811,7 +16821,7 @@ AcDbLine
  30
 0.0
  11
-714.2477796076938
+542.7433388230813
  21
 50.0
  31
@@ -16819,7 +16829,7 @@ AcDbLine
   0
 TEXT
   5
-1BE
+1B9
 330
 1A8
 100
@@ -16837,13 +16847,13 @@ AcDbText
  40
 4.0
   1
-PIECE NAME: L4 Alt körük (yanlar + taban)
+PIECE NAME: L3 Üst körük (ana fermuar ön kenarda)
 100
 AcDbText
   0
 TEXT
   5
-1BF
+1BA
 330
 1A8
 100
@@ -16867,7 +16877,7 @@ AcDbText
   0
 TEXT
   5
-1C0
+1BB
 330
 1A8
 100
@@ -16903,9 +16913,583 @@ AcDbBlockEnd
   0
 BLOCK
   5
+1BF
+330
+1BE
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+LUNA-LUX-L4
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+LUNA-LUX-L4
+  1
+
+  0
+LWPOLYLINE
+  5
+1C1
+330
+1BE
+100
+AcDbEntity
+  8
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-10.0
+ 20
+-10.000000000000014
+ 10
+744.2477796076938
+ 20
+-10.0
+ 10
+744.2477796076938
+ 20
+110.00000000000001
+ 10
+-10.0
+ 20
+110.0
+  0
+LWPOLYLINE
+  5
+1C2
+330
+1BE
+100
+AcDbEntity
+  8
+14
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0.0
+ 10
+734.2477796076938
+ 20
+0.0
+ 10
+734.2477796076938
+ 20
+100.0
+ 10
+0.0
+ 20
+100.0
+  0
+LINE
+  5
+1C3
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+200.0
+ 20
+-10.0
+ 30
+0.0
+ 11
+200.0
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
 1C4
 330
-1C3
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+200.0
+ 20
+110.0
+ 30
+0.0
+ 11
+200.0
+ 21
+105.0
+ 31
+0.0
+  0
+LINE
+  5
+1C5
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+247.1238898038469
+ 20
+-10.0
+ 30
+0.0
+ 11
+247.1238898038469
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+1C6
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+247.1238898038469
+ 20
+110.0
+ 30
+0.0
+ 11
+247.1238898038469
+ 21
+105.0
+ 31
+0.0
+  0
+LINE
+  5
+1C7
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+367.1238898038469
+ 20
+-10.0
+ 30
+0.0
+ 11
+367.1238898038469
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+1C8
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+367.1238898038469
+ 20
+110.0
+ 30
+0.0
+ 11
+367.1238898038469
+ 21
+105.0
+ 31
+0.0
+  0
+LINE
+  5
+1C9
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+487.1238898038469
+ 20
+-10.0
+ 30
+0.0
+ 11
+487.1238898038469
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+1CA
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+487.1238898038469
+ 20
+110.0
+ 30
+0.0
+ 11
+487.1238898038469
+ 21
+105.0
+ 31
+0.0
+  0
+LINE
+  5
+1CB
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+534.2477796076938
+ 20
+-10.0
+ 30
+0.0
+ 11
+534.2477796076938
+ 21
+-5.0
+ 31
+0.0
+  0
+LINE
+  5
+1CC
+330
+1BE
+100
+AcDbEntity
+  8
+4
+100
+AcDbLine
+ 10
+534.2477796076938
+ 20
+110.0
+ 30
+0.0
+ 11
+534.2477796076938
+ 21
+105.0
+ 31
+0.0
+  0
+POINT
+  5
+1CD
+330
+1BE
+100
+AcDbEntity
+  8
+13
+100
+AcDbPoint
+ 10
+277.1238898038469
+ 20
+30.0
+ 30
+0.0
+  0
+POINT
+  5
+1CE
+330
+1BE
+100
+AcDbEntity
+  8
+13
+100
+AcDbPoint
+ 10
+277.1238898038469
+ 20
+70.0
+ 30
+0.0
+  0
+POINT
+  5
+1CF
+330
+1BE
+100
+AcDbEntity
+  8
+13
+100
+AcDbPoint
+ 10
+457.1238898038469
+ 20
+30.0
+ 30
+0.0
+  0
+POINT
+  5
+1D0
+330
+1BE
+100
+AcDbEntity
+  8
+13
+100
+AcDbPoint
+ 10
+457.1238898038469
+ 20
+70.0
+ 30
+0.0
+  0
+LWPOLYLINE
+  5
+1D1
+330
+1BE
+100
+AcDbEntity
+  8
+8
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+12.0
+ 20
+0.0
+ 10
+162.0
+ 20
+0.0
+ 10
+162.0
+ 20
+100.0
+ 10
+12.0
+ 20
+100.0
+  0
+LWPOLYLINE
+  5
+1D2
+330
+1BE
+100
+AcDbEntity
+  8
+8
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+572.2477796076938
+ 20
+0.0
+ 10
+722.2477796076938
+ 20
+0.0
+ 10
+722.2477796076938
+ 20
+100.0
+ 10
+572.2477796076938
+ 20
+100.0
+  0
+LINE
+  5
+1D3
+330
+1BE
+100
+AcDbEntity
+  8
+7
+100
+AcDbLine
+ 10
+20.0
+ 20
+50.0
+ 30
+0.0
+ 11
+714.2477796076938
+ 21
+50.0
+ 31
+0.0
+  0
+TEXT
+  5
+1D4
+330
+1BE
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+10.0
+ 30
+0.0
+ 40
+4.0
+  1
+PIECE NAME: L4 Alt körük (yanlar + taban)
+100
+AcDbText
+  0
+TEXT
+  5
+1D5
+330
+1BE
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+16.0
+ 30
+0.0
+ 40
+4.0
+  1
+MATERIAL: Vegan deri x1, Astar x1
+100
+AcDbText
+  0
+TEXT
+  5
+1D6
+330
+1BE
+100
+AcDbEntity
+  8
+15
+100
+AcDbText
+ 10
+3.0
+ 20
+22.0
+ 30
+0.0
+ 40
+4.0
+  1
+STYLE NAME: Luna Lux
+100
+AcDbText
+  0
+ENDBLK
+  5
+1C0
+330
+1BE
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1DA
+330
+1D9
 100
 AcDbEntity
   8
@@ -16929,9 +17513,9 @@ LUNA-LUX-LC3
   0
 LWPOLYLINE
   5
-1C6
+1DC
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -16961,9 +17545,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1C7
+1DD
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -16993,9 +17577,9 @@ AcDbPolyline
   0
 LINE
   5
-1C8
+1DE
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17017,9 +17601,9 @@ AcDbLine
   0
 LINE
   5
-1C9
+1DF
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17041,9 +17625,9 @@ AcDbLine
   0
 LINE
   5
-1CA
+1E0
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17065,9 +17649,9 @@ AcDbLine
   0
 LINE
   5
-1CB
+1E1
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17089,9 +17673,9 @@ AcDbLine
   0
 LINE
   5
-1CC
+1E2
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17113,9 +17697,9 @@ AcDbLine
   0
 LINE
   5
-1CD
+1E3
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17137,9 +17721,9 @@ AcDbLine
   0
 LINE
   5
-1CE
+1E4
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17161,9 +17745,9 @@ AcDbLine
   0
 LINE
   5
-1CF
+1E5
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17185,9 +17769,9 @@ AcDbLine
   0
 LINE
   5
-1D0
+1E6
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17209,9 +17793,9 @@ AcDbLine
   0
 LINE
   5
-1D1
+1E7
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17233,9 +17817,9 @@ AcDbLine
   0
 LINE
   5
-1D2
+1E8
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17257,9 +17841,9 @@ AcDbLine
   0
 TEXT
   5
-1D3
+1E9
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17281,9 +17865,9 @@ AcDbText
   0
 TEXT
   5
-1D4
+1EA
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17305,9 +17889,9 @@ AcDbText
   0
 TEXT
   5
-1D5
+1EB
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17329,9 +17913,9 @@ AcDbText
   0
 ENDBLK
   5
-1C5
+1DB
 330
-1C3
+1D9
 100
 AcDbEntity
   8
@@ -17341,9 +17925,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-1D9
+1EF
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17367,9 +17951,9 @@ LUNA-LUX-LC2
   0
 LWPOLYLINE
   5
-1DB
+1F1
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17399,9 +17983,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1DC
+1F2
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17431,9 +18015,9 @@ AcDbPolyline
   0
 LINE
   5
-1DD
+1F3
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17455,9 +18039,9 @@ AcDbLine
   0
 LINE
   5
-1DE
+1F4
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17479,9 +18063,9 @@ AcDbLine
   0
 LINE
   5
-1DF
+1F5
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17503,9 +18087,9 @@ AcDbLine
   0
 LINE
   5
-1E0
+1F6
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17527,9 +18111,9 @@ AcDbLine
   0
 LINE
   5
-1E1
+1F7
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17551,9 +18135,9 @@ AcDbLine
   0
 LINE
   5
-1E2
+1F8
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17575,9 +18159,9 @@ AcDbLine
   0
 LINE
   5
-1E3
+1F9
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17599,9 +18183,9 @@ AcDbLine
   0
 LINE
   5
-1E4
+1FA
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17623,9 +18207,9 @@ AcDbLine
   0
 LINE
   5
-1E5
+1FB
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17647,9 +18231,9 @@ AcDbLine
   0
 LINE
   5
-1E6
+1FC
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17671,9 +18255,9 @@ AcDbLine
   0
 LINE
   5
-1E7
+1FD
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17695,9 +18279,9 @@ AcDbLine
   0
 TEXT
   5
-1E8
+1FE
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17719,9 +18303,9 @@ AcDbText
   0
 TEXT
   5
-1E9
+1FF
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17743,9 +18327,9 @@ AcDbText
   0
 TEXT
   5
-1EA
+200
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17767,9 +18351,9 @@ AcDbText
   0
 ENDBLK
   5
-1DA
+1F0
 330
-1D8
+1EE
 100
 AcDbEntity
   8
@@ -17779,9 +18363,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-1EE
+204
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17805,9 +18389,9 @@ LUNA-LUX-L10
   0
 LWPOLYLINE
   5
-1F0
+206
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17837,9 +18421,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1F1
+207
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17869,9 +18453,9 @@ AcDbPolyline
   0
 LINE
   5
-1F2
+208
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17893,9 +18477,9 @@ AcDbLine
   0
 TEXT
   5
-1F3
+209
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17917,9 +18501,9 @@ AcDbText
   0
 TEXT
   5
-1F4
+20A
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17941,9 +18525,9 @@ AcDbText
   0
 TEXT
   5
-1F5
+20B
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17965,9 +18549,9 @@ AcDbText
   0
 ENDBLK
   5
-1EF
+205
 330
-1ED
+203
 100
 AcDbEntity
   8
@@ -17977,9 +18561,9 @@ AcDbBlockEnd
   0
 BLOCK
   5
-1F9
+20F
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18003,9 +18587,9 @@ LUNA-LUX-L14
   0
 LWPOLYLINE
   5
-1FB
+211
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18099,9 +18683,9 @@ AcDbPolyline
   0
 LWPOLYLINE
   5
-1FC
+212
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18195,9 +18779,9 @@ AcDbPolyline
   0
 TEXT
   5
-1FD
+213
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18219,9 +18803,9 @@ AcDbText
   0
 TEXT
   5
-1FE
+214
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18243,9 +18827,9 @@ AcDbText
   0
 TEXT
   5
-1FF
+215
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18267,9 +18851,9 @@ AcDbText
   0
 ENDBLK
   5
-1FA
+210
 330
-1F8
+20E
 100
 AcDbEntity
   8
@@ -18485,7 +19069,47 @@ LUNA-LUX-L16
   0
 INSERT
   5
-145
+137
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+LUNA-LUX-L27
+ 10
+28.000000000000014
+ 20
+-2398.0
+ 30
+0.0
+  0
+INSERT
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+LUNA-LUX-L29
+ 10
+166.00000000000003
+ 20
+-2398.0
+ 30
+0.0
+  0
+INSERT
+  5
+15B
 330
 17
 100
@@ -18497,7 +19121,7 @@ AcDbBlockReference
   2
 LUNA-LUX-LC1
  10
-28.0
+289.0
  20
 -2348.0
  30
@@ -18505,7 +19129,27 @@ LUNA-LUX-LC1
   0
 INSERT
   5
-153
+166
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+LUNA-LUX-L28
+ 10
+607.0
+ 20
+-2348.0
+ 30
+0.0
+  0
+INSERT
+  5
+174
 330
 17
 100
@@ -18517,35 +19161,15 @@ AcDbBlockReference
   2
 LUNA-LUX-L5
  10
-346.0
+28.0
  20
--2338.0
+-2626.0
  30
 0.0
   0
 INSERT
   5
-15E
-330
-17
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockReference
-  2
-LUNA-LUX-L20
- 10
-594.0
- 20
--2318.0
- 30
-0.0
-  0
-INSERT
-  5
-16B
+181
 330
 17
 100
@@ -18557,15 +19181,15 @@ AcDbBlockReference
   2
 LUNA-LUX-L15
  10
-28.000000000000057
+276.00000000000006
  20
--2546.0
+-2596.0
  30
 0.0
   0
 INSERT
   5
-178
+18E
 330
 17
 100
@@ -18577,15 +19201,15 @@ AcDbBlockReference
   2
 LUNA-LUX-L6
  10
-446.0000000000001
+28.0
  20
--2536.0
+-2814.0
  30
 0.0
   0
 INSERT
   5
-185
+19B
 330
 17
 100
@@ -18597,29 +19221,9 @@ AcDbBlockReference
   2
 LUNA-LUX-L7
  10
-28.0
+466.0
  20
--2734.0
- 30
-0.0
-  0
-INSERT
-  5
-190
-330
-17
-100
-AcDbEntity
-  8
-0
-100
-AcDbBlockReference
-  2
-LUNA-LUX-L11
- 10
-466.00000000000006
- 20
--2689.0
+-2814.0
  30
 0.0
   0
@@ -18635,17 +19239,37 @@ AcDbEntity
 100
 AcDbBlockReference
   2
-LUNA-LUX-L3
+LUNA-LUX-L11
  10
-28.0
+28.000000000000057
  20
--2872.0
+-2957.0
  30
 0.0
   0
 INSERT
   5
-1C1
+1BC
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+  2
+LUNA-LUX-L3
+ 10
+28.0
+ 20
+-3095.0
+ 30
+0.0
+  0
+INSERT
+  5
+1D7
 330
 17
 100
@@ -18659,13 +19283,13 @@ LUNA-LUX-L4
  10
 28.0
  20
--3010.0
+-3233.0
  30
 0.0
   0
 INSERT
   5
-1D6
+1EC
 330
 17
 100
@@ -18679,13 +19303,13 @@ LUNA-LUX-LC3
  10
 28.0
  20
--3118.0
+-3341.0
  30
 0.0
   0
 INSERT
   5
-1EB
+201
 330
 17
 100
@@ -18699,13 +19323,13 @@ LUNA-LUX-LC2
  10
 28.0
  20
--3226.0
+-3449.0
  30
 0.0
   0
 INSERT
   5
-1F6
+20C
 330
 17
 100
@@ -18719,13 +19343,13 @@ LUNA-LUX-L10
  10
 28.000000000000057
  20
--3334.0
+-3557.0
  30
 0.0
   0
 INSERT
   5
-200
+216
 330
 17
 100
@@ -18739,7 +19363,7 @@ LUNA-LUX-L14
  10
 356.0000000000001
  20
--3342.0
+-3565.0
  30
 0.0
   0
@@ -19833,7 +20457,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-204
+21A
   0
 DICTIONARYVAR
   5
@@ -19845,7 +20469,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-13T23:29:16.615929+00:00
+1.4.2 @ 2026-12-14T05:34:23.754317+00:00
   0
 VISUALSTYLE
   5
@@ -20549,7 +21173,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-204
+21A
 330
 2D
 100
@@ -20557,7 +21181,7 @@ DictionaryVariables
 280
 0
   1
-1.4.2 @ 2026-12-13T23:29:16.636886+00:00
+1.4.2 @ 2026-12-14T05:34:23.775241+00:00
   0
 ENDSEC
   0

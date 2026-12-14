@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="916mm" height="1108mm" viewBox="0 0 916.0 1107.5" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="916mm" height="1213mm" viewBox="0 0 916.0 1213.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
 <polygon points="18.00,398.00 528.00,398.00 528.00,18.00 18.00,18.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
 <polygon points="28.00,388.00 518.00,388.00 518.00,28.00 28.00,28.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
@@ -102,6 +102,8 @@
 <text x="774.00" y="442.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
 <polygon points="629.00,596.00 809.00,596.00 809.00,486.00 629.00,486.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
 <text x="719.00" y="542.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">iç cep (astar tarafı)</text>
+<polygon points="574.00,586.00 864.00,586.00 864.00,531.00 574.00,531.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="719.00" y="559.62" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">bavul kolu geçişi</text>
 <polyline points="744.00,594.00 744.00,468.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="744.00,594.00 746.06,588.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
 <polyline points="744.00,594.00 741.94,588.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
@@ -160,45 +162,57 @@
 <text x="672.12" y="739.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Taban levhası × 1</text>
 <text x="672.12" y="745.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
 <text x="672.12" y="750.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Bitmiş taban − 12 mm; dikiş payı yok</text>
-<polygon points="18.00,939.50 505.08,939.50 505.08,852.00 18.00,852.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="28.00,929.50 495.08,929.50 495.08,862.00 28.00,862.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="88.00,939.50 88.00,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="166.54,939.50 166.54,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="261.54,939.50 261.54,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="356.54,939.50 356.54,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="435.08,939.50 435.08,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<text x="261.54" y="871.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
-<text x="261.54" y="922.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
-<text x="58.00" y="895.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<text x="465.08" y="895.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<polyline points="121.42,917.75 401.66,917.75" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="121.42,917.75 127.05,919.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="121.42,917.75 127.05,915.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="401.66,917.75 396.03,915.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="401.66,917.75 396.03,919.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="261.54" y="883.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit Lux · A3</text>
-<text x="261.54" y="888.72" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Fermuar körüğü (yarım)</text>
-<text x="261.54" y="894.38" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 2</text>
-<text x="261.54" y="900.06" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 2</text>
-<text x="261.54" y="905.73" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="261.54" y="911.39" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üst kenar fermuara dikilir; iki yarım arasında #5 fermuar</text>
-<polygon points="538.08,927.00 728.08,927.00 731.42,926.62 734.59,925.51 737.43,923.73 739.81,921.35 741.59,918.51 742.70,915.34 743.08,912.00 743.08,852.00 523.08,852.00 523.08,912.00 523.46,915.34 524.57,918.51 526.35,921.35 528.73,923.73 531.57,925.51 534.74,926.62" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="538.08,927.00 728.08,927.00 731.42,926.62 734.59,925.51 737.43,923.73 739.81,921.35 741.59,918.51 742.70,915.34 743.08,912.00 743.08,862.00 523.08,862.00 523.08,912.00 523.46,915.34 524.57,918.51 526.35,921.35 528.73,923.73 531.57,925.51 534.74,926.62" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="633.08,852.00 633.08,857.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="658.08,914.00 658.08,875.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="658.08,914.00 660.14,908.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="658.08,914.00 656.02,908.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="658.08,875.00 656.02,880.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="658.08,875.00 660.14,880.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="623.08" y="884.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit Lux · A6</text>
-<text x="623.08" y="890.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Cep kapağı</text>
-<text x="623.08" y="895.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 2</text>
-<text x="623.08" y="901.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 0/10 mm</text>
-<text x="623.08" y="907.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Yan ve alt kenar 20 mm biye ile kapanır</text>
-<polygon points="18.00,987.50 118.00,987.50 118.00,1087.50 18.00,1087.50" fill="none" stroke="rgb(153,153,153)" stroke-width="0.4"/>
-<text x="68.00" y="1039.25" font-size="5" fill="rgb(0,0,0)" text-anchor="middle">10 × 10 cm</text>
-<text x="68.00" y="1046.72" font-size="3.5" fill="rgb(0,0,0)" text-anchor="middle">kontrol karesi</text>
-<text x="148.00" y="1009.95" font-size="7" fill="rgb(0,0,0)" text-anchor="start" font-weight="bold">Spacehugo · Orbit Lux · kalıp v2.0 · ölçek 1:1</text>
-<text x="148.00" y="1020.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Düz çizgi: kesim çizgisi. Kesik çizgi: dikiş çizgisi. Kısa çentikler: çıt. Mavi ok: düz boy ipliği. Turuncu kesik: yerleşim işareti.</text>
-<text x="148.00" y="1028.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Basmadan önce yazdırma ayarında 'gerçek boyut / %100' seçin; kontrol karesini cetvelle ölçün.</text>
+<polygon points="18.00,952.00 328.00,952.00 328.00,852.00 18.00,852.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="28.00,942.00 318.00,942.00 318.00,862.00 28.00,862.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="198.00,926.00 198.00,878.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="198.00,926.00 200.06,920.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="198.00,926.00 195.94,920.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="198.00,878.00 195.94,883.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="198.00,878.00 200.06,883.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="163.00" y="892.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit Lux · A25</text>
+<text x="163.00" y="897.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Bavul kolu geçişi</text>
+<text x="163.00" y="903.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
+<text x="163.00" y="909.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="163.00" y="914.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üst ve alt kenarı 10 mm kıvırıp çıkın; arka panele işaretten iki yatay dikişle, yanları körük dikişine; içinden 55 mm yüksekliğinde açıklık kalır (bavul kolu girsin)</text>
+<polygon points="346.00,939.50 833.08,939.50 833.08,852.00 346.00,852.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="356.00,929.50 823.08,929.50 823.08,862.00 356.00,862.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="416.00,939.50 416.00,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="494.54,939.50 494.54,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="589.54,939.50 589.54,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="684.54,939.50 684.54,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="763.08,939.50 763.08,934.50" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<text x="589.54" y="871.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ fermuar kenarı</text>
+<text x="589.54" y="922.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">panel kenarı ↓</text>
+<text x="386.00" y="895.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="793.08" y="895.69" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<polyline points="449.42,917.75 729.66,917.75" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="449.42,917.75 455.05,919.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="449.42,917.75 455.05,915.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="729.66,917.75 724.03,915.69" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="729.66,917.75 724.03,919.81" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="589.54" y="883.05" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit Lux · A3</text>
+<text x="589.54" y="888.72" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Fermuar körüğü (yarım)</text>
+<text x="589.54" y="894.38" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 2</text>
+<text x="589.54" y="900.06" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Termal astar × 2</text>
+<text x="589.54" y="905.73" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="589.54" y="911.39" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Üst kenar fermuara dikilir; iki yarım arasında #5 fermuar</text>
+<polygon points="33.00,1045.00 223.00,1045.00 226.34,1044.62 229.51,1043.51 232.35,1041.73 234.73,1039.35 236.51,1036.51 237.62,1033.34 238.00,1030.00 238.00,970.00 18.00,970.00 18.00,1030.00 18.38,1033.34 19.49,1036.51 21.27,1039.35 23.65,1041.73 26.49,1043.51 29.66,1044.62" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="33.00,1045.00 223.00,1045.00 226.34,1044.62 229.51,1043.51 232.35,1041.73 234.73,1039.35 236.51,1036.51 237.62,1033.34 238.00,1030.00 238.00,980.00 18.00,980.00 18.00,1030.00 18.38,1033.34 19.49,1036.51 21.27,1039.35 23.65,1041.73 26.49,1043.51 29.66,1044.62" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="128.00,970.00 128.00,975.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="153.00,1032.00 153.00,993.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="153.00,1032.00 155.06,1026.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="153.00,1032.00 150.94,1026.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="153.00,993.00 150.94,998.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="153.00,993.00 155.06,998.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="118.00" y="1002.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Orbit Lux · A6</text>
+<text x="118.00" y="1008.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Cep kapağı</text>
+<text x="118.00" y="1013.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 2</text>
+<text x="118.00" y="1019.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 0/10 mm</text>
+<text x="118.00" y="1025.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Yan ve alt kenar 20 mm biye ile kapanır</text>
+<polygon points="18.00,1093.00 118.00,1093.00 118.00,1193.00 18.00,1193.00" fill="none" stroke="rgb(153,153,153)" stroke-width="0.4"/>
+<text x="68.00" y="1144.75" font-size="5" fill="rgb(0,0,0)" text-anchor="middle">10 × 10 cm</text>
+<text x="68.00" y="1152.22" font-size="3.5" fill="rgb(0,0,0)" text-anchor="middle">kontrol karesi</text>
+<text x="148.00" y="1115.45" font-size="7" fill="rgb(0,0,0)" text-anchor="start" font-weight="bold">Spacehugo · Orbit Lux · kalıp v2.1 · ölçek 1:1</text>
+<text x="148.00" y="1126.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Düz çizgi: kesim çizgisi. Kesik çizgi: dikiş çizgisi. Kısa çentikler: çıt. Mavi ok: düz boy ipliği. Turuncu kesik: yerleşim işareti.</text>
+<text x="148.00" y="1134.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="start">Basmadan önce yazdırma ayarında 'gerçek boyut / %100' seçin; kontrol karesini cetvelle ölçün.</text>
 </svg>
