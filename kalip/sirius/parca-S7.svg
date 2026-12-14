@@ -1,29 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288.0 209.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 701.0 104.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="19.02,207.00 268.98,207.00 274.96,205.81 280.87,201.87 284.81,195.96 286.00,189.98 286.00,58.84 285.88,55.27 285.52,51.56 284.91,47.88 284.06,44.25 282.98,40.68 281.67,37.18 280.13,33.79 278.37,30.50 276.40,27.33 274.23,24.30 271.86,21.41 269.31,18.69 266.59,16.14 263.70,13.77 260.67,11.60 257.50,9.63 254.21,7.87 250.82,6.33 247.32,5.02 243.75,3.94 240.12,3.09 236.44,2.48 232.73,2.12 229.16,2.00 58.84,2.00 55.27,2.12 51.56,2.48 47.88,3.09 44.25,3.94 40.68,5.02 37.18,6.33 33.79,7.87 30.50,9.63 27.33,11.60 24.30,13.77 21.41,16.14 18.69,18.69 16.14,21.41 13.77,24.30 11.60,27.33 9.63,30.50 7.87,33.79 6.33,37.18 5.02,40.68 3.94,44.25 3.09,47.88 2.48,51.56 2.12,55.27 2.00,58.84 2.00,189.98 3.19,195.96 7.13,201.87 13.04,205.81" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="20.00,197.00 268.00,197.00 271.06,196.39 273.66,194.66 275.39,192.06 276.00,189.00 276.00,59.00 275.90,55.93 275.60,52.87 275.10,49.83 274.40,46.84 273.51,43.89 272.42,41.01 271.15,38.21 269.70,35.50 268.08,32.89 266.29,30.39 264.34,28.01 262.23,25.77 259.99,23.66 257.61,21.71 255.11,19.92 252.50,18.30 249.79,16.85 246.99,15.58 244.11,14.49 241.16,13.60 238.17,12.90 235.13,12.40 232.07,12.10 229.00,12.00 59.00,12.00 55.93,12.10 52.87,12.40 49.83,12.90 46.84,13.60 43.89,14.49 41.01,15.58 38.21,16.85 35.50,18.30 32.89,19.92 30.39,21.71 28.01,23.66 25.77,25.77 23.66,28.01 21.71,30.39 19.92,32.89 18.30,35.50 16.85,38.21 15.58,41.01 14.49,43.89 13.60,46.84 12.90,49.83 12.40,52.87 12.10,55.93 12.00,59.00 12.00,189.00 12.61,192.06 14.34,194.66 16.94,196.39" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="286.00,197.00 281.00,197.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,197.00 7.00,197.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="144.00,2.00 144.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="144.00,207.00 144.00,202.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="286.00,59.00 281.00,59.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="229.00,2.00 229.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="59.00,2.00 59.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,59.00 7.00,59.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,189.00 7.00,189.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="20.00,207.00 20.00,202.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="268.00,207.00 268.00,202.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="286.00,189.00 281.00,189.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="169.00,160.00 169.00,49.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="169.00,160.00 171.06,154.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="169.00,160.00 166.94,154.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="169.00,49.00 166.94,54.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="169.00,49.00 171.06,54.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="134.00" y="88.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S7</text>
-<text x="134.00" y="94.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Deri perde kapı (yan, sarılır)</text>
-<text x="134.00" y="100.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
-<text x="134.00" y="105.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Isı yalıtım vatkası × 1</text>
-<text x="134.00" y="111.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="134.00" y="117.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="134.00" y="122.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış yüz vegan deri; iç yüz astar, arada ısı yalıtım vatkası, 40 mm baklava kapitone. ÜST kenarı gövde / kapı fermuarının üstündeki dikişe girer (file kapının fermuarından bağımsız). Aşağı indirilince 6 gizli mıknatısla kapı çerçevesine oturur; yukarı sarılınca iki deri kayış ve tokayla üstte durur; yarıya sarılıp kayışla tutulabilir (yarı gölge)</text>
+<polygon points="2.00,102.00 699.00,102.00 699.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,92.00 689.00,92.00 689.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="375.50,76.00 375.50,28.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="375.50,76.00 377.56,70.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="375.50,76.00 373.44,70.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="375.50,28.00 373.44,33.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="375.50,28.00 377.56,33.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="340.50" y="39.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Sirius · S7</text>
+<text x="340.50" y="44.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Genişleme körüğü (iki uç)</text>
+<text x="340.50" y="50.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Nubuk görünümlü gövde × 2</text>
+<text x="340.50" y="56.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 2</text>
+<text x="340.50" y="61.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="340.50" y="67.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Her uçta bir tane: uç paneli ile gövde arasına girer; dış fermuar kapalıyken içe katlanır, açılınca uç 60 mm dışarı çıkar (köpek dinlenirken). Uçakta kapalı tutulur</text>
 </svg>

@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284.0 244.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274.0 244.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,242.00 282.00,242.00 282.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,232.00 272.00,232.00 272.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polygon points="2.00,242.00 272.00,242.00 272.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,232.00 262.00,232.00 262.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
 <polyline points="2.00,122.00 7.00,122.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="282.00,122.00 277.00,122.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="12.00,122.00 272.00,122.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="16.00" y="120.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (cep ağzı)</text>
-<polyline points="167.00,188.00 167.00,56.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="167.00,188.00 169.06,182.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="167.00,188.00 164.94,182.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="167.00,56.00 164.94,61.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="167.00,56.00 169.06,61.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="132.00" y="112.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y17</text>
-<text x="132.00" y="117.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön dış cep</text>
-<text x="132.00" y="123.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
-<text x="132.00" y="129.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="132.00" y="134.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Gizli mıknatıslı; telefon, dışkı torbası, ödül maması</text>
+<polyline points="272.00,122.00 267.00,122.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="12.00,122.00 262.00,122.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="16.00" y="120.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="start">katlama çizgisi (torba dibi); iki uç fermuar şeritlerine</text>
+<polyline points="162.00,188.00 162.00,56.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,188.00 164.06,182.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,188.00 159.94,182.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,56.00 159.94,61.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="162.00,56.00 164.06,61.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="127.00" y="112.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y17</text>
+<text x="127.00" y="117.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Ön cep (fermuarlı)</text>
+<text x="127.00" y="123.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="127.00" y="129.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="127.00" y="134.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Gövdenin içine asılı torba; fermuar ön yanın üstünde, üst bandın alt kenarında</text>
 </svg>

@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 645.3 424.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662.5 424.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,422.00 643.33,422.00 643.33,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polyline points="347.66,338.00 347.66,86.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="347.66,338.00 349.72,332.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="347.66,338.00 345.61,332.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="347.66,86.00 345.61,91.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="347.66,86.00 349.72,91.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="312.66" y="202.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y18</text>
-<text x="312.66" y="207.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde telası</text>
-<text x="312.66" y="213.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tela × 1</text>
-<text x="312.66" y="219.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
-<text x="312.66" y="224.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Gövde dik dursun; kapak açıklığı teladan da kesilir</text>
+<polygon points="2.00,422.00 660.50,422.00 660.50,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polyline points="356.25,338.00 356.25,86.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="356.25,338.00 358.31,332.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="356.25,338.00 354.19,332.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="356.25,86.00 354.19,91.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="356.25,86.00 358.31,91.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="321.25" y="202.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y18</text>
+<text x="321.25" y="207.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde telası</text>
+<text x="321.25" y="213.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tela × 1</text>
+<text x="321.25" y="219.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı yok</text>
+<text x="321.25" y="224.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Gövde dik dursun; üst file açıklığı teladan da kesilir</text>
 </svg>

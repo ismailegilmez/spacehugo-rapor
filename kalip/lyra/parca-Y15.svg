@@ -1,18 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1074.0 234.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824.0 234.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="21.21,232.00 1052.79,232.00 1058.22,231.14 1063.83,228.28 1068.28,223.83 1071.14,218.22 1072.00,212.79 1072.00,21.21 1071.14,15.78 1068.28,10.17 1063.83,5.72 1058.22,2.86 1052.79,2.00 21.21,2.00 15.78,2.86 10.17,5.72 5.72,10.17 2.86,15.78 2.00,21.21 2.00,212.79 2.86,218.22 5.72,223.83 10.17,228.28 15.78,231.14" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="22.00,222.00 1052.00,222.00 1055.09,221.51 1057.88,220.09 1060.09,217.88 1061.51,215.09 1062.00,212.00 1062.00,22.00 1061.51,18.91 1060.09,16.12 1057.88,13.91 1055.09,12.49 1052.00,12.00 22.00,12.00 18.91,12.49 16.12,13.91 13.91,16.12 12.49,18.91 12.00,22.00 12.00,212.00 12.49,215.09 13.91,217.88 16.12,220.09 18.91,221.51" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polygon points="462.00,132.00 572.00,132.00 572.00,42.00 462.00,42.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="517.00" y="88.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">arka file pencere hizası (kesilir)</text>
-<polyline points="562.00,180.00 562.00,54.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="562.00,180.00 564.06,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="562.00,180.00 559.94,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="562.00,54.00 559.94,59.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="562.00,54.00 564.06,59.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="527.00" y="104.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y15</text>
-<text x="527.00" y="109.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Termal iç duvar (çıkarılabilir)</text>
-<text x="527.00" y="115.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 2</text>
-<text x="527.00" y="121.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Isı yalıtım vatkası × 1</text>
-<text x="527.00" y="126.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="527.00" y="132.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">İki astar arasında ısı yalıtım vatkası, 50 mm baklava kapitone; iki uzun yan + arka uç duvarını sarar (kapı ve arka file pencere açık kalır: pencere hizası kesilir); 8 çıtçıtla takılır, kışın takılır, yazın çıkarılır</text>
+<polygon points="21.21,232.00 802.79,232.00 808.22,231.14 813.83,228.28 818.28,223.83 821.14,218.22 822.00,212.79 822.00,21.21 821.14,15.78 818.28,10.17 813.83,5.72 808.22,2.86 802.79,2.00 21.21,2.00 15.78,2.86 10.17,5.72 5.72,10.17 2.86,15.78 2.00,21.21 2.00,212.79 2.86,218.22 5.72,223.83 10.17,228.28 15.78,231.14" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="22.00,222.00 802.00,222.00 805.09,221.51 807.88,220.09 810.09,217.88 811.51,215.09 812.00,212.00 812.00,22.00 811.51,18.91 810.09,16.12 807.88,13.91 805.09,12.49 802.00,12.00 22.00,12.00 18.91,12.49 16.12,13.91 13.91,16.12 12.49,18.91 12.00,22.00 12.00,212.00 12.49,215.09 13.91,217.88 16.12,220.09 18.91,221.51" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="437.00,180.00 437.00,54.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="437.00,180.00 439.06,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="437.00,180.00 434.94,174.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="437.00,54.00 434.94,59.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="437.00,54.00 439.06,59.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="402.00" y="104.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y15</text>
+<text x="402.00" y="109.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Termal iç duvar (çıkarılabilir)</text>
+<text x="402.00" y="115.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 2</text>
+<text x="402.00" y="121.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Isı yalıtım vatkası × 1</text>
+<text x="402.00" y="126.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="402.00" y="132.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">İki astar arasında ısı yalıtım vatkası, 50 mm baklava kapitone; yalnız iki uzun yanı sarar (iki uçtaki file hep açık kalır); 8 çıtçıtla takılır, kışın takılır, yazın çıkarılır</text>
 </svg>

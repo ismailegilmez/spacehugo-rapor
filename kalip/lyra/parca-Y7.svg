@@ -1,29 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268.0 264.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 782.0 104.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="19.02,262.00 248.98,262.00 254.96,260.81 260.87,256.87 264.81,250.96 266.00,244.98 266.00,88.90 265.93,85.58 265.73,82.17 265.40,78.77 264.93,75.39 264.33,72.03 263.60,68.69 262.74,65.38 261.74,62.11 260.62,58.89 259.38,55.71 258.01,52.58 256.52,49.50 254.91,46.49 253.18,43.54 251.34,40.66 249.39,37.86 247.32,35.14 245.16,32.50 242.89,29.94 240.52,27.48 238.06,25.11 235.50,22.84 232.86,20.68 230.14,18.61 227.34,16.66 224.46,14.82 221.51,13.09 218.50,11.48 215.42,9.99 212.29,8.62 209.11,7.38 205.89,6.26 202.62,5.26 199.31,4.40 195.97,3.67 192.61,3.07 189.23,2.60 185.83,2.27 182.42,2.07 179.10,2.00 88.90,2.00 85.58,2.07 82.17,2.27 78.77,2.60 75.39,3.07 72.03,3.67 68.69,4.40 65.38,5.26 62.11,6.26 58.89,7.38 55.71,8.62 52.58,9.99 49.50,11.48 46.49,13.09 43.54,14.82 40.66,16.66 37.86,18.61 35.14,20.68 32.50,22.84 29.94,25.11 27.48,27.48 25.11,29.94 22.84,32.50 20.68,35.14 18.61,37.86 16.66,40.66 14.82,43.54 13.09,46.49 11.48,49.50 9.99,52.58 8.62,55.71 7.38,58.89 6.26,62.11 5.26,65.38 4.40,68.69 3.67,72.03 3.07,75.39 2.60,78.77 2.27,82.17 2.07,85.58 2.00,88.90 2.00,244.98 3.19,250.96 7.13,256.87 13.04,260.81" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="20.00,252.00 248.00,252.00 251.06,251.39 253.66,249.66 255.39,247.06 256.00,244.00 256.00,89.00 255.94,85.98 255.76,82.96 255.47,79.95 255.05,76.95 254.52,73.98 253.87,71.02 253.11,68.10 252.23,65.21 251.24,62.35 250.14,59.53 248.93,56.76 247.61,54.04 246.18,51.38 244.65,48.77 243.02,46.22 241.29,43.74 239.47,41.33 237.55,38.99 235.54,36.73 233.45,34.55 231.27,32.46 229.01,30.45 226.67,28.53 224.26,26.71 221.78,24.98 219.23,23.35 216.62,21.82 213.96,20.39 211.24,19.07 208.47,17.86 205.65,16.76 202.79,15.77 199.90,14.89 196.98,14.13 194.02,13.48 191.05,12.95 188.05,12.53 185.04,12.24 182.02,12.06 179.00,12.00 89.00,12.00 85.98,12.06 82.96,12.24 79.95,12.53 76.95,12.95 73.98,13.48 71.02,14.13 68.10,14.89 65.21,15.77 62.35,16.76 59.53,17.86 56.76,19.07 54.04,20.39 51.38,21.82 48.77,23.35 46.22,24.98 43.74,26.71 41.33,28.53 38.99,30.45 36.73,32.46 34.55,34.55 32.46,36.73 30.45,38.99 28.53,41.33 26.71,43.74 24.98,46.22 23.35,48.77 21.82,51.38 20.39,54.04 19.07,56.76 17.86,59.53 16.76,62.35 15.77,65.21 14.89,68.10 14.13,71.02 13.48,73.98 12.95,76.95 12.53,79.95 12.24,82.96 12.06,85.98 12.00,89.00 12.00,244.00 12.61,247.06 14.34,249.66 16.94,251.39" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="266.00,252.00 261.00,252.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,252.00 7.00,252.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="134.00,2.00 134.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="134.00,262.00 134.00,257.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="266.00,89.00 261.00,89.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="179.00,2.00 179.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="89.00,2.00 89.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,89.00 7.00,89.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="2.00,244.00 7.00,244.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="20.00,262.00 20.00,257.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="248.00,262.00 248.00,257.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="266.00,244.00 261.00,244.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="159.00,204.00 159.00,60.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="159.00,204.00 161.06,198.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="159.00,204.00 156.94,198.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="159.00,60.00 156.94,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="159.00,60.00 161.06,65.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="124.00" y="116.46" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y7</text>
-<text x="124.00" y="122.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Deri perde kapı (yan, sarılır)</text>
-<text x="124.00" y="127.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
-<text x="124.00" y="133.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Isı yalıtım vatkası × 1</text>
-<text x="124.00" y="139.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="124.00" y="144.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="124.00" y="150.48" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dış yüz vegan deri; iç yüz astar, arada ısı yalıtım vatkası, 40 mm baklava kapitone. ÜST kenarı gövde / kapı fermuarının üstündeki dikişe girer (file kapının fermuarından bağımsız). Aşağı indirilince 6 gizli mıknatısla kapı çerçevesine oturur; yukarı sarılınca iki deri kayış ve tokayla üstte durur; yarıya sarılıp kayışla tutulabilir (yarı gölge)</text>
+<polygon points="2.00,102.00 780.00,102.00 780.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,92.00 770.00,92.00 770.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="416.00,76.00 416.00,28.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="416.00,76.00 418.06,70.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="416.00,76.00 413.94,70.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="416.00,28.00 413.94,33.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="416.00,28.00 418.06,33.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="381.00" y="39.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y7</text>
+<text x="381.00" y="44.96" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Genişleme körüğü (iki uç)</text>
+<text x="381.00" y="50.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Nubuk görünümlü gövde × 2</text>
+<text x="381.00" y="56.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 2</text>
+<text x="381.00" y="61.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="381.00" y="67.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Her uçta bir tane: uç paneli ile gövde arasına girer; dış fermuar kapalıyken içe katlanır, açılınca uç 60 mm dışarı çıkar (köpek dinlenirken). Uçakta kapalı tutulur</text>
 </svg>

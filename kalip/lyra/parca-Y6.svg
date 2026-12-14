@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164.0 144.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234.0 249.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,142.00 162.00,142.00 162.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,132.00 152.00,132.00 152.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="82.00,108.00 82.00,36.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="82.00,108.00 84.06,102.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="82.00,108.00 79.94,102.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="82.00,36.00 79.94,41.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="82.00,36.00 84.06,41.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="82.00" y="62.13" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y6</text>
-<text x="82.00" y="67.80" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Arka pencere filesi</text>
-<text x="82.00" y="73.47" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Evcil file × 1</text>
-<text x="82.00" y="79.14" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="82.00" y="84.81" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Pencereden 15 mm taşar; bu pencere hiçbir zaman örtülmez (sürekli hava girişi)</text>
+<polygon points="2.00,247.00 232.00,247.00 232.00,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,237.00 222.00,237.00 222.00,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="142.00,192.00 142.00,57.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,192.00 144.06,186.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,192.00 139.94,186.36" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,57.00 139.94,62.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="142.00,57.00 144.06,62.64" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="107.00" y="114.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y6</text>
+<text x="107.00" y="120.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Arka uç filesi</text>
+<text x="107.00" y="125.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Evcil file × 1</text>
+<text x="107.00" y="131.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="107.00" y="137.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Kapı filesiyle aynı</text>
 </svg>

@@ -48,4 +48,7 @@ M = {
     "reflect": dict(short="Yaz yüzü kumaşı", label="Yaz yüzü: açık renk, ısı yansıtan kaplamalı kumaş",
                     spec="Açık bej/gümüşi, güneş ışığını yansıtan kaplamalı polyester (varsayım: tedarikçi yansıtma "
                          "değerini verir), Ø3 mm lazer delikli; en 150 cm", width=1500, unit="m"),
+    "nubuck": dict(short="Nubuk görünümlü gövde", label="Gövde: süet/nubuk görünümlü mikrofiber vegan deri",
+                   spec="Mikrofiber tabanlı, süet/nubuk dokulu vegan deri 1,0–1,2 mm, mat, açık ton (krem/kum); leke tutmaz "
+                        "son işlem istenir (varsayım: tedarikçi test raporu); en 137–140 cm", width=1370, unit="m"),
 }

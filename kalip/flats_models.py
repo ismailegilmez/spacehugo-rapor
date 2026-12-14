@@ -222,116 +222,89 @@ def atlas_flats():
 
 
 def _pet_flats(L, W, H, RT, RB, lid, sirius):
-    """Doctor-bag dog carrier: long side, door end (mesh door, leather blind down), top (butterfly lids), awning."""
+    """Duovera-construction dog carrier: front long side, back long side, door end, top."""
     HZ, FR = pets.HZ, pets.FRAME
     lw, ll = lid
-    calls = []
-    # long side
+    DARK = "#3a3a3a"
+    band = 55
+
+    def long_side(v, x, y, back=False):
+        handle(v, x + L / 2 - 95, x + L / 2 + 95, y + 14, 95, tube=True)
+        v.rrect(x, y, L, H, 22, 10)
+        v.rrect(x, y, L, band, 22, 0, fill="#cfcfcf", width=0.8)
+        v.rrect(x, y + H - 18, L, 18, 0, 10, fill="#cfcfcf", width=0.8)
+        for sx in (x + L / 2 - 95, x + L / 2 + 95, x + 22, x + L - 22):
+            v.rrect(sx - 15, y + band - 6, 30, H - band - 12, 0, 0, fill="#cfcfcf", width=0.9)
+        for sx in (x + L / 2 - 95, x + L / 2 + 95):
+            v.rrect(sx - 12, y + band - 2, 24, 14, 2, 2, width=1.1)
+        for sx in (x + 22, x + L - 22):
+            for k in range(4):
+                v.path(f"M{sx + 3:.1f},{y + band + 40 + k * 22:.1f} a3,3 0 1 0 0.1,0", width=1, fill=DARK)
+            d_ring(v, sx, y + band + 18, 1 if sx > x + L / 2 else -1)
+            v.rrect(sx - 12, y + H - 46, 24, 14, 2, 2, width=1.1)
+        if back:
+            v.rrect(x + L / 2 - 95, y + H / 2 + 10, 190, 26, 0, 0, fill="#cfcfcf", width=0.9)
+        else:
+            v.zip_line([(x + L / 2 - 80, y + band + 6), (x + L / 2 + 80, y + band + 6)], width=3)
+            patch(v, x + L / 2 - 22, y + H / 2 + 10)
+        for ex in (x - 5, x + L + 5):
+            v.zip_line([(ex, y + 10), (ex, y + H - 6)], width=3)
+
     f = View("Önden (uzun yan)", L + 120, H + 170)
     x, y = 60, 150
-    handle(f, x + L / 2 - 95, x + L / 2 + 95, y + 14, 95, tube=not sirius)
-    f.rrect(x, y, L, H, 22, 10)
-    f.stitch(x, y, L, H, 22, 10)
-    a = H - RT - HZ
-    py = y + 30
-    f.rrect(x + 70, py + 12, L - 140, a - 45, 4, 4, width=1)
-    f.zip_line([(x + 74, py + 12), (x + L - 74, py + 12)], width=3)
-    f.rrect(x + (L - lid[1]) / 2 - 8, y - 6, lid[1] + 16, 8, 4, 4, width=1.4)
-    if sirius:
-        patch(f, x + L - 120, py + a - 70)
-        f.rrect(x, y + H - 24, L, 24, 0, 10, fill="#ddd", width=0.8)
-    else:
-        f.text(x + L / 2, py + a - 50, "spacehugo", 9)
-    for fx in (x + 30, x + L - 30):
-        f.rrect(fx - 6, y + H, 12, 5, 0, 2, fill="#bbb", width=0.6)
+    long_side(f, x, y)
     f.dim((x, y + H + 14), (x + L, y + H + 14), f"{L}", 6)
     f.dim((x + L + 40, y), (x + L + 40, y + H), f"{H}", 0, vertical=True)
     f.call(1, (x + L / 2 - 95, y - 50), (x + 20, y - 80))
-    f.call(2, (x + L / 2, py + 12), (x - 30, py + 5))
-    f.call(3, (x + L / 2 + lid[1] / 2, y - 2), (x + L - 10, y - 40))
-    f.call(4, (x + L - 95, py + a - 60) if sirius else (x + L / 2, py + a - 53), (x + L + 25, py + a - 20))
-    # door end
+    f.call(2, (x + L / 2, y + band + 6), (x + L / 2 + 120, y - 30))
+    f.call(3, (x + L / 2 + 95, y + H / 2 + 40), (x + L + 25, y + H / 2 + 60))
+    f.call(4, (x + 22, y + band + 62), (x - 30, y + band + 62))
+    f.call(5, (x + L / 2, y + H / 2 + 20), (x + L / 2 - 120, y + H + 40))
+    f.call(6, (x + L + 5, y + H / 2), (x + L + 25, y + 20))
+    b = View("Arkadan (uzun yan)", L + 120, H + 170)
+    bx, by = 60, 150
+    long_side(b, bx, by, back=True)
+    b.call(7, (bx + L / 2, by + H / 2 + 23), (bx + L / 2, by + H + 40))
     d = View("Yan kapı (uç)", 2 * W + 130, H + 170)
     dx, dy = 40, 150
     d.rrect(dx, dy, W, H, RT, RB)
-    d.rrect(dx + FR, dy + FR, W - 2 * FR, H - 2 * FR - 15, max(RT - FR, 4), 4, fill="#e9e9e9", width=1.3)
-    for i in range(1, 10):
-        xx = dx + FR + i * (W - 2 * FR) / 10
-        d.line([(xx, dy + FR + 6), (xx, dy + H - FR - 21)], stroke=SOFT, width=0.4)
+    d.rrect(dx + FR, dy + FR, W - 2 * FR, H - 2 * FR - 15, max(RT - FR, 4), 4, fill="#555", width=1.3)
+    for i in range(1, 12):
+        xx = dx + FR + i * (W - 2 * FR) / 12
+        d.line([(xx, dy + FR + 4), (xx, dy + H - FR - 19)], stroke="#999", width=0.4)
     d.zip_line(edge_from(dx + 3, dy + 3, W - 6, H - 6, RT - 3, HZ - 3))
-    d.line([(dx, dy + H - HZ), (dx + W, dy + H - HZ)], stroke=SOFT, width=0.6, dash="4 3")
+    d.zip_line(edge_from(dx - 6, dy - 6, W + 12, H + 6, RT + 6, 6))
     d.dim((dx, dy + H + 14), (dx + W, dy + H + 14), f"{W}", 6)
-    d.dim((dx - 22, dy + H - HZ), (dx - 22, dy + H), f"{HZ}", 0, vertical=True)
-    d.call(5, (dx + W / 2, dy + H / 2), (dx + W / 2, dy - 30))
-    d.call(6, (dx + W - 4, dy + H / 2), (dx + W + 25, dy + 30))
-    d.call(7, (dx + W / 2, dy + H - HZ / 2), (dx + W / 2 + 60, dy + H + 40))
+    d.call(8, (dx + W / 2, dy + H / 2), (dx + W / 2, dy - 30))
+    d.call(9, (dx - 6, dy + H / 2), (dx - 28, dy + H / 2 - 40))
     cx = dx + W + 50
     d.rrect(cx, dy, W, H, RT, RB, stroke=SOFT, width=0.8)
-    d.rrect(cx + 5, dy + 5, W - 10, H - HZ - 5, max(RT - 5, 4), 8, width=1.3)
-    for i in range(1, 7):
-        yy = dy + 5 + i * (H - HZ - 5) / 7
-        d.line([(cx + 12, yy), (cx + W - 12, yy)], stroke=SOFT, width=0.5)
-    for i in range(1, 6):
-        xx = cx + 5 + i * (W - 10) / 6
-        d.line([(xx, dy + 12), (xx, dy + H - HZ - 6)], stroke=SOFT, width=0.5)
-    d.text(cx + W / 2, dy + H + 22, "deri perde kapı indirilmiş (kış / uyku)", 8)
-    d.call(8, (cx + W / 2, dy + (H - HZ) / 2), (cx + W / 2, dy - 30))
-    # top
+    d.rrect(cx + FR, dy + H - 10, W - 2 * FR, 120, 0, 0, fill="#555", width=1.2)
+    d.text(cx + W / 2, dy + H + 22, "kapı açık: aşağı iner", 8)
     t = View("Üstten", L + 100, W + 110)
     tx, ty = 50, 70
-    t.rrect(tx, ty, L, W, 20, 20)
-    t.stitch(tx, ty, L, W, 20, 20)
+    t.rrect(tx, ty, L, W, 20, 20, fill="#cfcfcf")
     ox, oy = tx + (L - ll) / 2, ty + (W - lw) / 2
     r = lw / 2 - 15
-    t.rrect(ox, oy, ll, lw, r, r, fill="#e9e9e9", width=1.3)
-    for i in range(1, 12):
-        xx = ox + i * ll / 12
-        t.line([(xx, oy + 8), (xx, oy + lw - 8)], stroke=SOFT, width=0.4)
+    t.rrect(ox, oy, ll, lw, r, r, fill="#555", width=1.3)
     t.zip_line([(ox + r, oy - 4), (ox + ll - r, oy - 4)], width=3)
-    t.line([(ox + r, oy + lw + 3), (ox + ll - r, oy + lw + 3)], stroke=ACC, width=1, dash="5 3")
-    t.line([(ox + r, oy - 9), (ox + ll - r, oy - 9)], stroke=ACC, width=1, dash="5 3")
-    t.text(ox + ll / 2, oy + lw + 16, "deri kapak menteşesi (ön)", 7, fill=ACC)
-    t.text(ox + ll / 2, oy - 14, "file kapak menteşesi (arka)", 7, fill=ACC)
     for hx in (tx + L / 2 - 95, tx + L / 2 + 95):
         t.line([(hx, ty - 6), (hx, ty + W + 6)], width=5)
         t.line([(hx, ty - 6), (hx, ty + W + 6)], width=3, stroke="#fff")
     t.dim((tx, ty + W + 14), (tx + L, ty + W + 14), f"{L}", 6)
     t.dim((tx + L + 26, ty), (tx + L + 26, ty + W), f"{W}", 0, vertical=True)
-    t.call(9, (ox + ll / 2, oy + lw / 2), (tx + 30, ty - 30))
-    t.call(10, (ox + ll - r - 20, oy + lw + 3), (tx + L - 30, ty + W + 40))
-    # awning open
-    a2 = View("Üst deri kapak tente konumunda (yaz)", L + 100, H + 210)
-    ax, ay = 50, 190
-    a2.rrect(ax, ay, L, H, 22, 10, stroke=SOFT, width=0.9)
-    vx0, vx1, vy = ax + (L - ll) / 2 - 5, ax + (L + ll) / 2 + 5, ay - 110
-    a2.line([(ax + (L - ll) / 2, ay + 2), (ax + (L + ll) / 2, ay + 2)], stroke=SOFT, width=2, dash="2 2")
-    a2.rrect(vx0, vy - 8, vx1 - vx0, 10, 5, 5, width=1.5)
-    for sx in (vx0 + 30, vx1 - 30):
-        a2.line([(sx, ay + 2), (sx + (8 if sx > ax + L / 2 else -8), vy + 2)], stroke=ACC, width=1.6)
-    a2.dim((vx1 + 30, vy), (vx1 + 30, ay), "~110", 0, vertical=True)
-    a2.call(11, (vx0 + 30, (ay + vy) / 2), (ax - 20, vy))
-    calls = [(1, "Vegan deri saplar" + (" (6 mm EVA), üstte çıtçıtlı birleşim kuşağı" if sirius else ", yuvarlak (içi Ø10 kordon)")),
-             (2, "Ön cep" + (", #5 YKK metal fermuar" if sirius else ", gizli mıknatıslı")),
-             (3, "Üst deri kapak kapalı: fileyi örter (kış / uyku)"),
-             (4, "Marka yaması" if sirius else "Logo (L1/L2/L3 seçeneği)"),
-             (5, f"Yan kapı: {FR} mm vegan deri çerçeve, evcil file"),
-             (6, f"#8 YKK metal kapı fermuarı, iki sürgü; üstten iki yana {HZ} mm'ye iner, çekecekler deri tırnağa kilitlenir"),
-             (7, "Alt bant = menteşe: kapı rampa gibi yere iner"),
-             (8, "Deri perde kapı: kapitone, yalıtımlı; üstten sarkar, 6 gizli mıknatısla oturur; yukarı sarılıp iki kayışla tam ya da yarı açık durur. File kapıdan bağımsız"),
-             (9, f"Üst kapak: file {ll} × {lw}, 3/4 çevresi #5 metal fermuar; köpek üstten alınır"),
-             (10, "Kelebek kapaklar: file kapak arka kenardan, deri kapak ön kenardan menteşeli; ayrı ayrı ya da birlikte açılır"),
-             (11, "Deri kapak tente konumunda: iki katlanır kol, ~110 mm; file kapalı kalır, hava her yandan girer")]
-    if sirius:
-        b = View("Arkadan (uzun yan)", L + 100, H + 120)
-        bx, by = 50, 100
-        b.rrect(bx, by, L, H, 22, 10)
-        b.rrect(bx, by + 40, L, 105 - 25, 0, 0, width=0.9)
-        b.zip_line([(bx + 4, by + 45), (bx + 4, by + 115)], width=3)
-        b.zip_line([(bx + L - 4, by + 45), (bx + L - 4, by + 115)], width=3)
-        b.call(12, (bx + L / 2, by + 80), (bx + L / 2, by - 15))
-        calls.append((12, "Bavul kolu geçişi; iki ucu fermuarla kapanınca evrak cebi"))
-        return [f.svg(), d.svg(), t.svg(), a2.svg(), b.svg()], calls
-    return [f.svg(), d.svg(), t.svg(), a2.svg()], calls
+    t.call(10, (ox + ll / 2, oy + lw / 2), (tx + 30, ty - 30))
+    calls = [(1, "Yuvarlak koyu deri saplar (içi Ø10 kordon), dikey kayışların tokalarından geçer"),
+             (2, "Ön cep fermuarı: koyu üst bandın alt kenarında"),
+             (3, "Dikey kayış (koyu deri, iki yanda ikişer): üst banttan tabana"),
+             (4, "Uç kayışı: 4 dekoratif perçin, üstte D halka, altta toka"),
+             (5, "Marka yaması / logo (L1/L2/L3) açık renk gövdenin ortasında; bagaj etiketi uç kayışının D halkasından sarkar"),
+             (6, "Uçlarda ikinci fermuar: genişleme körüğü (+60 mm)"),
+             (7, "Arka yatay kayış: bavul kolu geçişi"),
+             (8, f"Yan kapı: {FR} mm gövde renginde çerçeve, koyu evcil file; üç kenardan #8 YKK metal fermuar"),
+             (9, "Dış fermuar: genişleme körüğü"),
+             (10, f"Üst oval file panel {ll} × {lw}: 3/4 #5 metal fermuar, üstten açılır")]
+    return [f.svg(), b.svg(), d.svg(), t.svg()], calls
 
 
 def sirius_flats():

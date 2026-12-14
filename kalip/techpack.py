@@ -202,14 +202,13 @@ FAMILY = """<div class="box"><b>Aile özellikleri (v2.1, bütün modellerde).</b
 termal (folyolu) biberon bölmesi; biberonlardan ayrı, içi silinebilir emzik cebi; kirli bezler için içi su geçirmez,
 fermuarlı, çıkarılabilir torba; telefon cebinin arkasında manyetik kablosuz powerbank için şarj cebi. Logo ve
 fermuar çekeceği maliyete göre seçilir (bölüm 5'in altındaki seçenek tablosu).</div>"""
-PETBOX = """<div class="box"><b>Spacehugo Pets (v2.3).</b> Doktor çantası formu, <b>ikiz kapaklar</b>: her açılışta bir file, bir
-deri kapak; ayrı ayrı ya da birlikte kullanılır. <b>Yan:</b> file kapı (üstten iki yana fermuar, alt bant menteşe, rampa gibi
-yere iner) + üstünde kapitone yalıtımlı <b>deri perde kapı</b> (üstten sarkar, mıknatısla oturur; yukarı sarılıp kayışla tam ya da
-yarı açık durur). <b>Üst:</b> tek oval açıklıkta <b>kelebek kapaklar</b>: file kapak arka kenardan, deri kapak ön kenardan açılır;
-deri kapak iki katlanır kolla <b>güneş tentesi</b> olur. <b>Kış yuvası:</b> çıkarılabilir termal iç duvar, peluş battaniye kapağı,
-yastık altında iklim pedi cebi (yazın serinletici jel, kışın yalıtım pedi). Arka uçtaki file pencere hiç örtülmez. Ayrıca
-çıkarılabilir taban levhası, yıkanan peluş yastık, iç emniyet kordonu, kilitlenen fermuar çekecekleri. Havayolu ölçüleri
-ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
+PETBOX = """<div class="box"><b>Spacehugo Pets (v2.4).</b> Walkyone Duovera yapısı: açık renk nubuk görünümlü gövde, koyu deri
+kaplamalar (üst bant, uzun yanlarda sap köklü dikey kayışlar, perçinli uç kayışları, D halka ve tokalar, arka yatay kayış =
+bavul geçişi, koyu taban); <b>yan kapı</b> gövde renginde çerçeveli koyu file, üç kenardan fermuar, aşağı iner; uçlarda ikinci
+fermuar = <b>genişleme körüğü</b>; üst bantta <b>oval file panel</b> fermuarla açılır; üst bandın altında fermuarlı ön cep;
+yuvarlak saplar, bagaj etiketi. Bizden: Spacehugo markası, açık yulaf imza astar, açık altın metal; içte kış yuvası (termal
+iç duvar, battaniye kapağı, iklim pedi), taban levhası, yıkanır yastık, emniyet kordonu, kilitli fermuar çekecekleri.
+Havayolu ölçüleri ölçü tablosunda; numune doluyken ölçülür ve tartılır.</div>"""
 
 def index(results):
     rows = []

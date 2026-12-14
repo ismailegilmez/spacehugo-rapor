@@ -1,44 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 665.3 444.0" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 682.5 444.0" font-family="Arial, Helvetica, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<polygon points="2.00,442.00 663.33,442.00 663.33,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
-<polygon points="12.00,432.00 653.33,432.00 653.33,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
-<polyline points="162.00,442.00 162.00,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="162.00,2.00 162.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="287.66,442.00 287.66,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="287.66,2.00 287.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="332.66,442.00 332.66,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="332.66,2.00 332.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="377.66,442.00 377.66,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="377.66,2.00 377.66,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="503.33,442.00 503.33,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polyline points="503.33,2.00 503.33,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
-<polygon points="262.66,352.00 402.66,352.00 402.66,92.00 262.66,92.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="332.66" y="223.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst açıklık (kesilir)</text>
-<polygon points="32.00,352.00 142.00,352.00 142.00,92.00 32.00,92.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="87.00" y="223.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön cep (gizli mıknatıslı)</text>
-<polygon points="81.00,247.00 93.00,247.00 93.00,197.00 81.00,197.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="87.00" y="223.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">logo</text>
-<polygon points="112.00,309.50 142.00,309.50 142.00,284.50 112.00,284.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="127.00" y="298.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<polygon points="112.00,159.50 142.00,159.50 142.00,134.50 112.00,134.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="127.00" y="148.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<polygon points="503.33,309.50 533.33,309.50 533.33,284.50 503.33,284.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="518.33" y="298.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<polygon points="503.33,159.50 533.33,159.50 533.33,134.50 503.33,134.50" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
-<text x="518.33" y="148.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">sap</text>
-<text x="332.66" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
-<text x="332.66" y="425.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
-<text x="87.00" y="223.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
-<text x="578.33" y="223.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
-<polyline points="182.66,244.00 482.66,244.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="182.66,244.00 188.30,246.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="182.66,244.00 188.30,241.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="482.66,244.00 477.03,241.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<polyline points="482.66,244.00 477.03,246.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
-<text x="332.66" y="209.29" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y3</text>
-<text x="332.66" y="214.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde (iki uzun yan + üst)</text>
-<text x="332.66" y="220.63" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Vegan deri × 1</text>
-<text x="332.66" y="226.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
-<text x="332.66" y="231.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
-<text x="332.66" y="237.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Tek parça: iki uzun yan ve üst; kapı kenarına kapı fermuarı dikilir. Üstte kapak açıklığı, yanlarda cep ve sap yerleri işaretli</text>
+<polygon points="2.00,442.00 680.50,442.00 680.50,2.00 2.00,2.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.5"/>
+<polygon points="12.00,432.00 670.50,432.00 670.50,12.00 12.00,12.00" fill="none" stroke="rgb(114,114,114)" stroke-width="0.25" stroke-dasharray="3 2"/>
+<polyline points="182.00,442.00 182.00,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="182.00,2.00 182.00,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="276.25,442.00 276.25,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="276.25,2.00 276.25,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="341.25,442.00 341.25,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="341.25,2.00 341.25,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="406.25,442.00 406.25,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="406.25,2.00 406.25,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="500.50,442.00 500.50,437.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polyline points="500.50,2.00 500.50,7.00" fill="none" stroke="rgb(0,0,0)" stroke-width="0.6"/>
+<polygon points="271.25,352.00 411.25,352.00 411.25,92.00 271.25,92.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="341.25" y="223.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">üst file açıklığı (kesilir)</text>
+<polygon points="12.00,332.00 182.00,332.00 182.00,302.00 12.00,302.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="97.00" y="318.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
+<polygon points="12.00,142.00 182.00,142.00 182.00,112.00 12.00,112.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="97.00" y="128.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
+<polygon points="12.00,410.00 182.00,410.00 182.00,380.00 12.00,380.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="97.00" y="396.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
+<polygon points="12.00,64.00 182.00,64.00 182.00,34.00 12.00,34.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="97.00" y="50.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
+<polygon points="390.50,332.00 560.50,332.00 560.50,302.00 390.50,302.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="475.50" y="318.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
+<polygon points="390.50,142.00 560.50,142.00 560.50,112.00 390.50,112.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="475.50" y="128.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">dikey kayış (sap kökü)</text>
+<polygon points="390.50,410.00 560.50,410.00 560.50,380.00 390.50,380.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="475.50" y="396.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
+<polygon points="390.50,64.00 560.50,64.00 560.50,34.00 390.50,34.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="475.50" y="50.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">uç kayışı (perçinli)</text>
+<polygon points="67.00,347.00 177.00,347.00 177.00,97.00 67.00,97.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="122.00" y="223.12" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">ön cep (fermuar üst bandın altında)</text>
+<polygon points="86.00,244.00 108.00,244.00 108.00,199.00 86.00,199.00" fill="none" stroke="rgb(191,89,12)" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="97.00" y="222.62" font-size="3.2" fill="rgb(191,89,12)" text-anchor="middle">marka</text>
+<text x="341.25" y="21.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">↑ ön panel / fermuar kenarı</text>
+<text x="341.25" y="425.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">arka panel kenarı ↓</text>
+<text x="97.00" y="223.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sağ yan</text>
+<text x="585.50" y="223.19" font-size="3.4" fill="rgb(191,89,12)" text-anchor="middle">sol yan</text>
+<polyline points="191.25,244.00 491.25,244.00" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="191.25,244.00 196.88,246.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="191.25,244.00 196.88,241.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="491.25,244.00 485.61,241.94" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<polyline points="491.25,244.00 485.61,246.06" fill="none" stroke="rgb(25,76,178)" stroke-width="0.35"/>
+<text x="341.25" y="209.30" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Lyra · Y3</text>
+<text x="341.25" y="214.97" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle" font-weight="bold">Gövde (iki uzun yan + üst)</text>
+<text x="341.25" y="220.64" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Nubuk görünümlü gövde × 1</text>
+<text x="341.25" y="226.31" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Astar × 1</text>
+<text x="341.25" y="231.98" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Dikiş payı dahil: 10 mm</text>
+<text x="341.25" y="237.65" font-size="4.2" fill="rgb(0,0,0)" text-anchor="middle">Açık renk gövde, tek parça: iki uzun yan ve üst; üstüne koyu deri üst bant ve kayışlar dikilir. Kayış, cep ve üst file yerleri işaretli</text>
 </svg>
