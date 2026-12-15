@@ -27,17 +27,18 @@ button:hover{background:var(--sage);color:#fff}
 <nav class="toc" aria-label="Bölümler"><a href="./">← Tüm raporlar</a></nav>
 <div class="wrap">
 <h1>Satış hesaplayıcı</h1>
-<p class="lead">Beyaz kutulardaki rakamları değiştir; tablo aylık ve yıllık kârı hemen yeniden hesaplar. Bütün tutarlar KDV dahildir, yani faturada ödediğin ya da müşterinin ödediği rakamdır. Kargo ve komisyon bilerek en kötü durumdan yazıldı.</p>
+<p class="lead">Beyaz kutulardaki rakamları değiştir; tablo aylık ve yıllık kârı hemen yeniden hesaplar. Bütün tutarlar KDV dahildir, yani faturada ödediğin ya da müşterinin ödediği rakamdır. Komisyon bilerek en yüksek orandan yazıldı.</p>
 <div class="top">
 <button id="reset" type="button">Varsayılanlara dön</button>
 </div>
 <div class="tbl"><table id="t"></table></div>
-<p class="note">Kaynaklar: Trendyol komisyonu, çanta için %21,36 (<a href="https://www.ideasoft.com.tr/trendyol-komisyon-oranlari/">ideasoft</a>, <a href="https://yengec.co/blog/trendyol-komisyon-oranlari">Yengeç</a>) ile %21,5–22,5 (<a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt</a>, <a href="https://tpro360.com/trendyol-komisyon-oranlari/canta">TPro360</a>); bebek bakım, beslenme ve evcil hayvan çantasının kendi oranı bulunamadı, satıcı panelinden bakılmalı. Hizmet bedeli 10,99 TL + KDV (15 Haziran 2026'dan beri). Kargo: Trendyol anlaşmalı desi tablosu, 5 Ekim 2026, KDV hariç (<a href="https://ezv.com.tr/kargo-ucretleri/trendyol">EZV</a>); Yurtiçi 16 desi 292,69 TL, Trendyol Express 16 desi 213,82 TL; 1 Ocak 2027 için açıklanmış zam bulunamadı. Desi tahmini: çanta ölçüsüne hediye kutusu ve dış koli için her yönde 8 cm eklendi, (U × G × Y) ÷ 3000; bebek çantaları 16, Orbit 8, Atlas ve Sirius 18, Lyra 20 desi; ortalama ~16. Stopaj %1 (1 Ocak 2025'ten beri). Üretim, iade oranı, reklam, danışmanlık, mali müşavir ve diğer giderler senin tahminin. Değişikliklerin bu tarayıcıda saklanır.</p>
+<p class="note">Kaynaklar: Trendyol komisyonu, çanta için %21,36 (<a href="https://www.ideasoft.com.tr/trendyol-komisyon-oranlari/">ideasoft</a>, <a href="https://yengec.co/blog/trendyol-komisyon-oranlari">Yengeç</a>) ile %21,5–22,5 (<a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt</a>, <a href="https://tpro360.com/trendyol-komisyon-oranlari/canta">TPro360</a>); bebek bakım, beslenme ve evcil hayvan çantasının kendi oranı bulunamadı, satıcı panelinden bakılmalı. Hizmet bedeli 10,99 TL + KDV (15 Haziran 2026'dan beri). Kargo: Trendyol anlaşmalı desi tablosu, 5 Ekim 2026, KDV hariç (<a href="https://ezv.com.tr/kargo-ucretleri/trendyol">EZV</a>); Trendyol Express 16 desi 213,82 TL (en pahalısı Yurtiçi: 292,69 TL); 1 Ocak 2027 için açıklanmış zam bulunamadı. Desi tahmini: çanta ölçüsüne hediye kutusu ve dış koli için her yönde 8 cm eklendi, (U × G × Y) ÷ 3000; bebek çantaları 16, Orbit 8, Atlas ve Sirius 18, Lyra 20 desi; ortalama ~16. Stopaj %1 (1 Ocak 2025'ten beri). Üretim, iade oranı, reklam, danışmanlık, mali müşavir ve diğer giderler senin tahminin. Değişikliklerin bu tarayıcıda saklanır.</p>
 </div>
 <script>
-const DEF={qty:300,price:3900,cost:1000,pack:70,ship:351,comm:22.5,fee:13.19,ret:8,adday:1000,adcons:30000,acc:10000,other:5000,inv:100};
+const DEF={qty:300,price:3900,cost:1000,pack:70,ship:257,comm:22.5,fee:13.19,ret:8,adday:1000,adcons:30000,acc:10000,other:5000,inv:100};
 const KEY="spacehugo-hesap-v3";
 let S;try{S=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){S={...DEF}}
+if(S.ship===351)S.ship=257;   // eski varsayılan (Yurtiçi) yerine Trendyol Express
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const tl=v=>(v<0?"−":"")+Math.abs(Math.round(v)).toLocaleString("tr-TR")+" TL";
 const n=v=>Math.round(v).toLocaleString("tr-TR");
@@ -73,7 +74,7 @@ const ROWS=[
  ["Ambalaj",["pack","TL / çanta",5],"Kutu, toz torbası, kart, kargo poşeti.","pack","-"],
  ["Trendyol komisyonu",["comm","% satış fiyatının",0.1],"Trendyol'un her satıştan aldığı yüzde payı. Kaynaklar çanta için %21,36 ile %22,5 arası veriyor; en yükseği yazıldı. İade edilen satışın komisyonu geri verilir.","comm","-"],
  ["Trendyol hizmet bedeli",["fee","TL / sipariş",0.01],"Komisyondan ayrı, her siparişte alınan sabit ücret (10,99 TL + KDV). İkisi ayrı ayrı kesilir.","fee","-"],
- ["Kargo",["ship","TL / paket",1],"En pahalı anlaşmalı kargo (Yurtiçi) ve hediye kutusu + koliyle ortalama 16 desi: 292,69 TL + KDV. Trendyol Express ile aynı paket yaklaşık 257 TL.","ship","-"],
+ ["Kargo",["ship","TL / paket",1],"Trendyol Express, hediye kutusu + koliyle ortalama 16 desi: 213,82 TL + KDV ≈ 257 TL. Gönderdiğin her paket için ödenir.","ship","-"],
  ["İade zararı",["ret","% sipariş",1],'Siparişlerin bu kadarı geri gelir (<b data-o="ret"></b> paket). Her biri zarar sayıldı: çantanın üretimi, ambalajı, gidiş ve dönüş kargosu, hizmet bedeli. Komisyonu geri verilir.',"retloss","-"],
  ["Reklam bütçesi",["adday","TL / gün",100],"Trendyol, Instagram ve Meta reklamlarına günlük harcama; aylık tutar = günlük × 30.","ads","-"],
  ["Reklam danışmanlığı",["adcons","TL / ay",500],"Reklamları yöneten firmanın sabit aylık ücreti.","adcons","-"],
