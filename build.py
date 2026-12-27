@@ -1,4 +1,4 @@
-"""Builds the single Spacehugo report page (index.html) from hand-written sections
+"""Builds old.html (the baby-bag era report, kept under the Old tab) from hand-written sections
 plus the two earlier research reports. Run: python3 build.py"""
 import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent
@@ -35,12 +35,14 @@ page = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="claude:search" content="Türkçe iç rapor: bir anne-bebek çantası markasının bütün çalışmaları tek sayfada; marka, ürünler, 2022 satış analizi, pazar ve rakipler, maliyet, üreticiler, teknik dosya ve iş planı. Sade keten tonlarında uzun bir rapor sayfası.">
-<title>Spacehugo · Tüm raporlar</title>
+<title>Spacehugo · Old (bebek çantası dönemi)</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
-<style>{CSS}</style>
+<style>{CSS}
+.oldnote{{background:var(--oat);font-size:14px;padding:10px 20px;text-align:center}}</style>
 </head>
 <body>
-<nav class="toc" aria-label="Bölümler"><a href="#ozet">Özet</a><a href="#premium">Premium v2</a><a href="#neden-biz">Neden biz</a><a href="#pets">Pets</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="kalip/">Kalıplar</a><a href="hesap.html">Satış hesaplayıcı</a><a href="konum.html">Pets konumlandırma</a><a href="uretici-gorusme.html">Üretici görüşmesi</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
+<nav class="toc" aria-label="Bölümler"><a href="./">← Spacehugo Pets</a><a href="#ozet">Özet</a><a href="#premium">Premium v2</a><a href="#neden-biz">Neden biz</a><a href="#pets">Pets (eski taslak)</a><a href="#marka">Marka</a><a href="#urunler">Ürünler</a><a href="#satis2022">2022 satışları</a><a href="#pazar">Pazar ve rakipler</a><a href="#maliyet">Maliyet</a><a href="#ureticiler">Üreticiler</a><a href="#teknik">Teknik dosya</a><a href="kalip/">Kalıplar</a><a href="uretici-gorusme.html">Üretici görüşmesi</a><a href="#plan">Plan</a><a href="#acik">Açık konular</a></nav>
+<div class="oldnote">Old: bebek çantası dönemindeki bütün çalışmalar (27 Aralık 2026'ya kadar). Spacehugo artık yalnızca pets markası; güncel sayfalar <a href="./">Spacehugo Pets</a> sekmesinde.</div>
 <div class="wrap">
 {TOP}
 {PREMIUM}
@@ -59,5 +61,5 @@ page = f"""<!DOCTYPE html>
 </body>
 </html>
 """
-(R / "index.html").write_text(page)
+(R / "old.html").write_text(page)
 print("ok", len(page))

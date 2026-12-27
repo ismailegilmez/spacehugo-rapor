@@ -115,7 +115,7 @@ def techpack(meta, d):
 <title>Spacehugo · {e(meta['name'])} · Teknik föy v{VERSION}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>{CSS}</style></head><body><main>
-<nav class="top"><a href="../">← Bütün kalıplar</a><a href="../../">Ana rapor</a></nav>
+<nav class="top"><a href="../">← Bütün kalıplar</a><a href="../../old.html">Old</a></nav>
 <div class="kicker">SPACEHUGO · TEKNİK FÖY v{VERSION} · {DATE} · İLK NUMUNE İÇİN</div>
 <h1>{e(meta['name'])} <span style="font-size:.55em;color:var(--muted)">(eski adı: {e(meta['old'])})</span></h1>
 <p>{e(meta['type'])} · bitmiş ölçü {e(meta['size'])} mm (yükseklik × genişlik × derinlik) · renkler: {e(meta['colours'])}</p>
@@ -221,7 +221,7 @@ def index(results):
 <title>Spacehugo · Kalıplar ve teknik föyler</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>{CSS}</style></head><body><main>
-<nav class="top"><a href="../">← Ana rapor</a></nav>
+<nav class="top"><a href="../old.html">← Old</a></nav>
 <div class="kicker">SPACEHUGO · KALIPLAR v{VERSION} · {DATE}</div>
 <h1>Kalıplar ve teknik föyler</h1>
 <p>Dokuz modelin (yedi çanta + iki Spacehugo Pets) 1:1 kalıpları, CAD dosyaları ve atölyeye verilecek teknik föyleri. Her modelin sayfasında teknik
