@@ -1,0 +1,37 @@
+"""Builds konum.html: Spacehugo pets-only positioning + the corrected carrier design.
+Images: originals in ~/Downloads/spacehugo-tum-gorseller-jpg, corrected PNGs in ~/dev/spacehugo/photos/carrier-v3."""
+from pathlib import Path
+from PIL import Image
+import glob, os
+HERE = Path(__file__).parent
+SRC = Path.home() / "Downloads/spacehugo-tum-gorseller-jpg"
+FIX = Path.home() / "dev/spacehugo/photos/carrier-v3"
+OUT = HERE / "img/carrier-v3"
+
+def jpg(src, name, w=900):
+    dst = OUT / f"{name}.jpg"
+    im = Image.open(src).convert("RGB")
+    im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save(dst, quality=80, optimize=True, progressive=True)
+    return f"img/carrier-v3/{name}.jpg"
+
+def fixed(stem):
+    p = FIX / f"{stem}.png"
+    return p if p.exists() else None
+
+pairs = []
+for stem in ["01_zumrut_yesili_on_sol_capraz_hero", "02_zumrut_yesili_on_sag_yuksek_capraz", "09_zumrut_yesili_ustten_kapali"]:
+    o = next(SRC.glob(f"*/{stem}.jpg"))
+    f = fixed(stem)
+    if f:
+        pairs.append((jpg(o, stem + "-once", 700), jpg(f, stem, 700), stem))
+gallery = []
+for f in sorted(FIX.glob("*.png")):
+    gallery.append((jpg(f, f.stem + "-g", 600), f.stem.split("_", 1)[1].replace("_", " ")))
+
+pair_html = "".join(f'<div class="pair"><figure><img src="{a}" alt="Önceki görsel" loading="lazy"><figcaption>Önce: fermuar üst kenardan yana dönüyor</figcaption></figure>'
+                    f'<figure><img src="{b}" alt="Düzeltilmiş görsel" loading="lazy"><figcaption>Sonra: her yüz kendi çerçevesinde</figcaption></figure></div>' for a, b, s in pairs)
+gal_html = "".join(f'<figure><img src="{a}" alt="{t}" loading="lazy"><figcaption>{t}</figcaption></figure>' for a, t in gallery)
+
+page = open(HERE / "konum_template.html").read().replace("{{PAIRS}}", pair_html).replace("{{GALLERY}}", gal_html).replace("{{N}}", str(len(gallery)))
+(HERE / "konum.html").write_text(page)
+print("pairs", len(pairs), "gallery", len(gallery))
