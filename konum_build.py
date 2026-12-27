@@ -6,6 +6,7 @@ import glob, os
 HERE = Path(__file__).parent
 SRC = Path.home() / "Downloads/spacehugo-tum-gorseller-jpg"
 FIX = Path.home() / "dev/spacehugo/photos/carrier-v3"
+V4 = Path.home() / "dev/spacehugo/photos/carrier-v4"   # text-only logo, belt loops, plate, new shots
 OUT = HERE / "img/carrier-v3"
 
 def jpg(src, name, w=900):
@@ -15,6 +16,9 @@ def jpg(src, name, w=900):
     return f"img/carrier-v3/{name}.jpg"
 
 def fixed(stem):
+    p = V4 / f"{stem}.png"
+    if p.exists():
+        return p
     p = FIX / f"{stem}.png"
     return p if p.exists() else None
 
@@ -25,7 +29,8 @@ for stem in ["01_zumrut_yesili_on_sol_capraz_hero", "02_zumrut_yesili_on_sag_yuk
     if f:
         pairs.append((jpg(o, stem + "-once", 700), jpg(f, stem, 700), stem))
 gallery = []
-for f in sorted(FIX.glob("*.png")):
+stems = sorted({f.stem for f in FIX.glob("*.png")} | {f.stem for f in V4.glob("[0-9]*.png")})
+for f in (fixed(st) for st in stems):
     gallery.append((jpg(f, f.stem + "-g", 600), f.stem.split("_", 1)[1].replace("_", " ")))
 
 pair_html = "".join(f'<div class="pair"><figure><img src="{a}" alt="Önceki görsel" loading="lazy"><figcaption>Önce: fermuar üst kenardan yana dönüyor</figcaption></figure>'

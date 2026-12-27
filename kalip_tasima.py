@@ -16,8 +16,8 @@ MAT = {  # name, fill, stroke
 }
 
 NAV = ('<nav class="toc" aria-label="Bölümler"><a href="./">Spacehugo Pets</a><a href="konum.html">Konumlandırma ve taşıma çantası</a>'
-       '<a href="kalip-tasima.html" aria-current="page">Basit kalıp</a><a href="hesap.html">Satış hesaplayıcı</a>'
-       '<a class="old" href="old.html">Old</a></nav>')
+       '<a href="kalip-tasima.html" aria-current="page">Basit kalıp</a><a href="paketleme.html">Paketleme</a><a href="hesap.html">Satış hesaplayıcı</a>'
+       '<a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a><a href="old.html">Old</a></nav>')
 
 
 def dim_h(x1, x2, y, label):
@@ -93,7 +93,8 @@ P.append(("A3", "Ön yarım ay kapak", 2, "deri",
 P.append(("B", "Arka yüz", 1, "deri",
           piece(52, 32, "deri", '<rect x="7" y="15" width="18" height="14" class="pl"/><rect x="27" y="15" width="18" height="14" class="pl"/>'
                 + '<rect x="11" y="6" width="30" height="6" class="pl"/>' + mark(26, 9.8, "valiz bandı (B3)") + mark(16, 22.5, "cep (B2)") + mark(36, 22.5, "cep (B2)")),
-          ["Valiz bandı: üstten 6 cm aşağıda, ortada, yalnız sağ ve sol kısa uçlarından dikilir (bavulun sapı alttan içinden geçer).",
+          ["Emniyet kemeri ilmekleri (O): iki kısa kenarın yanında, ortada dikey.",
+           "Valiz bandı: üstten 6 cm aşağıda, ortada, yalnız sağ ve sol kısa uçlarından dikilir (bavulun sapı alttan içinden geçer).",
            "İki cep: alttan 3 cm yukarıda, aralarında 2 cm."]))
 P.append(("B2", "Arka fermuarlı cep", 2, "deri",
           piece(20, 16, "deri", zip_line("M2,2.5 L18,2.5") + mark(10, 9, "üstte 18 cm fermuar")),
@@ -148,30 +149,39 @@ P.append(("L", "Gizli AirTag gözü", 2, "astar",
            "Yeri: arka astarın sol alt köşesi, tabandan 3 cm yukarıda. Yatak konunca görünmez; fermuar astarla aynı renkte.",
            "Sert levhadan önce dikilir. Metal plaka ya da folyo koyma: sinyali keser."]))
 P.append(("M", "Hediye tasma", 2, "deri", piece(45, 2.5, "deri", allowance=False),
-          ["2 kat üst üste dikilir, kenarı boyanır. 20 mm altın toka, 1 D halka (künye ve AirTag tutucu için), 5 delik.",
-           "Bu ölçü 26–36 cm boyun içindir; küçük ve büyük boy için boy 35 ve 55 cm kesilir. Çantanın rengiyle aynı deri."]))
+          ["2 RENK: dış kat çantanın ana rengi, iç kat (köpeğin boynuna gelen taraf) çantanın iç astarının rengi (zümrüt çantada bordo). Aynı ölçüde 1 dış + 1 iç kesilir, üst üste dikilir, kenarı boyanır.",
+           "20 mm altın toka, 1 D halka (künye ve AirTag tutucu için), 5 delik.",
+           "Bu ölçü 26–36 cm boyun içindir; küçük ve büyük boy için boy 35 ve 55 cm kesilir. Dış kat çantanın rengiyle aynı deri."]))
 P.append(("N", "Hediye AirTag tutucu", 2, "deri", piece(5, 11, "deri", '<circle cx="2.5" cy="3.2" r="1.6" class="hole"/>' + mark(2.5, 8.5, "kayış ilmeği"), allowance=False),
           ["2 kat; ön katta 3,2 cm yuvarlak pencere kesilir, AirTag arasına girer, kenarı dikilir.",
            "Alt ucu ikiye katlanıp tasmanın geçeceği ilmek olur; çıtçıtla kapanır. Tasmayla aynı renk."]))
+P.append(("O", "Emniyet kemeri ilmeği", 4, "deri", piece(6, 12, "deri", mark(3, 6.5, "dik"), allowance=False),
+          ["4 adet: 2 ilmek, her biri 2 kat. Bitince 4 × 10 cm.",
+           "Arka yüze (B), iki kısa kenarın yanına, kenardan 2 cm içeride, ortada dikey dikilir; yalnız üst ve alt uçlarından. Arabanın emniyet kemeri yatay olarak ikisinin içinden geçer.",
+           "En az 3 sıra sağlam dikiş; kemer çantayı bu ilmeklerden tutar."]))
+P.append(("P", "Pasaport ve aşı karnesi kılıfı", 2, "deri", piece(22, 15, "deri", '<line x1="11" y1="0" x2="11" y2="15" class="fold"/>' + mark(11, 8, "ortadan katlanır"), allowance=False),
+          ["Dış kat ve iç kat, 2 adet; bitince açık hali 20 × 14 cm, kapalı 10 × 14 cm (pasaport boyu).",
+           "İçte iki cep: deri 11 × 15 cm, 2 adet (biri pasaport, biri aşı karnesi). Bir kalem ilmeği. Dışta yalnız 'spacehugo' sıcak altın baskı.",
+           "Hediye olarak çantayla verilir; çantayla aynı renk."]))
 
 RULE = """<div class="rule"><b>Tek kural</b><p>Çantanın 12 kenarı ve 8 köşesi her zaman <u>kesintisiz biyeli sert kenar</u>dır. <b>Hiçbir fermuar bir kenarı ya da köşeyi geçmez.</b> Üstteki file kendi fermuarıyla yalnız üst yüzün içinde açılır. Yalnız <b>sol yan</b> kapıdır ve aşağı iner; sağ yan açılmaz.</p></div>"""
 
 HOW = [
     ("Kes", "Bütün parçaları listeye göre kes. Ölçüleri derinin arkasına cetvel ve tebeşirle çiz. Kesik çizgi dikiş yeridir: kenardan 1 cm içeride.", "01_zumrut_yesili_on_sol_capraz_hero"),
-    ("Ön yüz", "Pencereyi kes. Filesini (A2) arkadan dik. Yarım ay kapağı (A3) dik. Sap tırnaklarını halkalarla tak. Logoyu çak.", "03_zumrut_yesili_tam_on_cephe"),
-    ("Arka yüz", "İki fermuarlı cebi (B2) ve valiz bandını (B3) dik. Bandı yalnız iki kısa ucundan dik.", "04_zumrut_yesili_arka_cephe_kapali"),
+    ("Ön yüz", "Pencereyi kes. Filesini (A2) arkadan dik. Yarım ay kapağı (A3) dik. Sap tırnaklarını halkalarla tak. Logoyu çak (yalnız spacehugo yazısı).", "03_zumrut_yesili_tam_on_cephe"),
+    ("Arka yüz", "İki fermuarlı cebi (B2), valiz bandını (B3) ve iki emniyet kemeri ilmeğini (O) dik. Bandı yalnız iki kısa ucundan, ilmekleri yalnız üst ve alt uçlarından dik.", "04_zumrut_yesili_arka_cephe_kapali"),
     ("Üst yüz", "Pencereyi kes. Fermuarı üç kenara dik. File kapağı (E2) sol kenardan sabit dik, öbür üç kenarını fermuara dik. Rulo kayışlarını tak.", "09_zumrut_yesili_ustten_kapali"),
     ("Sol yan: kapı", "File (C2) ve krem (C3) parçalarını birleştir, kenarını biyele. Fermuarı çerçeveyle kapının arasına üç kenardan dik. Kapının alt kenarı fermuarsız, çerçeveye dikili: menteşe olur, kapı aşağı iner.", "08_zumrut_yesili_sol_yan_profil"),
     ("Sağ yan: sabit", "Aynı paneli fermuarsız, doğrudan çerçeveye dik. Bu taraf açılmaz.", "07_zumrut_yesili_sag_yan_profil"),
     ("Levhalar", "Her yüzün levhasını (K) derinin arkasına yapıştır, üstüne astarını yapıştır. Tabana 5 ayağı levhadan geçirerek çak.", "11_zumrut_yesili_alt_taban_5_ayak"),
     ("Birleştir", "Altı yüzü biyeyle birbirine dik: önce tabana ön, arka ve iki yan; en son üst. Her kenarda biye var, köşede fermuar yok.", "02_zumrut_yesili_on_sag_yuksek_capraz"),
-    ("İç ve yatak", "Emniyet kordonunu, iç cebi ve gizli AirTag gözünü kontrol et. Yatağı (J) dik, içine süngeri koy, çantaya yerleştir.", "15_zumrut_yesili_makro_ic_mekan_karabina"),
+    ("İç ve yatak", "Emniyet kordonunu, iç cebi, gizli AirTag gözünü ve numaralı plakayı kontrol et; kartın numarası plakayla aynı olsun. Yatağı (J) dik, içine süngeri koy, çantaya yerleştir.", "15_zumrut_yesili_makro_ic_mekan_karabina"),
     ("Kontrol", "Ölç: 50 × 30 × 30 cm. Tart: boş çanta (yatak, askı dahil) mümkünse 2 kg'ın altında. Fermuarlar takılmadan açılıyor mu, kapı yere düz iniyor mu, sağ yan sağlam mı?", "13_zumrut_yesili_yatak_disarida"),
 ]
 
 HW = [("Fermuar, no.5 metal, altın", "80 cm × 1 (kapı, tek kafa) · 120 cm × 1 (üst file, çift kafa) · 18 cm × 2 (arka cepler) · 25 cm × 1 (iç cep)"),
       ("Kare halka 25 mm", "4 (saplar)"), ("D halka 25 mm", "2 (askı) + 1 (iç kordon)"), ("Kanca 25 mm", "2 (askı)"),
-      ("Ayar tokası 25 mm", "1 (askı)"), ("Küçük karabina", "1 (iç emniyet kordonu)"), ("Metal ayak", "5"), ("Metal logo", "1"),
+      ("Ayar tokası 25 mm", "1 (askı)"), ("Küçük karabina", "1 (iç emniyet kordonu)"), ("Metal ayak", "5"), ("Metal logo (yalnız \"spacehugo\" yazısı, köpek başı YOK)", "1"), ("Numaralı metal plaka 6 × 2 cm (\"spacehugo\" + No. 0001…)", "1, iç arka astara perçinle"), ("Orijinallik kartı", "1, plakayla aynı numara"),
       ("Çıtçıt", "2 (rulo kayışları) + 1 (AirTag tutucu)"), ("Gizli fermuar 6 cm", "1 (AirTag gözü)"), ("Tasma tokası 20 mm + D halka 15 mm", "1 + 1 (hediye tasma)"), ("Sap kordonu 8 mm", "90 cm"),
       ("Fitilli biye (aynı deriden, 2,5 cm şerit + 4 mm kordon)", "≈ 8,5 m"), ("Sünger 5 cm", "46 × 26 cm, 1")]
 
@@ -205,7 +215,7 @@ def steps():
 
 CSS = """
 .wrap{max-width:1180px}
-.toc a[aria-current]{color:var(--ink);font-weight:500}.toc .old{margin-left:auto}
+.toc a[aria-current]{color:var(--ink);font-weight:500}.toc .site{margin-left:auto;color:var(--ink)}
 .rule{background:#fff;border:3px solid #9A3B2E;padding:16px 20px;margin:22px 0;max-width:860px}
 .rule b:first-child{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#9A3B2E;margin-bottom:4px}
 .rule p{font-size:19px;line-height:1.5;margin:0}
@@ -230,6 +240,7 @@ svg .zip{fill:none;stroke:#B8892E;stroke-width:3.5;stroke-dasharray:7 4;vector-e
 svg .pl{fill:none;stroke:#2F5D45;stroke-width:1.5;stroke-dasharray:5 4;vector-effect:non-scaling-stroke}
 svg .ring{fill:#fff;stroke:#B8892E;stroke-width:2;vector-effect:non-scaling-stroke}
 svg .dot{fill:#B8892E}
+svg .fold{stroke:#222;stroke-width:1.5;stroke-dasharray:6 4;vector-effect:non-scaling-stroke}
 svg .mk{font:600 2px "Jost",sans-serif;fill:#222}
 svg .dm{stroke:#222;stroke-width:1.2}
 svg .dt{font:600 17px "Jost",sans-serif;fill:#111;text-anchor:middle}
