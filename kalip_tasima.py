@@ -8,7 +8,6 @@ S = 6  # px per cm in the drawings
 
 MAT = {  # name, fill, stroke
     "deri": ("Dış deri (mikrofiber vegan deri ya da süet görünümlü mikrofiber)", "#CFE0D4", "#2F5D45"),
-    "krem": ("Krem deri (yan alt paneller)", "#F1E6CF", "#9C8455"),
     "file": ("File (kare gözlü, sağlam evcil hayvan filesi)", "url(#mesh)", "#555"),
     "astar": ("Astar (kapitone, bordo)", "#E9C9CD", "#7A2E3A"),
     "levha": ("Sert levha (2 mm PP plaka)", "#D5E3F2", "#3B6A9A"),
@@ -110,7 +109,7 @@ P.append(("C", "Yan çerçeve (iki yan için)", 2, "deri",
            "Üst ortada omuz askısının D halkası (tırnak H2)."]))
 P.append(("C2", "Yan panelin üstü (file)", 2, "file", piece(26, 15, "file"),
           ["Sol kapı ve sağ sabit panel için birer adet."]))
-P.append(("C3", "Yan panelin altı (krem)", 4, "krem", piece(26, 15, "krem"),
+P.append(("C3", "Yan panelin altı (deri, çantanın ana rengi)", 4, "deri", piece(26, 15, "deri"),
           ["4 adet: her panel için bir dış, bir iç yüz. File ile ortadan birleşir; panel bitince 24 × 26 cm olur."]))
 P.append(("E", "Üst yüz çerçeve", 1, "deri",
           piece(52, 32, "deri", rhole(*TOP_WIN) + mark(26, 16, "BURAYI KES, AT (köşeler yuvarlak, 3 cm)")
@@ -133,13 +132,13 @@ P.append(("H", "Omuz askısı", 2, "deri", piece(135, 2.5, "deri", allowance=Fal
 P.append(("H2", "D halka tırnağı", 2, "deri", piece(8, 4, "deri", allowance=False), ["Yan çerçevelerin üst ortasına."]))
 P.append(("I", "Astar", 1, "astar", piece(52, 32, "astar", mark(26, 17, "A, B, C, E, F'nin AYNISI")),
           ["Dış deri parçalarının (A, B, 2×C, E, F) her birinden bir tane de kapitone astardan kesilir, pencereler dahil.",
-           "Arka astara 25 cm fermuarlı iç cep (astar 27 × 17 cm) ve emniyet kordonu (deri 32 × 3 cm, küçük karabina, D halka)."]))
+           "Arka astara 25 cm fermuarlı iç cep (astar 27 × 17 cm). İçeride sarkan kordon ya da askı YOK."]))
 P.append(("J", "Hediye yatak", 2, "yatak", piece(48, 28, "yatak"),
           ["Hediye olarak verilir. Üst ve alt, 2 adet. Yan şerit 8 × 146 cm (1 adet). İçine 5 cm sünger 46 × 26 cm. Bitince 46 × 26 × 5 cm, çantadan çıkar."]))
 P.append(("K", "Sert levhalar", 1, "levha",
           piece(49, 29, "levha", mark(24.5, 15, "dış ölçüden her yöne 0,5 cm küçük"), allowance=False),
           ["Ön, arka, üst, alt: 49 × 29 cm, 4 adet (ön ve üstte pencere yine kesilir).",
-           "Yanlar: 29 × 29 cm, 2 adet (pencere kesilir). Kapının krem alt kısmı: 23 × 12 cm, 1 adet.",
+           "Yanlar: 29 × 29 cm, 2 adet (pencere kesilir). Kapının deri alt kısmı: 23 × 12 cm, 1 adet.",
            "Taban için ikinci levha: 49 × 29 cm, 1 adet (köpeğin ağırlığı için çift kat).",
            "Levha dikilmez: deri ile astarın arasına yapıştırılır. İğne yalnız kenardaki deriden geçer."]))
 
@@ -155,8 +154,8 @@ P.append(("M", "Hediye tasma", 2, "deri", piece(45, 2.5, "deri", allowance=False
 P.append(("N", "Hediye AirTag tutucu", 2, "deri", piece(5, 11, "deri", '<circle cx="2.5" cy="3.2" r="1.6" class="hole"/>' + mark(2.5, 8.5, "kayış ilmeği"), allowance=False),
           ["2 kat; ön katta 3,2 cm yuvarlak pencere kesilir, AirTag arasına girer, kenarı dikilir.",
            "Alt ucu ikiye katlanıp tasmanın geçeceği ilmek olur; çıtçıtla kapanır. Tasmayla aynı renk."]))
-P.append(("O", "Emniyet kemeri ilmeği", 4, "deri", piece(6, 12, "deri", mark(3, 6.5, "dik"), allowance=False),
-          ["4 adet: 2 ilmek, her biri 2 kat. Bitince 4 × 10 cm.",
+P.append(("O", "Emniyet kemeri ilmeği", 4, "deri", piece(8, 14, "deri", mark(4, 7.5, "dik"), allowance=False),
+          ["4 adet: 2 ilmek, her biri 2 kat. Bitince 6 × 12 cm; emniyet kemeri (≈ 5 cm) rahat geçer.",
            "Arka yüze (B), iki kısa kenarın yanına, kenardan 2 cm içeride, ortada dikey dikilir; yalnız üst ve alt uçlarından. Arabanın emniyet kemeri yatay olarak ikisinin içinden geçer.",
            "En az 3 sıra sağlam dikiş; kemer çantayı bu ilmeklerden tutar."]))
 P.append(("P", "Pasaport ve aşı karnesi kılıfı", 2, "deri", piece(22, 15, "deri", '<line x1="11" y1="0" x2="11" y2="15" class="fold"/>' + mark(11, 8, "ortadan katlanır"), allowance=False),
@@ -171,17 +170,17 @@ HOW = [
     ("Ön yüz", "Pencereyi kes. Filesini (A2) arkadan dik. Yarım ay kapağı (A3) dik. Sap tırnaklarını halkalarla tak. Logoyu çak (yalnız spacehugo yazısı).", "03_zumrut_yesili_tam_on_cephe"),
     ("Arka yüz", "İki fermuarlı cebi (B2), valiz bandını (B3) ve iki emniyet kemeri ilmeğini (O) dik. Bandı yalnız iki kısa ucundan, ilmekleri yalnız üst ve alt uçlarından dik.", "04_zumrut_yesili_arka_cephe_kapali"),
     ("Üst yüz", "Pencereyi kes. Fermuarı üç kenara dik. File kapağı (E2) sol kenardan sabit dik, öbür üç kenarını fermuara dik. Rulo kayışlarını tak.", "09_zumrut_yesili_ustten_kapali"),
-    ("Sol yan: kapı", "File (C2) ve krem (C3) parçalarını birleştir, kenarını biyele. Fermuarı çerçeveyle kapının arasına üç kenardan dik. Kapının alt kenarı fermuarsız, çerçeveye dikili: menteşe olur, kapı aşağı iner.", "08_zumrut_yesili_sol_yan_profil"),
+    ("Sol yan: kapı", "File (C2) ve deri (C3) parçalarını birleştir, kenarını biyele. Fermuarı çerçeveyle kapının arasına üç kenardan dik. Kapının alt kenarı fermuarsız, çerçeveye dikili: menteşe olur, kapı aşağı iner.", "08_zumrut_yesili_sol_yan_profil"),
     ("Sağ yan: sabit", "Aynı paneli fermuarsız, doğrudan çerçeveye dik. Bu taraf açılmaz.", "07_zumrut_yesili_sag_yan_profil"),
     ("Levhalar", "Her yüzün levhasını (K) derinin arkasına yapıştır, üstüne astarını yapıştır. Tabana 5 ayağı levhadan geçirerek çak.", "11_zumrut_yesili_alt_taban_5_ayak"),
     ("Birleştir", "Altı yüzü biyeyle birbirine dik: önce tabana ön, arka ve iki yan; en son üst. Her kenarda biye var, köşede fermuar yok.", "02_zumrut_yesili_on_sag_yuksek_capraz"),
-    ("İç ve yatak", "Emniyet kordonunu, iç cebi, gizli AirTag gözünü ve numaralı plakayı kontrol et; kartın numarası plakayla aynı olsun. Yatağı (J) dik, içine süngeri koy, çantaya yerleştir.", "15_zumrut_yesili_makro_ic_mekan_karabina"),
+    ("İç ve yatak", "İç cebi, gizli AirTag gözünü ve numaralı plakayı kontrol et; kartın numarası plakayla aynı olsun. Yatağı (J) dik, içine süngeri koy, çantaya yerleştir.", "15_zumrut_yesili_makro_ic_mekan_karabina"),
     ("Kontrol", "Ölç: 50 × 30 × 30 cm. Tart: boş çanta (yatak, askı dahil) mümkünse 2 kg'ın altında. Fermuarlar takılmadan açılıyor mu, kapı yere düz iniyor mu, sağ yan sağlam mı?", "13_zumrut_yesili_yatak_disarida"),
 ]
 
 HW = [("Fermuar, no.5 metal, altın", "80 cm × 1 (kapı, tek kafa) · 120 cm × 1 (üst file, çift kafa) · 18 cm × 2 (arka cepler) · 25 cm × 1 (iç cep)"),
-      ("Kare halka 25 mm", "4 (saplar)"), ("D halka 25 mm", "2 (askı) + 1 (iç kordon)"), ("Kanca 25 mm", "2 (askı)"),
-      ("Ayar tokası 25 mm", "1 (askı)"), ("Küçük karabina", "1 (iç emniyet kordonu)"), ("Metal ayak", "5"), ("Metal logo (yalnız \"spacehugo\" yazısı, köpek başı YOK)", "1"), ("Numaralı metal plaka 6 × 2 cm (\"spacehugo\" + No. 0001…)", "1, iç arka astara perçinle"), ("Orijinallik kartı", "1, plakayla aynı numara"),
+      ("Kare halka 25 mm", "4 (saplar)"), ("D halka 25 mm", "2 (askı)"), ("Kanca 25 mm", "2 (askı)"),
+      ("Ayar tokası 25 mm", "1 (askı)"), ("Metal ayak", "5"), ("Metal logo (yalnız \"spacehugo\" yazısı, köpek başı YOK)", "1"), ("Numaralı metal plaka 6 × 2 cm (\"spacehugo\" + No. 0001…)", "1, iç arka astara perçinle"), ("Orijinallik kartı", "1, plakayla aynı numara"),
       ("Çıtçıt", "2 (rulo kayışları) + 1 (AirTag tutucu)"), ("Gizli fermuar 6 cm", "1 (AirTag gözü)"), ("Tasma tokası 20 mm + D halka 15 mm", "1 + 1 (hediye tasma)"), ("Sap kordonu 8 mm", "90 cm"),
       ("Fitilli biye (aynı deriden, 2,5 cm şerit + 4 mm kordon)", "≈ 8,5 m"), ("Sünger 5 cm", "46 × 26 cm, 1")]
 
