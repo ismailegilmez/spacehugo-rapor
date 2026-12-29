@@ -1,5 +1,5 @@
 """Builds kalip-tasima.html: a very simple cutting pattern for the Spacehugo Pets carrier
-(outside 50 x 30 x 30 cm). Every piece is a rectangle the craftsman draws with a ruler and chalk;
+(outside 50 x 30 x 35 cm: length x depth x height). Every piece is a rectangle the craftsman draws with a ruler and chalk;
 no printing at 1:1 is needed. Run: python3 kalip_tasima.py"""
 import pathlib, html
 R = pathlib.Path(__file__).resolve().parent
@@ -9,7 +9,7 @@ S = 6  # px per cm in the drawings
 MAT = {  # name, fill, stroke
     "deri": ("Dış deri (mikrofiber vegan deri ya da süet görünümlü mikrofiber)", "#CFE0D4", "#2F5D45"),
     "file": ("File (kare gözlü, sağlam evcil hayvan filesi)", "url(#mesh)", "#555"),
-    "astar": ("Astar (kapitone, bordo)", "#E9C9CD", "#7A2E3A"),
+    "astar": ("Astar (kapitone; rengi çantaya göre, zümrütte bordo)", "#E9C9CD", "#7A2E3A"),
     "levha": ("Sert levha (2 mm PP plaka)", "#D5E3F2", "#3B6A9A"),
     "yatak": ("Yatak kumaşı (kapitone krem)", "#F4EFE6", "#8B7D66"),
 }
@@ -71,27 +71,27 @@ def dot(x, y):
 
 
 # ---------- the pieces ----------
-FRONT_WIN = [(3, 4), (49, 4), (49, 14), (42, 9), (10, 9), (3, 14)]
-SIDE_WIN = (4, 4, 24, 26)          # x, y, w, h in cut coordinates
+FRONT_WIN = [(3, 4), (49, 4), (49, 16), (42, 10), (10, 10), (3, 16)]
+SIDE_WIN = (4, 4, 24, 31)          # x, y, w, h in cut coordinates
 TOP_WIN = (4, 4, 44, 24, 3)
 
 P = []  # (code, name, count, mat, svg, notes)
 
 P.append(("A", "Ön yüz", 1, "deri",
-          piece(52, 32, "deri", hole(FRONT_WIN) + mark(26, 7.2, "BURAYI KES, AT") + mark(26, 12, "(arkasına file A2 dikilir)")
+          piece(52, 37, "deri", hole(FRONT_WIN) + mark(26, 7.2, "BURAYI KES, AT") + mark(26, 13, "(arkasına file A2 dikilir)")
                 + f'<rect x="18" y="4" width="2.5" height="2" class="ring"/><rect x="31.5" y="4" width="2.5" height="2" class="ring"/>'
-                + mark(26, 22, "ön yarım ay kapak (A3) buraya") + mark(44, 29, "logo", "middle")),
-          ["Pencere ölçüleri, parçanın sol üst köşesinden: üst kenar 4 cm aşağıda, yanlar 3 cm içeride, ortada 9 cm aşağıda, yanlarda 14 cm aşağıda.",
+                + mark(26, 25, "ön yarım ay kapak (A3) buraya") + mark(44, 34, "logo", "middle")),
+          ["Pencere ölçüleri, parçanın sol üst köşesinden: üst kenar 4 cm aşağıda, yanlar 3 cm içeride, ortada 10 cm aşağıda, yanlarda 16 cm aşağıda.",
            "İki küçük kare: sap halkalarının tırnak yeri (üstten 4 cm, ortadan 6 cm sağa ve sola).",
            "Logo: sağ alt köşe, alttan 4 cm, sağdan 6 cm."]))
-P.append(("A2", "Ön file", 1, "file", piece(48, 12, "file", allowance=False),
+P.append(("A2", "Ön file", 1, "file", piece(48, 14, "file", allowance=False),
           ["Ön yüzün penceresinin arkasına, pencereden her yöne 1 cm taşacak şekilde dikilir."]))
 P.append(("A3", "Ön yarım ay kapak", 2, "deri",
           piece(24, 13, "deri", '<path d="M5,0 A7,7 0 0 0 19,0" class="hole"/>' + mark(12, 10.5, "üstte yarım daire kes (yarıçap 7)"), round_r=3),
           ["2 adet: biri dış, biri iç yüz. Ters yüz dikilir, kenarı boyanır, üst kenarından ön yüze dikilir."]))
 P.append(("B", "Arka yüz", 1, "deri",
-          piece(52, 32, "deri", '<rect x="7" y="15" width="18" height="14" class="pl"/><rect x="27" y="15" width="18" height="14" class="pl"/>'
-                + '<rect x="11" y="6" width="30" height="6" class="pl"/>' + mark(26, 9.8, "valiz bandı (B3)") + mark(16, 22.5, "cep (B2)") + mark(36, 22.5, "cep (B2)")
+          piece(52, 37, "deri", '<rect x="7" y="20" width="18" height="14" class="pl"/><rect x="27" y="20" width="18" height="14" class="pl"/>'
+                + '<rect x="11" y="6" width="30" height="6" class="pl"/>' + mark(26, 9.8, "valiz bandı (B3)") + mark(16, 27.5, "cep (B2)") + mark(36, 27.5, "cep (B2)")
                 + '<rect x="3.5" y="3" width="6" height="12" class="pl"/><rect x="42.5" y="3" width="6" height="12" class="pl"/>' + mark(6.5, 9.6, "O") + mark(45.5, 9.6, "O")),
           ["Arka yüzde FİLE YOK: tamamen kapalı. Dışı deri, içi kapitone astar.",
            "Emniyet kemeri ilmekleri (O), 2 adet, DİK: valiz bandının iki ucunda, kenardan 3,5 cm içeride, üstten 3 cm aşağıda; bitince 6 × 12 cm. Ortaları valiz bandının ortasıyla aynı hizada.",
@@ -103,20 +103,20 @@ P.append(("B2", "Arka fermuarlı cep", 2, "deri",
 P.append(("B3", "Valiz bandı", 2, "deri", piece(32, 8, "deri"),
           ["2 kat: dış ve iç. Birbirine dikilir, uzun kenarları boyanır."]))
 P.append(("C", "Yan çerçeve (iki yan için)", 2, "deri",
-          piece(32, 32, "deri", rhole(*SIDE_WIN, 0) + mark(16, 7.5, "BURAYI KES, AT") + dot(16, 2.6)
-                + zip_line("M3,31 L3,3 L29,3 L29,31") + mark(16, 1.8, "D halka")
-                + '<line x1="4" y1="17" x2="28" y2="17" class="fold"/>' + mark(16, 12.5, "ÜST YARI: FİLE (C2)") + mark(16, 23, "ALT YARI: DERİ (C3)")),
+          piece(32, 37, "deri", rhole(*SIDE_WIN, 0) + mark(16, 7.5, "BURAYI KES, AT") + dot(16, 2.6)
+                + zip_line("M3,36 L3,3 L29,3 L29,36") + mark(16, 1.8, "D halka")
+                + '<line x1="4" y1="19.5" x2="28" y2="19.5" class="fold"/>' + mark(16, 13.5, "ÜST YARI: FİLE (C2)") + mark(16, 27, "ALT YARI: DERİ (C3)")),
           ["2 adet: biri sol yan (KAPI), biri sağ yan (SABİT). İkisi de aynı görünür.",
            "Panel YÜKSEKLİĞE göre ikiye ayrılır: üst yarı file, alt yarı deri. Ayırma çizgisi tabana paralel, panelin bütün genişliği boyunca.",
-           "Pencere: yanlardan ve üstten 4 cm, alttan 2 cm içeride; 24 × 26 cm.",
+           "Pencere: yanlardan ve üstten 4 cm, alttan 2 cm içeride; 24 × 31 cm.",
            "Altın kesik çizgi: yalnız SOL yanda fermuar buraya gelir. Sağ yanda fermuar YOK.",
            "Üst ortada omuz askısının D halkası (tırnak H2)."]))
-P.append(("C2", "Yan panelin üstü (file)", 2, "file", piece(26, 15, "file"),
+P.append(("C2", "Yan panelin üstü (file)", 2, "file", piece(26, 17.5, "file"),
           ["Sol kapı ve sağ sabit panel için birer adet."]))
-P.append(("C3", "Yan panelin altı (deri, çantanın ana rengi)", 3, "deri", piece(26, 15, "deri"),
+P.append(("C3", "Yan panelin altı (deri, çantanın ana rengi)", 3, "deri", piece(26, 17.5, "deri"),
           ["3 adet: sol kapının dış ve iç yüzü (kapı açılınca iç yüz deri görünür), sağ yanın dış yüzü.",
-           "File (C2) ile tam ortadan birleşir; panel bitince 24 × 26 cm: üst yarı file, alt yarı deri."]))
-P.append(("C4", "Sağ yanın altı, iç yüz (kapitone astar)", 1, "astar", piece(26, 15, "astar"),
+           "File (C2) ile tam ortadan birleşir; panel bitince 24 × 31 cm: üst yarı file, alt yarı deri."]))
+P.append(("C4", "Sağ yanın altı, iç yüz (kapitone astar)", 1, "astar", piece(26, 17.5, "astar"),
           ["Sağ yan sabittir; alt yarısının içi kapitone astar. Üst yarı file, içeriden de file görünür."]))
 P.append(("E", "Üst yüz çerçeve", 1, "deri",
           piece(52, 32, "deri", rhole(*TOP_WIN) + mark(26, 16, "BURAYI KES, AT (köşeler yuvarlak, 3 cm)")
@@ -139,15 +139,15 @@ P.append(("G3", "Sap birleştirme tırnağı", 2, "deri", piece(11, 4, "deri", a
 P.append(("H", "Omuz askısı", 2, "deri", piece(135, 2.5, "deri", allowance=False),
           ["2 kat üst üste dikilir, kenarları boyanır. 2 kanca, 1 ayar tokası."]))
 P.append(("H2", "D halka tırnağı", 2, "deri", piece(8, 4, "deri", allowance=False), ["Yan çerçevelerin üst ortasına."]))
-P.append(("I", "Astar", 6, "astar", piece(52, 32, "astar", mark(26, 17, "A, B, C, E, F'nin AYNISI")),
+P.append(("I", "Astar", 6, "astar", piece(52, 37, "astar", mark(26, 19, "A, B, C, E, F'nin AYNISI")),
           ["6 adet: dış deri parçalarının (A, B, 2×C, E, F) her birinden bir tane kapitone astardan kesilir, pencereler dahil. Arka astar (B) tamamen kapalıdır.",
            "Arka astara 25 cm fermuarlı iç cep (astar 27 × 17 cm). İçeride sarkan kordon ya da askı YOK."]))
 P.append(("J", "Hediye yatak", 2, "yatak", piece(48, 28, "yatak"),
           ["Hediye olarak verilir. Üst ve alt, 2 adet. Yan şerit 8 × 146 cm (1 adet). İçine 5 cm sünger 46 × 26 cm. Bitince 46 × 26 × 5 cm, çantadan çıkar."]))
 P.append(("K", "Sert levhalar", 1, "levha",
           piece(49, 29, "levha", mark(24.5, 15, "dış ölçüden her yöne 0,5 cm küçük"), allowance=False),
-          ["Ön, arka, üst, alt: 49 × 29 cm, 4 adet (ön ve üstte pencere yine kesilir).",
-           "Yanlar: 29 × 29 cm, 2 adet (pencere kesilir). Kapının deri alt kısmı: 23 × 12 cm, 1 adet.",
+          ["Ön ve arka: 49 × 34 cm, 2 adet. Üst ve alt: 49 × 29 cm, 2 adet. Ön ve üstte pencere yine kesilir.",
+           "Yanlar: 29 × 34 cm, 2 adet (pencere kesilir). Kapının deri alt kısmı: 23 × 14,5 cm, 1 adet.",
            "Taban için ikinci levha: 49 × 29 cm, 1 adet (köpeğin ağırlığı için çift kat).",
            "Levha dikilmez: deri ile astarın arasına yapıştırılır. İğne yalnız kenardaki deriden geçer."]))
 
@@ -176,7 +176,7 @@ P.append(("Q", "Orijinallik kartı kılıfı", 2, "deri", piece(10, 7, "deri", m
           ["Dış ve iç kat, üç kenarından dikilir; üst kenar açık. Kart (8,5 × 5,4 cm) içine girer.",
            "Dışta yalnız 'spacehugo' soğuk baskı (renksiz kabartma). Çantayla aynı renk."]))
 
-RULE = """<div class="rule"><b>Katı kurallar</b><p>Çanta <b>dikdörtgen bir kutudur</b> (50 × 30 × 30): her yüz düz, her köşe dik açı. Ön: üstte file, yarım ay kapak, logo. Arka: <b>tamamen kapalı</b>, dışı deri, içi kapitone. İki yan: <b>alt yarı deri, üst yarı file</b>.</p><p>Çantanın 12 kenarı ve 8 köşesi her zaman <u>kesintisiz biyeli sert kenar</u>dır. <b>Hiçbir fermuar bir kenarı ya da köşeyi geçmez.</b> Üstteki file kendi fermuarıyla yalnız üst yüzün içinde açılır. Yalnız <b>sol yan</b> kapıdır ve aşağı iner; sağ yan açılmaz.</p></div>"""
+RULE = """<div class="rule"><b>Katı kurallar</b><p>Çanta <b>dikdörtgen bir kutudur</b> (50 × 30 × 35 cm: boy × derinlik × yükseklik): her yüz düz, her köşe dik açı. Ön: üstte file, yarım ay kapak, logo. Arka: <b>tamamen kapalı</b>, dışı deri, içi kapitone. İki yan: <b>alt yarı deri, üst yarı file</b>.</p><p>Çantanın 12 kenarı ve 8 köşesi her zaman <u>kesintisiz biyeli sert kenar</u>dır. <b>Hiçbir fermuar bir kenarı ya da köşeyi geçmez.</b> Üstteki file kendi fermuarıyla yalnız üst yüzün içinde açılır. Yalnız <b>sol yan</b> kapıdır ve aşağı iner; sağ yan açılmaz.</p></div>"""
 
 HOW = [
     ("Kes", "Bütün parçaları listeye göre kes. Ölçüleri derinin arkasına cetvel ve tebeşirle çiz. Kesik çizgi dikiş yeridir: kenardan 1 cm içeride.", "01_zumrut_yesili_on_sol_capraz_hero"),
@@ -188,27 +188,27 @@ HOW = [
     ("Levhalar", "Her yüzün levhasını (K) derinin arkasına yapıştır, üstüne astarını yapıştır. Tabana 5 ayağı levhadan geçirerek çak.", "11_zumrut_yesili_alt_taban_5_ayak"),
     ("Birleştir", "Altı yüzü biyeyle birbirine dik: önce tabana ön, arka ve iki yan; en son üst. Her kenarda biye var, köşede fermuar yok.", "02_zumrut_yesili_on_sag_yuksek_capraz"),
     ("İç ve yatak", "İç cebi, gizli AirTag gözünü ve numaralı plakayı kontrol et; kartın numarası plakayla aynı olsun. Yatağı (J) dik, içine süngeri koy, çantaya yerleştir.", "15_zumrut_yesili_makro_ic_mekan_karabina"),
-    ("Kontrol", "Ölç: 50 × 30 × 30 cm. Tart: boş çanta (yatak, askı dahil) mümkünse 2 kg'ın altında. Fermuarlar takılmadan açılıyor mu, kapı yere düz iniyor mu, sağ yan sağlam mı?", "13_zumrut_yesili_yatak_disarida"),
+    ("Kontrol", "Ölç: 50 × 30 × 35 cm (boy × derinlik × yükseklik). Tart: boş çanta (yatak, askı dahil) mümkünse 2 kg'ın altında. Fermuarlar takılmadan açılıyor mu, kapı yere düz iniyor mu, sağ yan sağlam mı?", "13_zumrut_yesili_yatak_disarida"),
 ]
 
-HW = [("Fermuar, no.5 metal, altın", "80 cm × 1 (kapı, tek kafa) · 120 cm × 1 (üst file, çift kafa) · 18 cm × 2 (arka cepler) · 25 cm × 1 (iç cep)"),
+HW = [("Fermuar, no.5 metal, altın", "90 cm × 1 (kapı, tek kafa) · 120 cm × 1 (üst file, çift kafa) · 18 cm × 2 (arka cepler) · 25 cm × 1 (iç cep)"),
       ("Kare halka 25 mm", "4 (saplar)"), ("D halka 25 mm", "2 (askı)"), ("Kanca 25 mm", "2 (askı)"),
       ("Ayar tokası 25 mm", "1 (askı)"), ("Metal ayak", "5"), ("Metal logo (yalnız \"spacehugo\" yazısı, köpek başı YOK)", "1"), ("Numaralı metal plaka 6 × 2 cm (\"spacehugo\" + No. 0001…)", "1, iç arka astara perçinle"), ("Orijinallik kartı", "1, plakayla aynı numara"),
       ("Çıtçıt", "2 (rulo kayışları) + 1 (sap tırnağı) + 1 (AirTag tutucu)"), ("Gizli fermuar 6 cm", "1 (AirTag gözü)"), ("Tasma tokası 20 mm + D halka 15 mm", "1 + 1 (hediye tasma)"), ("Sap kordonu 8 mm", "90 cm"),
-      ("Fitilli biye (aynı deriden, 2,5 cm şerit + 4 mm kordon)", "≈ 8,5 m"), ("Sünger 5 cm", "46 × 26 cm, 1")]
+      ("Fitilli biye (aynı deriden, 2,5 cm şerit + 4 mm kordon)", "≈ 8,7 m"), ("Sünger 5 cm", "46 × 26 cm, 1")]
 
 # ---------- material per bag (cut sizes x count; holes are not subtracted) ----------
 USE = {
-    "deri": [("A ön", 52, 32, 1), ("B arka", 52, 32, 1), ("C yan çerçeve", 32, 32, 2), ("E üst", 52, 32, 1), ("F taban", 52, 32, 1),
-             ("A3 kapak", 24, 13, 2), ("B2 cep", 20, 16, 2), ("B3 bant", 32, 8, 2), ("C3 yan alt", 26, 15, 3), ("E3 rulo kayışı", 14, 3, 2),
+    "deri": [("A ön", 52, 37, 1), ("B arka", 52, 37, 1), ("C yan çerçeve", 32, 37, 2), ("E üst", 52, 32, 1), ("F taban", 52, 32, 1),
+             ("A3 kapak", 24, 13, 2), ("B2 cep", 20, 16, 2), ("B3 bant", 32, 8, 2), ("C3 yan alt", 26, 17.5, 3), ("E3 rulo kayışı", 14, 3, 2),
              ("G sap", 46, 7, 2), ("G2", 10, 5, 4), ("G3", 11, 4, 2), ("H askı", 135, 2.5, 2), ("H2", 8, 4, 2), ("O ilmek", 8, 14, 4),
-             ("Biye şeridi 8,5 m", 850, 2.5, 1), ("M tasma dış", 45, 2.5, 1), ("N AirTag tutucu", 5, 11, 2), ("P kılıf", 20, 14, 2),
+             ("Biye şeridi 8,7 m", 870, 2.5, 1), ("M tasma dış", 45, 2.5, 1), ("N AirTag tutucu", 5, 11, 2), ("P kılıf", 20, 14, 2),
              ("P cepler", 10, 9, 2), ("Q kart kılıfı", 10, 7, 2)],
-    "astar": [("I astar", 52, 32, 4), ("I yan astar", 32, 32, 2), ("C4", 26, 15, 1), ("B2 cep astarı", 20, 16, 2),
+    "astar": [("I ön/arka astar", 52, 37, 2), ("I üst/alt astar", 52, 32, 2), ("I yan astar", 32, 37, 2), ("C4", 26, 17.5, 1), ("B2 cep astarı", 20, 16, 2),
               ("İç cep", 27, 17, 2), ("L AirTag gözü", 10, 10, 2)],
-    "file": [("A2", 48, 12, 1), ("C2", 26, 15, 2), ("E2", 46, 26, 1)],
+    "file": [("A2", 48, 14, 1), ("C2", 26, 17.5, 2), ("E2", 46, 26, 1)],
     "yatak": [("J üst/alt", 48, 28, 2), ("J yan şerit", 146, 8, 1)],
-    "levha": [("Ön, arka, üst, alt", 49, 29, 4), ("Yanlar", 29, 29, 2), ("Kapı altı", 23, 12, 1), ("Taban 2. kat", 49, 29, 1)],
+    "levha": [("Ön, arka", 49, 34, 2), ("Üst, alt", 49, 29, 2), ("Yanlar", 29, 34, 2), ("Kapı altı", 23, 14.5, 1), ("Taban 2. kat", 49, 29, 1)],
 }
 WASTE = {"deri": 0.25, "astar": 0.20, "file": 0.25, "yatak": 0.20, "levha": 0.15}   # estimated nesting loss
 ROLL = 140  # cm, usual roll width (estimate; ask the supplier)
@@ -309,7 +309,7 @@ page = f"""<!DOCTYPE html>
 <div class="wrap">
 <h1>Taşıma çantası: basit kalıp</h1>
 <p class="lead">Çıktı almaya gerek yok. Her parça bir dikdörtgen: ölçüyü derinin arkasına cetvelle çiz, kes. Kesik çizgi dikiş yeri, kenardan 1 cm içeride. Bütün ölçüler santimetre ve <b>1 cm dikiş payı dahil</b>.</p>
-<div class="big"><div><b>50 × 30 × 30</b><span>çantanın dış ölçüsü (cm): boy × en × yükseklik</span></div><div><b>1 cm</b><span>dikiş payı, bütün kenarlarda</span></div><div><b>{sum(1 for _ in P)}</b><span>parça türü</span></div><div><b>≤ 2 kg</b><span>boş çanta hedefi <span class="tag">öneri</span></span></div></div>
+<div class="big"><div><b>50 × 30 × 35</b><span>çantanın dış ölçüsü (cm): boy × derinlik × yükseklik</span></div><div><b>1 cm</b><span>dikiş payı, bütün kenarlarda</span></div><div><b>{sum(1 for _ in P)}</b><span>parça türü</span></div><div><b>≤ 2 kg</b><span>boş çanta hedefi <span class="tag">öneri</span></span></div></div>
 {RULE}
 <button class="print" type="button" onclick="print()">Yazdır</button>
 <div class="legend">{legend()}<span><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" stroke="#B8892E" stroke-width="3" stroke-dasharray="5 3"/></svg> fermuar yeri</span><span><svg width="34" height="10"><line x1="0" y1="5" x2="34" y2="5" stroke="#222" stroke-dasharray="6 5"/></svg> dikiş yeri</span><span><svg width="26" height="16"><rect x="1" y="1" width="24" height="14" fill="#fff" stroke="#9A3B2E" stroke-width="2" stroke-dasharray="3 3"/></svg> kes, at</span></div>
@@ -322,13 +322,13 @@ page = f"""<!DOCTYPE html>
 
 <h2>Malzeme ve aksesuar (1 çanta)</h2>
 <p class="note">Miktarlar hesaptır, fire dahil yaklaşık. İlk numuneden sonra üretici kendi serimine göre düzeltir. <span class="tag">öneri</span></p>
-<div class="cols"><div><h3>Bir çanta için malzeme</h3><div class="tbl"><table><thead><tr><th>Malzeme</th><th class="n">Net</th><th class="n">Fire</th><th class="n">Alınacak</th></tr></thead><tbody>{"".join(f'<tr><td>{E(a)}</td><td class="n">{E(b)}</td><td class="n">{E(c)}</td><td class="n"><b>{E(d)}</b></td></tr>' for a, b, c, d in MATS)}</tbody></table></div><p class="fine">Net: kesim ölçüleri × adet, pencere boşlukları düşülmeden. Metre: 140 cm enli top. Fire ve top eni tahmindir; tedarikçiye sorulmalı. Hediyeler dahil. 8,5 m biye tek parça değil: enine kesilen şeritler eklenir.</p></div>
+<div class="cols"><div><h3>Bir çanta için malzeme</h3><div class="tbl"><table><thead><tr><th>Malzeme</th><th class="n">Net</th><th class="n">Fire</th><th class="n">Alınacak</th></tr></thead><tbody>{"".join(f'<tr><td>{E(a)}</td><td class="n">{E(b)}</td><td class="n">{E(c)}</td><td class="n"><b>{E(d)}</b></td></tr>' for a, b, c, d in MATS)}</tbody></table></div><p class="fine">Net: kesim ölçüleri × adet, pencere boşlukları düşülmeden. Metre: 140 cm enli top. Fire ve top eni tahmindir; üretici kendi kesimine göre teyit eder. Hediyeler dahil. 8,7 m biye tek parça değil: enine kesilen şeritler eklenir.</p></div>
 <div><h3>Aksesuar</h3><ul>{"".join(f"<li><b>{E(a)}:</b> {E(b)}</li>" for a, b in HW)}</ul></div></div>
 <p class="note">Gerçek deri kullanılmaz. Dış yüz yalnız mikrofiber vegan deri ya da süet görünümlü mikrofiberdir.</p>
 
 <h2>Dikim sırası</h2>
 <ol class="steps">{steps()}</ol>
-<p class="note">Bu kalıp ilk numune içindir. Levha kalınlığı, biye ve fermuar boyları numunede denenip düzeltilir. Uçak notu: köpek ve çanta birlikte en fazla 8 kg; 50 × 30 × 30 cm Pegasus'un kabin sınırına (50 × 32 × 32 cm) uyar, THY'nin sınırına (40 × 30 × 23 cm) uymaz.</p>
+<p class="note">Bu kalıp ilk numune içindir. Levha kalınlığı, biye ve fermuar boyları numunede denenip düzeltilir.</p>
 </div>
 <svg width="0" height="0" style="position:absolute"><defs>
 <pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#ECECEC"/><path d="M0 0H6M0 0V6" stroke="#9A9A9A" stroke-width="1"/></pattern>
