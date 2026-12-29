@@ -92,9 +92,9 @@ P.append(("A3", "Ön yarım ay kapak", 2, "deri",
 P.append(("B", "Arka yüz", 1, "deri",
           piece(52, 32, "deri", '<rect x="7" y="15" width="18" height="14" class="pl"/><rect x="27" y="15" width="18" height="14" class="pl"/>'
                 + '<rect x="11" y="6" width="30" height="6" class="pl"/>' + mark(26, 9.8, "valiz bandı (B3)") + mark(16, 22.5, "cep (B2)") + mark(36, 22.5, "cep (B2)")
-                + '<rect x="3.5" y="2" width="6" height="12" class="pl"/><rect x="42.5" y="2" width="6" height="12" class="pl"/>' + mark(6.5, 8.6, "O") + mark(45.5, 8.6, "O")),
+                + '<rect x="3.5" y="3" width="6" height="12" class="pl"/><rect x="42.5" y="3" width="6" height="12" class="pl"/>' + mark(6.5, 9.6, "O") + mark(45.5, 9.6, "O")),
           ["Arka yüzde FİLE YOK: tamamen kapalı. Dışı deri, içi kapitone astar.",
-           "Emniyet kemeri ilmekleri (O), 2 adet, DİK: valiz bandının iki ucunda, kenardan 3,5 cm içeride, üstten 2 cm aşağıda; 6 × 12 cm.",
+           "Emniyet kemeri ilmekleri (O), 2 adet, DİK: valiz bandının iki ucunda, kenardan 3,5 cm içeride, üstten 3 cm aşağıda; bitince 6 × 12 cm. Ortaları valiz bandının ortasıyla aynı hizada.",
            "Valiz bandı: üstten 6 cm aşağıda, ortada, yalnız sağ ve sol kısa uçlarından dikilir (bavulun sapı alttan içinden geçer).",
            "İki cep: alttan 3 cm yukarıda, aralarında 2 cm."]))
 P.append(("B2", "Arka fermuarlı cep", 2, "deri",
@@ -113,8 +113,11 @@ P.append(("C", "Yan çerçeve (iki yan için)", 2, "deri",
            "Üst ortada omuz askısının D halkası (tırnak H2)."]))
 P.append(("C2", "Yan panelin üstü (file)", 2, "file", piece(26, 15, "file"),
           ["Sol kapı ve sağ sabit panel için birer adet."]))
-P.append(("C3", "Yan panelin altı (deri, çantanın ana rengi)", 4, "deri", piece(26, 15, "deri"),
-          ["4 adet: her panel için bir dış, bir iç yüz. File ile ortadan birleşir; panel bitince 24 × 26 cm olur."]))
+P.append(("C3", "Yan panelin altı (deri, çantanın ana rengi)", 3, "deri", piece(26, 15, "deri"),
+          ["3 adet: sol kapının dış ve iç yüzü (kapı açılınca iç yüz deri görünür), sağ yanın dış yüzü.",
+           "File (C2) ile tam ortadan birleşir; panel bitince 24 × 26 cm: üst yarı file, alt yarı deri."]))
+P.append(("C4", "Sağ yanın altı, iç yüz (kapitone astar)", 1, "astar", piece(26, 15, "astar"),
+          ["Sağ yan sabittir; alt yarısının içi kapitone astar. Üst yarı file, içeriden de file görünür."]))
 P.append(("E", "Üst yüz çerçeve", 1, "deri",
           piece(52, 32, "deri", rhole(*TOP_WIN) + mark(26, 16, "BURAYI KES, AT (köşeler yuvarlak, 3 cm)")
                 + zip_line("M4.5,3 L47,3 Q49,3 49,5 L49,27 Q49,29 47,29 L4.5,29")),
@@ -136,8 +139,8 @@ P.append(("G3", "Sap birleştirme tırnağı", 2, "deri", piece(11, 4, "deri", a
 P.append(("H", "Omuz askısı", 2, "deri", piece(135, 2.5, "deri", allowance=False),
           ["2 kat üst üste dikilir, kenarları boyanır. 2 kanca, 1 ayar tokası."]))
 P.append(("H2", "D halka tırnağı", 2, "deri", piece(8, 4, "deri", allowance=False), ["Yan çerçevelerin üst ortasına."]))
-P.append(("I", "Astar", 1, "astar", piece(52, 32, "astar", mark(26, 17, "A, B, C, E, F'nin AYNISI")),
-          ["Dış deri parçalarının (A, B, 2×C, E, F) her birinden bir tane de kapitone astardan kesilir, pencereler dahil.",
+P.append(("I", "Astar", 6, "astar", piece(52, 32, "astar", mark(26, 17, "A, B, C, E, F'nin AYNISI")),
+          ["6 adet: dış deri parçalarının (A, B, 2×C, E, F) her birinden bir tane kapitone astardan kesilir, pencereler dahil. Arka astar (B) tamamen kapalıdır.",
            "Arka astara 25 cm fermuarlı iç cep (astar 27 × 17 cm). İçeride sarkan kordon ya da askı YOK."]))
 P.append(("J", "Hediye yatak", 2, "yatak", piece(48, 28, "yatak"),
           ["Hediye olarak verilir. Üst ve alt, 2 adet. Yan şerit 8 × 146 cm (1 adet). İçine 5 cm sünger 46 × 26 cm. Bitince 46 × 26 × 5 cm, çantadan çıkar."]))
@@ -162,11 +165,11 @@ P.append(("N", "Hediye AirTag tutucu", 2, "deri", piece(5, 11, "deri", '<circle 
            "Alt ucu ikiye katlanıp tasmanın geçeceği ilmek olur; çıtçıtla kapanır. Tasmayla aynı renk."]))
 P.append(("O", "Emniyet kemeri ilmeği", 4, "deri", piece(8, 14, "deri", mark(4, 7.5, "dik"), allowance=False),
           ["4 adet: 2 ilmek, her biri 2 kat. Bitince 6 × 12 cm; emniyet kemeri (≈ 5 cm) rahat geçer.",
-           "Arka yüze (B), iki kısa kenarın yanına, kenardan 2 cm içeride, ortada dikey dikilir; yalnız üst ve alt uçlarından. Arabanın emniyet kemeri yatay olarak ikisinin içinden geçer.",
+           "Arka yüze (B), valiz bandının iki ucuna, DİK dikilir: kenardan 3,5 cm içeride, üstten 3 cm aşağıda (B çizimindeki O). Yalnız üst ve alt uçlarından dikilir; arabanın emniyet kemeri yatay olarak ikisinin içinden geçer.",
            "En az 3 sıra sağlam dikiş; kemer çantayı bu ilmeklerden tutar."]))
-P.append(("P", "Pasaport ve aşı karnesi kılıfı", 2, "deri", piece(22, 15, "deri", '<line x1="11" y1="0" x2="11" y2="15" class="fold"/>' + mark(11, 8, "ortadan katlanır"), allowance=False),
+P.append(("P", "Pasaport ve aşı karnesi kılıfı", 2, "deri", piece(20, 14, "deri", '<line x1="10" y1="0" x2="10" y2="14" class="fold"/>' + mark(10, 7.5, "ortadan katlanır"), allowance=False),
           ["Dış kat ve iç kat, 2 adet; bitince açık hali 20 × 14 cm, kapalı 10 × 14 cm (pasaport boyu).",
-           "İçte iki cep: deri 11 × 15 cm, 2 adet (biri pasaport, biri aşı karnesi). Bir kalem ilmeği. Dışta yalnız 'spacehugo' sıcak altın baskı.",
+           "İçte iki cep: deri 10 × 9 cm, üst kenarı kavisli, 2 adet (biri pasaport, biri aşı karnesi). Bir kalem ilmeği. Dışta yalnız 'spacehugo' sıcak altın baskı.",
            "Hediye olarak çantayla verilir; çantayla aynı renk."]))
 
 P.append(("Q", "Orijinallik kartı kılıfı", 2, "deri", piece(10, 7, "deri", mark(5, 4, "spacehugo (soğuk baskı)"), allowance=False),
@@ -194,8 +197,36 @@ HW = [("Fermuar, no.5 metal, altın", "80 cm × 1 (kapı, tek kafa) · 120 cm ×
       ("Çıtçıt", "2 (rulo kayışları) + 1 (sap tırnağı) + 1 (AirTag tutucu)"), ("Gizli fermuar 6 cm", "1 (AirTag gözü)"), ("Tasma tokası 20 mm + D halka 15 mm", "1 + 1 (hediye tasma)"), ("Sap kordonu 8 mm", "90 cm"),
       ("Fitilli biye (aynı deriden, 2,5 cm şerit + 4 mm kordon)", "≈ 8,5 m"), ("Sünger 5 cm", "46 × 26 cm, 1")]
 
-MATS = [("Dış deri", "≈ 1,3 m (140 cm en)"), ("File", "≈ 0,4 m"), ("Kapitone astar", "≈ 1,1 m"),
-        ("Yatak kumaşı", "≈ 0,6 m"), ("PP levha 2 mm", "≈ 0,8 m²")]
+# ---------- material per bag (cut sizes x count; holes are not subtracted) ----------
+USE = {
+    "deri": [("A ön", 52, 32, 1), ("B arka", 52, 32, 1), ("C yan çerçeve", 32, 32, 2), ("E üst", 52, 32, 1), ("F taban", 52, 32, 1),
+             ("A3 kapak", 24, 13, 2), ("B2 cep", 20, 16, 2), ("B3 bant", 32, 8, 2), ("C3 yan alt", 26, 15, 3), ("E3 rulo kayışı", 14, 3, 2),
+             ("G sap", 46, 7, 2), ("G2", 10, 5, 4), ("G3", 11, 4, 2), ("H askı", 135, 2.5, 2), ("H2", 8, 4, 2), ("O ilmek", 8, 14, 4),
+             ("Biye şeridi 8,5 m", 850, 2.5, 1), ("M tasma dış", 45, 2.5, 1), ("N AirTag tutucu", 5, 11, 2), ("P kılıf", 20, 14, 2),
+             ("P cepler", 10, 9, 2), ("Q kart kılıfı", 10, 7, 2)],
+    "astar": [("I astar", 52, 32, 4), ("I yan astar", 32, 32, 2), ("C4", 26, 15, 1), ("B2 cep astarı", 20, 16, 2),
+              ("İç cep", 27, 17, 2), ("L AirTag gözü", 10, 10, 2)],
+    "file": [("A2", 48, 12, 1), ("C2", 26, 15, 2), ("E2", 46, 26, 1)],
+    "yatak": [("J üst/alt", 48, 28, 2), ("J yan şerit", 146, 8, 1)],
+    "levha": [("Ön, arka, üst, alt", 49, 29, 4), ("Yanlar", 29, 29, 2), ("Kapı altı", 23, 12, 1), ("Taban 2. kat", 49, 29, 1)],
+}
+WASTE = {"deri": 0.25, "astar": 0.20, "file": 0.25, "yatak": 0.20, "levha": 0.15}   # estimated nesting loss
+ROLL = 140  # cm, usual roll width (estimate; ask the supplier)
+
+
+def mats():
+    rows = []
+    for k, label in (("deri", "Dış deri (çantanın rengi)"), ("astar", "Kapitone astar"), ("file", "File"), ("yatak", "Yatak kumaşı"), ("levha", "PP levha 2 mm")):
+        net = sum(w * h * n for _, w, h, n in USE[k]) / 10000
+        buy = net * (1 + WASTE[k])
+        amount = f"{buy:.2f} m²".replace(".", ",") if k == "levha" else f"{buy / (ROLL / 100):.2f} m (140 cm en)".replace(".", ",")
+        rows.append((label, f"{net:.2f} m²".replace(".", ","), f"%{round(WASTE[k] * 100)}", amount))
+    rows.append(("Astar renginde deri (tasmanın iç katı)", "0,01 m²", "–", "45 × 2,5 cm, 1 şerit"))
+    rows.append(("Sünger 5 cm", "46 × 26 cm", "–", "1 parça"))
+    return rows
+
+
+MATS = mats()
 
 
 def legend():
@@ -291,7 +322,7 @@ page = f"""<!DOCTYPE html>
 
 <h2>Malzeme ve aksesuar (1 çanta)</h2>
 <p class="note">Miktarlar hesaptır, fire dahil yaklaşık. İlk numuneden sonra üretici kendi serimine göre düzeltir. <span class="tag">öneri</span></p>
-<div class="cols"><div><h3>Malzeme</h3><ul>{"".join(f"<li><b>{E(a)}:</b> {E(b)}</li>" for a, b in MATS)}</ul></div>
+<div class="cols"><div><h3>Bir çanta için malzeme</h3><div class="tbl"><table><thead><tr><th>Malzeme</th><th class="n">Net</th><th class="n">Fire</th><th class="n">Alınacak</th></tr></thead><tbody>{"".join(f'<tr><td>{E(a)}</td><td class="n">{E(b)}</td><td class="n">{E(c)}</td><td class="n"><b>{E(d)}</b></td></tr>' for a, b, c, d in MATS)}</tbody></table></div><p class="fine">Net: kesim ölçüleri × adet, pencere boşlukları düşülmeden. Fire ve 140 cm top eni tahmindir; tedarikçiye sorulmalı. Hediyeler dahil. 8,5 m biye tek parça değil: enine kesilen şeritler eklenir.</p></div>
 <div><h3>Aksesuar</h3><ul>{"".join(f"<li><b>{E(a)}:</b> {E(b)}</li>" for a, b in HW)}</ul></div></div>
 <p class="note">Gerçek deri kullanılmaz. Dış yüz yalnız mikrofiber vegan deri ya da süet görünümlü mikrofiberdir.</p>
 
