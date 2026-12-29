@@ -219,7 +219,7 @@ def mats():
     for k, label in (("deri", "Dış deri (çantanın rengi)"), ("astar", "Kapitone astar"), ("file", "File"), ("yatak", "Yatak kumaşı"), ("levha", "PP levha 2 mm")):
         net = sum(w * h * n for _, w, h, n in USE[k]) / 10000
         buy = net * (1 + WASTE[k])
-        amount = f"{buy:.2f} m²".replace(".", ",") if k == "levha" else f"{buy / (ROLL / 100):.2f} m (140 cm en)".replace(".", ",")
+        amount = f"{buy:.2f} m²".replace(".", ",") if k == "levha" else f"{buy / (ROLL / 100):.2f} m".replace(".", ",")
         rows.append((label, f"{net:.2f} m²".replace(".", ","), f"%{round(WASTE[k] * 100)}", amount))
     rows.append(("Astar renginde deri (tasmanın iç katı)", "0,01 m²", "–", "45 × 2,5 cm, 1 şerit"))
     rows.append(("Sünger 5 cm", "46 × 26 cm", "–", "1 parça"))
@@ -322,7 +322,7 @@ page = f"""<!DOCTYPE html>
 
 <h2>Malzeme ve aksesuar (1 çanta)</h2>
 <p class="note">Miktarlar hesaptır, fire dahil yaklaşık. İlk numuneden sonra üretici kendi serimine göre düzeltir. <span class="tag">öneri</span></p>
-<div class="cols"><div><h3>Bir çanta için malzeme</h3><div class="tbl"><table><thead><tr><th>Malzeme</th><th class="n">Net</th><th class="n">Fire</th><th class="n">Alınacak</th></tr></thead><tbody>{"".join(f'<tr><td>{E(a)}</td><td class="n">{E(b)}</td><td class="n">{E(c)}</td><td class="n"><b>{E(d)}</b></td></tr>' for a, b, c, d in MATS)}</tbody></table></div><p class="fine">Net: kesim ölçüleri × adet, pencere boşlukları düşülmeden. Fire ve 140 cm top eni tahmindir; tedarikçiye sorulmalı. Hediyeler dahil. 8,5 m biye tek parça değil: enine kesilen şeritler eklenir.</p></div>
+<div class="cols"><div><h3>Bir çanta için malzeme</h3><div class="tbl"><table><thead><tr><th>Malzeme</th><th class="n">Net</th><th class="n">Fire</th><th class="n">Alınacak</th></tr></thead><tbody>{"".join(f'<tr><td>{E(a)}</td><td class="n">{E(b)}</td><td class="n">{E(c)}</td><td class="n"><b>{E(d)}</b></td></tr>' for a, b, c, d in MATS)}</tbody></table></div><p class="fine">Net: kesim ölçüleri × adet, pencere boşlukları düşülmeden. Metre: 140 cm enli top. Fire ve top eni tahmindir; tedarikçiye sorulmalı. Hediyeler dahil. 8,5 m biye tek parça değil: enine kesilen şeritler eklenir.</p></div>
 <div><h3>Aksesuar</h3><ul>{"".join(f"<li><b>{E(a)}:</b> {E(b)}</li>" for a, b in HW)}</ul></div></div>
 <p class="note">Gerçek deri kullanılmaz. Dış yüz yalnız mikrofiber vegan deri ya da süet görünümlü mikrofiberdir.</p>
 
