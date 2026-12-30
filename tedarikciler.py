@@ -54,7 +54,7 @@ def full(name, title):
 
 NAV = ('<nav class="toc" aria-label="Bölümler"><a href="./">Spacehugo Pets</a><a href="konum.html">Konumlandırma ve taşıma çantası</a>'
        '<a href="kalip-tasima.html">Basit kalıp</a><a href="tedarikciler.html" aria-current="page">Tedarikçiler</a><a href="paketleme.html">Paketleme</a>'
-       '<a href="hesap.html">Satış hesaplayıcı</a><a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a><a href="old.html">Old</a></nav>')
+       '<a href="pazar.html">Pazar araştırması</a><a href="hesap.html">Satış hesaplayıcı</a><a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a><a href="old.html">Old</a></nav>')
 
 TOP = """
 <h2>Önce bunları ara</h2>
