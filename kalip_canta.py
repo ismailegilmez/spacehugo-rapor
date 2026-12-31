@@ -1,6 +1,7 @@
-"""Builds kalip-yemek.html, kalip-ilac.html and kalip-bebek.html: the same very simple cutting pattern as
+"""Builds kalip-yemek.html, kalip-ilac.html, kalip-bebek.html and kalip-makyaj.html: the same very simple cutting pattern as
 kalip-tasima.html, for the lunch bag (Orbit Lux), the home medicine bag (Orbit Lux body + insert) and the
-mother-and-baby backpack (Luna Lux). Sizes come from kalip/models/orbit.py and luna.py, written here as
+mother-and-baby backpack (Luna Lux) and the travel make-up bag. Sizes come from kalip/models/orbit.py and
+luna.py (make-up bag: photos/KATI-KURALLAR-3-CANTA.md section 5), written here as
 cut sizes in cm with 1 cm seam allowance. Run: python3 kalip_canta.py
 uretici-paketi/build.py imports BAGS from here for the packaging and material PDFs."""
 import pathlib
@@ -27,6 +28,9 @@ MAT = {  # key: (name, fill, stroke, waste)
     "tela": ("Yapışkanlı tela", "#EEEEEE", "#888", .15),
     "levha": ("Sert levha (2 mm PE/PP)", "#D5E3F2", "#3B6A9A", .15),
     "pamuk": ("Pamuk kanvas (toz torbası)", "#EFE9DA", "#8B7D66", .15),
+    "imper": ("İmperteks (TPU kaplı su geçirmez polyester, pudra)", "#F1D3D3", "#9A5560", .20),
+    "peva": ("PEVA astar (silinebilir, su geçirmez, açık krem)", "#F7F0E1", "#8B7D66", .20),
+    "tpu": ("Şeffaf TPU (0,3 mm)", "#E3F1F6", "#4A7C8C", .20),
 }
 
 
@@ -273,14 +277,87 @@ BEBEK = dict(
                ("Şişme form tutucu", "30 × 40 cm, valfli, 2 adet.")],
         checks=["40 × 30 × 17 cm, köşeler ezik değil.", "Ped, 2 puset askısı, kirli torbası pakette.", "Toz torbasındaki baskı düzgün."]),
 )
-BAGS = [YEMEK, ILAC, BEBEK]
+# ---------------------------------------------------------------- travel make-up bag
+# Finished 26 × 20 × 10 cm, corner radius 4 (top) and 2 (bottom). Face outline 86,9 cm = zip gusset 56,6 + bottom gusset 30,3.
+# Depth 10 = lid 3 + visible zip 1 + body 6. The bottom gusset folds 3,5 cm from the front, so the bag opens like a book.
+MAKYAJ = dict(
+    key="makyaj", title="Seyahat makyaj çantası", folder="Spacehugo-Seyahat-Makyaj-Cantasi", size="26 × 20 × 10",
+    size_label="en × boy × derinlik (cm)", weight="",
+    rule="Köşeleri yuvarlak, sert kutu: <b>26 × 20 × 10 cm</b> (en × boy × derinlik). Dış kumaş <b>mat, TPU kaplı su geçirmez polyester "
+         "(imperteks), pudra</b>. İç astar <b>silinebilir, su geçirmez PEVA, açık krem</b>. <b>İki başlı su itici spiral fermuar</b> üç kenarı "
+         "dolaşır, çanta <b>kitap gibi tamamen açılır</b>. Taban PE levhalı. Kenarlarda <u>fitilli, ton sür ton biye</u>. Arka kenarda tek kumaş sap. "
+         "Kapakta <b>2 fermuarlı şeffaf file cep</b>, arka duvarda <b>6 lastik ilmek</b>, içinde <b>çıkarılabilir şeffaf TPU mini kese</b> "
+         "(18 × 12 cm). Önde sağ altta yalnız \"spacehugo\" kumaş etiketi. <b>Gerçek deri yok.</b> Termal astar ve omuz askısı yok.",
+    colour=["Dış kumaş, sap, biye, etiket: pudra.", "İçi: açık krem PEVA. Lastik: krem.", "Mini kese: şeffaf.", "Fermuar başlıkları: açık altın metal."],
+    pieces=[
+        P("M1", "Ön yüz (kapak)", 28, 22, [("imper", 1), ("peva", 1)], "Etiket dışta sağ altta; file cepler astarın üstünde.", rt=5, rb=3,
+          extra='<rect x="20.5" y="17" width="4.5" height="2" class="pl"/>' + txt(19, 16, "etiket")),
+        P("M2", "Arka yüz", 28, 22, [("imper", 1), ("peva", 1)], "Sap üst dikişe; ilmek lastiği astara, ortası alttan 8 cm yukarıda (kesim ölçüsünde).", rt=5, rb=3,
+          extra='<rect x="1" y="12.5" width="26" height="3" class="pl"/>' + "".join(fold(x, 12.5, x, 15.5) for x in (2, 6, 10, 14, 18, 22, 26))
+                + txt(14, 11, "6 ilmek (astarda)") + K.dot(5, 1.5) + K.dot(23, 1.5) + txt(14, 3.5, "sap uçları")),
+        P("M3", "Kapak körüğü (dar)", 58.6, 5, [("imper", 1), ("peva", 1)], "Üst ve iki yan. Fermuarın ön tarafı; bitmiş en 3 cm.",
+          extra=txt(29.3, 3, "fermuar kenarı ↓")),
+        P("M4", "Gövde körüğü (geniş)", 58.6, 8, [("imper", 1), ("peva", 1)], "Üst ve iki yan. Fermuarın arka tarafı; bitmiş en 6 cm.",
+          extra=txt(29.3, 3, ZIP)),
+        P("M5", "Alt körük (taban)", 32.3, 12, [("imper", 1), ("peva", 1)], "Tek parça. Kat çizgisi kitap gibi açılma yeridir.",
+          extra=fold(0, 4.5, 32.3, 4.5) + txt(16, 3.3, "ön: kapak tarafı") + txt(16, 8.5, "arka: levha tarafı")),
+        P("M6", "Yüz köpüğü", 25.6, 19.6, [("kopuk4", 2)], "Ön ve arka yüzde kumaş ile astar arasına. Dikiş payı yok.", rt=3.8, rb=1.8, sa=0),
+        P("M7", "Taban levhası", 21.5, 5.5, [("levha", 1)], "Alt körükte kat çizgisinin arkasına. Dikiş payı yok.", rt=.5, rb=.5, sa=0),
+        P("M8", "Üst file cep", 28, 10, [("file", 1)], "Üst kenar ve yanlar kapak dikişine girer. Ağzında 24 cm fermuar.", rt=5,
+          extra=K.zip_line("M2,3 L26,3")),
+        P("M9", "Alt file cep", 28, 13, [("file", 1)], "Yanlar ve alt kapak dikişine girer. Üst kenarındaki 24 cm fermuarın şeridi üst cebin altını kapatır.", rb=3,
+          extra=K.zip_line("M2,1.5 L26,1.5")),
+        P("M10", "Mini kese", 20, 14, [("tpu", 2)], "Bitmiş 18 × 12 cm. Üstte 18 cm fermuar.", rb=2,
+          extra=K.zip_line("M1,2 L19,2")),
+        P("M11", "Toz torbası", 42, 39, [("pamuk", 2)], "Bitmiş 40 × 35 cm; üstte 3 cm büzgü kanalı, kordonlu.",
+          extra=fold(1, 4, 41, 4) + txt(21, 21, "spacehugo baskı")),
+    ],
+    strips=[
+        ("Sap (dış kumaştan)", "imper", 10, 22, 1, "Dörde katlanır: bitmiş 2,5 cm"),
+        ("Fitilli biye şeridi (dış kumaştan)", "imper", 2.5, 180, 1, "Kordon sarılır; ön ve arka yüz çevresi"),
+        ("İlmek lastiği (krem)", None, 3, 32, 1, "6 ilmek; uçları yan dikişe girer"),
+        ("İç dikiş biyesi (hazır, krem)", None, 2, 210, 1, "İç dikiş payları"),
+    ],
+    hw=[
+        ("Ana fermuar, su itici spiral, pudra", "59 cm, 2 sürgü (kafa kafaya) × 1"),
+        ("Fermuar çekeceği, açık altın metal", "2"),
+        ("File cep fermuarı no.3, spiral, krem", "24 cm × 2"),
+        ("Mini kese fermuarı no.3, spiral", "18 cm × 1"),
+        ("Küçük çekecek, açık altın", "3"),
+        ("Biye kordonu Ø3 mm", "180 cm"),
+        ("Ton sür ton kumaş etiket 4,5 × 2 cm, \"spacehugo\"", "1"),
+        ("Bakım ve içerik etiketi (saten, Türkçe)", "1"),
+        ("Pamuk kordon Ø5 mm (toz torbası)", "110 cm"),
+    ],
+    how=[
+        ("Kes", "Parçaları cetvelle çiz, kes. Köpüğü ön ve arka yüzde kumaş ile astar arasına koy, kenardan 0,5 cm teyelle.", "makyaj/01_makyaj_on"),
+        ("Kapak cepleri", "File ceplere fermuarı dik, kapak astarının üstüne yerleştir, kenardan teyelle. Etiketi dışta sağ alta dik.", "makyaj/02_makyaj_ic"),
+        ("İlmekler ve sap", "Lastiği arka astara 7 yerden dikip 6 ilmek yap. Sapı arka yüzün üst kenarına teyelle.", "makyaj/14_makyaj_dolu"),
+        ("Fermuar", "Fermuarı dar ve geniş körüğün arasına dik; iki sürgü karşılıklı olsun.", "makyaj/07_makyaj_fermuar"),
+        ("Körük ve taban", "Körüğün iki ucunu alt körüğe dik, halka yap. Levhayı kat çizgisinin arkasına, astar ile kumaş arasına koy ve çevresinden sabitle.", "makyaj/05_makyaj_yan"),
+        ("Birleştir", "Biyeyi iki yüzün çevresine teyelle. Körüğü önce ön yüze, fermuarı açıp arka yüze dik. İç payları biyele.", "makyaj/04_makyaj_arka"),
+        ("Mini kese", "İki TPU parçaya fermuarı dik, çevresini birleştirip ters çevir.", "makyaj/10_makyaj_kese"),
+        ("Kontrol", "Ölç: 26 × 20 × 10 cm. Çanta dik duruyor, kitap gibi tamamen açılıyor, fermuar takılmıyor. Ütü yok.", "makyaj/13_makyaj_bos"),
+    ],
+    pack=dict(
+        contents=["Çanta (mini kese içinde)", "Logolu toz torbası (40 × 35 cm)"],
+        box="<b>Kutu yok.</b> Çanta toz torbasına girer, dışı küçük, opak plastik poşettir.",
+        steps=["Mini keseyi çantanın içine koy. Çanta biçimini korusun diye kâğıt dolgu koy; fermuarı sonuna kadar kapat.",
+               "Çantayı logolu toz torbasına koy, büzgüsünü çek.",
+               "Küçük, opak, yapışkan kapaklı dış poşete koy ve kapat. Kargo etiketi poşete yapıştırılır."],
+        specs=[("Toz torbası", "Pamuk 200 g/m², büzgülü, tek renk \"spacehugo\" baskı, 40 × 35 cm."),
+               ("Dış poşet", "40 × 50 cm, yapışkan kapaklı, opak, 80–100 mikron."),
+               ("Dolgu", "Asitsiz ince kâğıt, 3–4 yaprak.")],
+        checks=["26 × 20 × 10 cm, köşeler ezik değil.", "Mini kese çantanın içinde.", "İçi temiz, fermuarlar takılmıyor.", "Pakette kozmetik ürünü yok."]),
+)
+BAGS = [YEMEK, ILAC, BEBEK, MAKYAJ]
 STEPS_PACK = ["Çantayı logolu toz torbasına koy, büzgüsünü çek.",
               "Köşeler ezilmesin diye torbanın üstünü bir kat balonlu naylonla sar.",
               "Hepsini kalın, opak, yapışkan kapaklı dış poşete koy ve kapat. Kargo etiketi poşete yapıştırılır."]
 
 
 def pack_steps(b):
-    return [b["pack"]["first"], b["pack"]["strap"]] + STEPS_PACK
+    return b["pack"].get("steps") or [b["pack"]["first"], b["pack"]["strap"]] + STEPS_PACK
 
 
 def mats(b):
@@ -337,7 +414,9 @@ def strip_table(b):
 
 
 def image(b, ref):
-    """Copy a photo to img/<bag>/ as a JPG of at most 900 px."""
+    """Copy a photo to img/<bag>/ as a JPG of at most 900 px. None if the photo does not exist yet."""
+    if not (PHOTOS / f"{ref}.png").exists():
+        return None
     dst = R / "img" / b["key"] / (pathlib.Path(ref).name + ".jpg")
     dst.parent.mkdir(parents=True, exist_ok=True)
     im = Image.open(PHOTOS / f"{ref}.png").convert("RGB")
@@ -349,8 +428,10 @@ def image(b, ref):
 def steps(b):
     out = []
     for i, (t, d, ref) in enumerate(b["how"], 1):
-        src, (w, h) = image(b, ref)
-        out.append(f'<li><img src="{src}" alt="" width="{w}" height="{h}"><div><b>{i}. {E(t)}</b><p>{E(d)}</p></div></li>')
+        found = image(b, ref)
+        img = f'<img src="{found[0]}" alt="" width="{found[1][0]}" height="{found[1][1]}">' if found else ""
+        li = "<li>" if found else '<li style="grid-template-columns:1fr">'
+        out.append(f'{li}{img}<div><b>{i}. {E(t)}</b><p>{E(d)}</p></div></li>')
     return "".join(out)
 
 
