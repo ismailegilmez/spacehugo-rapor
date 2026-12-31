@@ -277,78 +277,89 @@ BEBEK = dict(
                ("Şişme form tutucu", "30 × 40 cm, valfli, 2 adet.")],
         checks=["40 × 30 × 17 cm, köşeler ezik değil.", "Ped, 2 puset askısı, kirli torbası pakette.", "Toz torbasındaki baskı düzgün."]),
 )
-# ---------------------------------------------------------------- travel make-up bag
-# Finished 26 × 20 × 10 cm, corner radius 4 (top) and 2 (bottom). Face outline 86,9 cm = zip gusset 56,6 + bottom gusset 30,3.
-# Depth 10 = lid 3 + visible zip 1 + body 6. The bottom gusset folds 3,5 cm from the front, so the bag opens like a book.
+# ---------------------------------------------------------------- travel make-up bag (two tiers)
+# Finished 24 wide × 19 deep × 18 high, vertical corner radius 4. Seen from above the outline is 79,1 cm: 16 cm straight
+# back (the hinge) + 63,1 cm front and sides (one zip per tier). Height: lower wall 10 + zip 1 = lower tier 11;
+# upper wall 4 + zip 1 + lid wall 2 = upper tier 7. The back is one panel over the whole height.
 MAKYAJ = dict(
-    key="makyaj", title="Seyahat makyaj çantası", folder="Spacehugo-Seyahat-Makyaj-Cantasi", size="26 × 20 × 10",
-    size_label="en × boy × derinlik (cm)", weight="",
-    rule="Köşeleri yuvarlak, sert kutu: <b>26 × 20 × 10 cm</b> (en × boy × derinlik). Dış kumaş <b>mat, TPU kaplı su geçirmez polyester "
-         "(imperteks), pudra</b>. İç astar <b>silinebilir, su geçirmez PEVA, açık krem</b>. <b>İki başlı su itici spiral fermuar</b> üç kenarı "
-         "dolaşır, çanta <b>kitap gibi tamamen açılır</b>. Taban PE levhalı. Kenarlarda <u>fitilli, ton sür ton biye</u>. Arka kenarda tek kumaş sap. "
-         "Kapakta <b>2 fermuarlı şeffaf file cep</b>, arka duvarda <b>6 lastik ilmek</b>, içinde <b>çıkarılabilir şeffaf TPU mini kese</b> "
-         "(18 × 12 cm). Önde sağ altta yalnız \"spacehugo\" kumaş etiketi. <b>Gerçek deri yok.</b> Termal astar ve omuz askısı yok.",
-    colour=["Dış kumaş, sap, biye, etiket: pudra.", "İçi: açık krem PEVA. Lastik: krem.", "Mini kese: şeffaf.", "Fermuar başlıkları: açık altın metal."],
+    key="makyaj", title="Seyahat makyaj çantası", folder="Spacehugo-Seyahat-Makyaj-Cantasi", size="24 × 19 × 18",
+    size_label="en × derinlik × yükseklik (cm)", weight="",
+    rule="Köşeleri yuvarlak, sert kutu, <b>iki kat üst üste: 24 × 19 × 18 cm</b> (en × derinlik × yükseklik). Alt kat <b>11 cm</b>, üst kat <b>7 cm</b>. "
+         "Her katın <b>kendi çift başlı su itici spiral fermuarı</b> ön ve iki yanı dolaşır; <b>arka kenar menteşedir</b>. Üst kapağın içinde <b>6 yatay fırça cebi</b> "
+         "(alt alta), üst katın altında (alt katın kapağında) <b>6 dik fırça cebi</b> (yan yana). Dış kumaş <b>mat, TPU kaplı su geçirmez polyester "
+         "(imperteks), pudra</b>. İç astar ve fırça cepleri <b>silinebilir, su geçirmez PEVA, açık krem</b>. Taban PE levhalı, duvarlar PE köpüklü. "
+         "Kenarlarda <u>fitilli, ton sür ton biye</u>. Üst kapağın ortasında tek kumaş sap. İçinde <b>çıkarılabilir şeffaf TPU mini kese</b> (18 × 12 cm). "
+         "Alt katın önünde sağ altta yalnız \"spacehugo\" kumaş etiketi. File cep ve lastik ilmek yok.",
+    colour=["Dış kumaş, sap, biye, etiket: pudra.", "İçi ve fırça cepleri: açık krem PEVA.", "Mini kese: şeffaf.", "Fermuar başlıkları: açık altın metal."],
     pieces=[
-        P("M1", "Ön yüz (kapak)", 28, 22, [("imper", 1), ("peva", 1)], "Etiket dışta sağ altta; file cepler astarın üstünde.", rt=5, rb=3,
-          extra='<rect x="20.5" y="17" width="4.5" height="2" class="pl"/>' + txt(19, 16, "etiket")),
-        P("M2", "Arka yüz", 28, 22, [("imper", 1), ("peva", 1)], "Sap üst dikişe; ilmek lastiği astara, ortası alttan 8 cm yukarıda (kesim ölçüsünde).", rt=5, rb=3,
-          extra='<rect x="1" y="12.5" width="26" height="3" class="pl"/>' + "".join(fold(x, 12.5, x, 15.5) for x in (2, 6, 10, 14, 18, 22, 26))
-                + txt(14, 11, "6 ilmek (astarda)") + K.dot(5, 1.5) + K.dot(23, 1.5) + txt(14, 3.5, "sap uçları")),
-        P("M3", "Kapak körüğü (dar)", 58.6, 5, [("imper", 1), ("peva", 1)], "Üst ve iki yan. Fermuarın ön tarafı; bitmiş en 3 cm.",
-          extra=txt(29.3, 3, "fermuar kenarı ↓")),
-        P("M4", "Gövde körüğü (geniş)", 58.6, 8, [("imper", 1), ("peva", 1)], "Üst ve iki yan. Fermuarın arka tarafı; bitmiş en 6 cm.",
-          extra=txt(29.3, 3, ZIP)),
-        P("M5", "Alt körük (taban)", 32.3, 12, [("imper", 1), ("peva", 1)], "Tek parça. Kat çizgisi kitap gibi açılma yeridir.",
-          extra=fold(0, 4.5, 32.3, 4.5) + txt(16, 3.3, "ön: kapak tarafı") + txt(16, 8.5, "arka: levha tarafı")),
-        P("M6", "Yüz köpüğü", 25.6, 19.6, [("kopuk4", 2)], "Ön ve arka yüzde kumaş ile astar arasına. Dikiş payı yok.", rt=3.8, rb=1.8, sa=0),
-        P("M7", "Taban levhası", 21.5, 5.5, [("levha", 1)], "Alt körükte kat çizgisinin arkasına. Dikiş payı yok.", rt=.5, rb=.5, sa=0),
-        P("M8", "Üst file cep", 28, 10, [("file", 1)], "Üst kenar ve yanlar kapak dikişine girer. Ağzında 24 cm fermuar.", rt=5,
-          extra=K.zip_line("M2,3 L26,3")),
-        P("M9", "Alt file cep", 28, 13, [("file", 1)], "Yanlar ve alt kapak dikişine girer. Üst kenarındaki 24 cm fermuarın şeridi üst cebin altını kapatır.", rb=3,
-          extra=K.zip_line("M2,1.5 L26,1.5")),
-        P("M10", "Mini kese", 20, 14, [("tpu", 2)], "Bitmiş 18 × 12 cm. Üstte 18 cm fermuar.", rb=2,
+        P("M1", "Üst kapak yüzü", 26, 21, [("imper", 1), ("peva", 1)], "Sap dış yüzün ortasına; yatay fırça cebi (M8) astarın üstüne.", rt=5, rb=5,
+          extra=K.dot(7, 10.5) + K.dot(19, 10.5) + txt(13, 9, "sap uçları") + txt(13, 20, "arka (menteşe) ↓")),
+        P("M2", "Taban yüzü", 26, 21, [("imper", 1), ("peva", 1)], "Kumaş ile astar arasına levha (M14).", rt=5, rb=5,
+          extra=txt(13, 20, "arka (menteşe) ↓")),
+        P("M3", "Ara kat paneli", 26, 21, [("peva", 2)], "Üst katın tabanı, alt katın kapağı. İki kat arasına levha (M14); dik fırça cebi (M9) alt yüze.", rt=5, rb=5,
+          extra=txt(13, 20, "arka (menteşe) ↓")),
+        P("M4", "Arka duvar (menteşe)", 18, 20, [("imper", 1), ("peva", 1)], "Tek parça, iki katı birbirine bağlar. Kat çizgilerinden boydan boya dikilir.",
+          extra="".join(fold(0, y, 18, y) for y in (3, 4, 8, 9)) + txt(9, 2.4, "kapak 2") + txt(9, 6.4, "üst kat 4") + txt(9, 14.5, "alt kat 10")),
+        P("M5", "Alt kat duvarı (ön + yanlar)", 65.1, 12, [("imper", 1), ("peva", 1)], "Tek parça, bitmiş 63,1 × 10 cm. Üst kenara alt fermuar. Etiket ön sağ alta.",
+          extra=txt(32.5, 3, ZIP) + '<rect x="35" y="7.7" width="4.5" height="2" class="pl"/>' + txt(37.2, 7, "etiket")
+                + "".join(fold(x, 1, x, 11) for x in (24.55, 40.55)) + txt(9, 7, "sol yan") + txt(29, 7, "ön") + txt(56, 7, "sağ yan")),
+        P("M6", "Üst kat duvarı (ön + yanlar)", 65.1, 6, [("imper", 1), ("peva", 1)], "Bitmiş 63,1 × 4 cm. Alt kenarı ara kat paneli ve alt fermuarla, üst kenarı üst fermuarla dikilir.",
+          extra=txt(32.5, 3.3, "üst fermuar ↑ · alt fermuar ↓")),
+        P("M7", "Kapak duvarı (ön + yanlar)", 65.1, 4, [("imper", 1), ("peva", 1)], "Bitmiş 63,1 × 2 cm. Alt kenara üst fermuar.",
+          extra=txt(32.5, 2.3, "fermuar kenarı ↓")),
+        P("M8", "Kapak fırça cebi (yatay)", 30, 23, [("peva", 1)], "Ortadan katlanır (bitmiş derinlik 14 cm), ağız sağda, sol kenar kapak dikişine girer. "
+          "Cepte 3,5 cm arayla, kapak astarında 3 cm arayla işaretle: fazlalık fırçaya yer açar.",
+          extra=fold(15, 0, 15, 23) + "".join(fold(0, y, 30, y) for y in (4.5, 8, 11.5, 15, 18.5)) + txt(7.5, 3, "6 göz") + txt(22.5, 13.3, "arka kat")),
+        P("M9", "Kat altı fırça cebi (dik)", 29, 16, [("peva", 1)], "Ortadan katlanır (bitmiş yükseklik 7 cm), dip arka (menteşe) dikişine girer. "
+          "Cepte 4,5 cm arayla, panelde 3,6 cm arayla işaretle; fazlalık dipte pile olur.",
+          extra=fold(0, 8, 29, 8) + "".join(fold(x, 0, x, 16) for x in (5.5, 10, 14.5, 19, 23.5)) + txt(14.5, 4, "6 göz · katla")),
+        P("M10", "Kapak köpüğü", 23.6, 18.6, [("kopuk4", 1)], "Üst kapak kumaşı ile astarı arasına. Dikiş payı yok.", rt=3.8, rb=3.8, sa=0),
+        P("M11", "Alt duvar köpüğü", 79, 9.6, [("kopuk4", 1)], "Arka dahil bütün çevre; ek yeri arka ortada. Dikiş payı yok.", sa=0),
+        P("M12", "Üst duvar köpüğü", 79, 3.6, [("kopuk4", 1)], "Arka dahil bütün çevre. Dikiş payı yok.", sa=0),
+        P("M13", "Kapak duvarı köpüğü", 79, 1.6, [("kopuk4", 1)], "Arka dahil bütün çevre. Dikiş payı yok.", sa=0),
+        P("M14", "Taban ve ara kat levhası", 23, 18, [("levha", 2)], "Biri tabana, biri ara kata. Dikiş payı yok.", rt=3.5, rb=3.5, sa=0),
+        P("M15", "Mini kese", 20, 14, [("tpu", 2)], "Bitmiş 18 × 12 cm. Üstte 18 cm fermuar.", rb=2,
           extra=K.zip_line("M1,2 L19,2")),
-        P("M11", "Toz torbası", 42, 39, [("pamuk", 2)], "Bitmiş 40 × 35 cm; üstte 3 cm büzgü kanalı, kordonlu.",
-          extra=fold(1, 4, 41, 4) + txt(21, 21, "spacehugo baskı")),
+        P("M16", "Toz torbası", 50, 46, [("pamuk", 2)], "Bitmiş 48 × 42 cm; üstte 3 cm büzgü kanalı, kordonlu.",
+          extra=fold(1, 4, 49, 4) + txt(25, 24, "spacehugo baskı")),
     ],
     strips=[
-        ("Sap (dış kumaştan)", "imper", 10, 22, 1, "Dörde katlanır: bitmiş 2,5 cm"),
-        ("Fitilli biye şeridi (dış kumaştan)", "imper", 2.5, 180, 1, "Kordon sarılır; ön ve arka yüz çevresi"),
-        ("İlmek lastiği (krem)", None, 3, 32, 1, "6 ilmek; uçları yan dikişe girer"),
-        ("İç dikiş biyesi (hazır, krem)", None, 2, 210, 1, "İç dikiş payları"),
+        ("Sap (dış kumaştan)", "imper", 10, 24, 1, "Dörde katlanır: bitmiş 2,5 cm"),
+        ("Fitilli biye şeridi (dış kumaştan)", "imper", 2.5, 170, 1, "Kordon sarılır; üst kapak ve taban çevresi"),
+        ("İç dikiş biyesi (hazır, krem)", None, 2, 530, 1, "İç dikiş payları"),
     ],
     hw=[
-        ("Ana fermuar, su itici spiral, pudra", "59 cm, 2 sürgü (kafa kafaya) × 1"),
-        ("Fermuar çekeceği, açık altın metal", "2"),
-        ("File cep fermuarı no.3, spiral, krem", "24 cm × 2"),
+        ("Kat fermuarı, su itici spiral, pudra", "65 cm (dikişler arası 63 cm), 2 sürgü (kafa kafaya) × 2"),
+        ("Fermuar çekeceği, açık altın metal", "4"),
         ("Mini kese fermuarı no.3, spiral", "18 cm × 1"),
-        ("Küçük çekecek, açık altın", "3"),
-        ("Biye kordonu Ø3 mm", "180 cm"),
+        ("Küçük çekecek, açık altın", "1"),
+        ("Biye kordonu Ø3 mm", "170 cm"),
         ("Ton sür ton kumaş etiket 4,5 × 2 cm, \"spacehugo\"", "1"),
         ("Bakım ve içerik etiketi (saten, Türkçe)", "1"),
-        ("Pamuk kordon Ø5 mm (toz torbası)", "110 cm"),
+        ("Pamuk kordon Ø5 mm (toz torbası)", "130 cm"),
     ],
     how=[
-        ("Kes", "Parçaları cetvelle çiz, kes. Köpüğü ön ve arka yüzde kumaş ile astar arasına koy, kenardan 0,5 cm teyelle.", "makyaj/01_makyaj_on"),
-        ("Kapak cepleri", "File ceplere fermuarı dik, kapak astarının üstüne yerleştir, kenardan teyelle. Etiketi dışta sağ alta dik.", "makyaj/02_makyaj_ic"),
-        ("İlmekler ve sap", "Lastiği arka astara 7 yerden dikip 6 ilmek yap. Sapı arka yüzün üst kenarına teyelle.", "makyaj/14_makyaj_dolu"),
-        ("Fermuar", "Fermuarı dar ve geniş körüğün arasına dik; iki sürgü karşılıklı olsun.", "makyaj/07_makyaj_fermuar"),
-        ("Körük ve taban", "Körüğün iki ucunu alt körüğe dik, halka yap. Levhayı kat çizgisinin arkasına, astar ile kumaş arasına koy ve çevresinden sabitle.", "makyaj/05_makyaj_yan"),
-        ("Birleştir", "Biyeyi iki yüzün çevresine teyelle. Körüğü önce ön yüze, fermuarı açıp arka yüze dik. İç payları biyele.", "makyaj/04_makyaj_arka"),
+        ("Kes", "Parçaları cetvelle çiz, kes. Yuvarlak köşeler için M1, M2 ve M3'ü aynı şablondan kes.", "makyaj/01_makyaj_on"),
+        ("Kapak fırça cebi", "M8'i katla, 6 gözü işaretle, kapak astarına yatay dikişlerle dik. Sol kenarı teyelle.", "makyaj/06_makyaj_firca"),
+        ("Kat altı fırça cebi", "M9'u katla, ara kat panelinin alt yüzüne 6 dik göz olarak dik. Dipteki fazlalığı pile yap.", "makyaj/02_makyaj_ic"),
+        ("Kapak, taban, ara kat", "Kapakta köpüğü, tabanda ve ara katta levhayı iki kat arasına koy, çevreden teyelle. Sapı kapağa iki ucundan kutu-çarpı dikişle dik.", "makyaj/13_makyaj_bos"),
+        ("Fermuarlar", "Alt fermuarı M5 ile M6 arasına, üst fermuarı M6 ile M7 arasına dik. Her fermuarda iki sürgü karşılıklı olsun. Etiketi M5'e dik.", "makyaj/07_makyaj_fermuar"),
+        ("Arka duvar ve köpük", "Duvarların iki ucunu M4'e dik, halka yap. Köpük şeritlerini kumaş ile astar arasına koy. Menteşe çizgilerini boydan boya dik.", "makyaj/04_makyaj_arka"),
+        ("Birleştir", "Biyeyi kapak ve taban çevresine teyelle. Kapağı M7'ye, ara kat panelini M6'nın alt kenarına (alt fermuar şeridiyle), tabanı M5'e dik. İç payları biyele.", "makyaj/05_makyaj_yan"),
         ("Mini kese", "İki TPU parçaya fermuarı dik, çevresini birleştirip ters çevir.", "makyaj/10_makyaj_kese"),
-        ("Kontrol", "Ölç: 26 × 20 × 10 cm. Çanta dik duruyor, kitap gibi tamamen açılıyor, fermuar takılmıyor. Ütü yok.", "makyaj/13_makyaj_bos"),
+        ("Su denemesi", "Kapalı çantanın üstüne ve yanlarına su serp, sil, aç: içi kuru olmalı. Dikiş ve fermuar kenarlarına bak.", "makyaj/08_makyaj_su"),
+        ("Kontrol", "Ölç: 24 × 19 × 18 cm, alt kat 11, üst kat 7 cm. Çanta dik duruyor, iki kat da takılmadan açılıyor, fırçalar iki cepte de duruyor. Ütü yok.", "makyaj/14_makyaj_dolu"),
     ],
     pack=dict(
-        contents=["Çanta (mini kese içinde)", "Logolu toz torbası (40 × 35 cm)"],
-        box="<b>Kutu yok.</b> Çanta toz torbasına girer, dışı küçük, opak plastik poşettir.",
-        steps=["Mini keseyi çantanın içine koy. Çanta biçimini korusun diye kâğıt dolgu koy; fermuarı sonuna kadar kapat.",
+        contents=["Çanta (mini kese içinde)", "Logolu toz torbası (48 × 42 cm)"],
+        box="<b>Kutu yok.</b> Çanta toz torbasına girer, dışı opak plastik poşettir.",
+        steps=["Mini keseyi alt katın içine koy. Katlar biçimini korusun diye kâğıt dolgu koy; iki fermuarı da sonuna kadar kapat.",
                "Çantayı logolu toz torbasına koy, büzgüsünü çek.",
-               "Küçük, opak, yapışkan kapaklı dış poşete koy ve kapat. Kargo etiketi poşete yapıştırılır."],
-        specs=[("Toz torbası", "Pamuk 200 g/m², büzgülü, tek renk \"spacehugo\" baskı, 40 × 35 cm."),
-               ("Dış poşet", "40 × 50 cm, yapışkan kapaklı, opak, 80–100 mikron."),
-               ("Dolgu", "Asitsiz ince kâğıt, 3–4 yaprak.")],
-        checks=["26 × 20 × 10 cm, köşeler ezik değil.", "Mini kese çantanın içinde.", "İçi temiz, fermuarlar takılmıyor.", "Pakette kozmetik ürünü yok."]),
+               "Opak, yapışkan kapaklı dış poşete koy ve kapat. Kargo etiketi poşete yapıştırılır."],
+        specs=[("Toz torbası", "Pamuk 200 g/m², büzgülü, tek renk \"spacehugo\" baskı, 48 × 42 cm."),
+               ("Dış poşet", "50 × 60 cm, yapışkan kapaklı, opak, 80–100 mikron."),
+               ("Dolgu", "Asitsiz ince kâğıt, 4–5 yaprak.")],
+        checks=["24 × 19 × 18 cm, köşeler ezik değil.", "Mini kese çantanın içinde.", "İçi temiz, iki fermuar da takılmıyor.", "Pakette kozmetik ürünü yok."]),
 )
 BAGS = [YEMEK, ILAC, BEBEK, MAKYAJ]
 STEPS_PACK = ["Çantayı logolu toz torbasına koy, büzgüsünü çek.",
