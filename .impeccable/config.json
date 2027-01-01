@@ -1,0 +1,34 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "konum_template.html",
+          "paketleme.html",
+          "kalip-tasima.html",
+          "index.html",
+          "hesap.html"
+        ],
+        "createdAt": "2026-12-27T19:01:01.144Z",
+        "reason": "Tables use the shared report style.css cell padding, same as every other report page"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "konum_template.html",
+          "paketleme.html",
+          "kalip-tasima.html",
+          "index.html",
+          "hesap.html"
+        ],
+        "createdAt": "2026-12-27T19:01:01.159Z",
+        "reason": "Linen/oat is the Spacehugo brand palette used across the whole report site"
+      }
+    ]
+  }
+}
