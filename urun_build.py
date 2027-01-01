@@ -266,7 +266,8 @@ def new_bag_page():
              "Anne bebek sırt çantasıyla müşteri örtüşebilir.",
              "Öneri: 50–100 adetlik test partisi (varsayım)."]),
          "<h2>Açık sorular</h2>", ul(bullets(gaps[1]) + bullets(gaps[2].split("\n## ")[0])),
-         '<div class="box"><b>Karar İsmail\'in.</b></div>']
+         '<div class="box"><b>Karar İsmail\'in.</b></div>',
+         '<p><b>Makyaj çantası kalıyor (1 Ocak 2027).</b></p>']
     page("yeni-canta.html", "5. çanta adayları", "\n".join(b))
 
 
@@ -318,16 +319,21 @@ def carrier_page():
              "Arka tamamen kapalı. Dışta deri, valiz bandı, 2 dikey kemer ilmeği, 2 fermuarlı cep. İçte kapitone, gizli göz, numaralı plaka.",
              "Altın metal fermuar, deri çekecek yok. Gerçek deri yok."]),
          "<h3>Değişen</h3>",
-         ul(["İyi sınıf PU vegan deri (mikrofiber yerine).", "Yalnız AirTag tutucu hediye. Tasma ve pasaport kılıfı çıkar.",
+         ul(["İyi sınıf PU vegan deri (mikrofiber yerine).", "Hediye yok, yatak yok.",
              "Markasız kaliteli metal fermuar.", "Hazır (metre ile) kapitone astar.", "25 cm iç cep çıkar (onay gerekli).",
-             "Orijinallik kartı ve kılıfı çıkar; plaka kalır.", "Sade toz torbası.", "Renk 9 → 3: zümrüt, siyah, çikolata."]),
+             "Orijinallik kartı ve kılıfı çıkar; plaka kalır.", "Sade toz torbası.", "Renk 9 → 2: zümrüt, siyah çakıl."]),
          "<h3>Yeni malzeme listesi (KDV dahil, tahmin)</h3>", table(*new_bom),
          '<div class="box warn">Bu toplam 2.750 TL hedefinin ve 3.200 TL tavanının üstünde. 300+ adette malzemede %20–25 düşüş (<b>varsayım</b>) olursa ≈ 2.900 TL. Teklif almadan garanti yok.</div>',
          "<h3>5.990 TL'de marj (tahmin)</h3>", table(["Kanal", "Maliyet 2.750", "Maliyet 2.900", "Maliyet 3.700"], margin[1]),
          '<div class="box"><b>Fiyat (öneri):</b> 5.990 TL, ana kanal kendi site. Teklif 3.200 TL\'yi aşarsa 6.990–7.490 TL.</div>',
          "<h2>Kalıp değişiklikleri</h2>", table(*clean_t(pattern)),
          "<h2>Artık uymayacak fotoğraflar</h2>", table(*photos),
-         '<p class="note">Metin de değişmeli: sitedeki "dört hediye", tasma soruları, "fermuarlı iç cep", "mikrofiber"; konumlandırma sayfasında fiyat, hediye, malzeme, renk; hesaplayıcı varsayılanları.</p>',
+         '<p class="note">Metin de değişmeli: "fermuarlı iç cep" ve "mikrofiber" (onaylanırsa).</p>',
+         "<h2>Verilen kararlar (1 Ocak 2027)</h2>",
+         ul(["Yatak yok. Taban: dikili, kapitone, yastıklı düz taban (1 cm sünger, varsayım).",
+             "Hiçbir hediye yok: tasma, AirTag tutucu, pasaport kılıfı, orijinallik kartı yok.",
+             "2 renk: zümrüt yeşili, siyah çakıl.",
+             "Yukarıdaki maliyet tabloları bu karardan önceki hesaptır; yatak ve hediye satırları artık geçersiz."]),
          "<h2>Senin vereceğin kararlar</h2>",
          table(["Karar", "Çatışma / not"], [
              ["Fiyat: 5.490 mı, 5.990 mı?", "5-6 bin TL kararı verildi; 5.490 TL mevcut maliyetle tutmuyor."],
@@ -335,9 +341,7 @@ def carrier_page():
              ["25 cm iç cebi kaldırmak (~130 TL)", "Kural 4 \"gizli fermuarlı cep + plaka\" diyor. Onay gerekli."],
              ["Kapının iç yüzü deri mi, kapitone mi?", "**Mevcut çelişki:** kural 1 \"içte kapitone\", kalıpta deri. Üreticiden önce karar ver."],
              ["Malzeme: PU mu, mikrofiber mi?", "Karar \"mikrofiber vegan deri\". PU için soyulma testi iste."],
-             ["Hediye sayısı: 4 mü, 1 mi?", "Site ve metinler dört hediye diyor."],
-             ["Renk sayısı: 9 mu, 3 mü?", "Konumlandırma kararı 9 renk."],
-             ["Üst file sabit, düz ped yatak", "Önerilmez: fotoğraflar ve ürün vaadi değişir."]]),
+             ["Üst file sabit", "Önerilmez: fotoğraflar ve ürün vaadi değişir."]]),
          "<h2>Sıradaki adımlar</h2>",
          ul(["Mevcut ve sade sürüm için 100 ve 300 adetlik, KDV dahil, faturalı teklif al.", "Satıcı panelinden komisyon oranını doğrula.", "Yukarıdaki kararları ver."])]
     page("carrier-sade.html", "Carrier sade sürüm", "\n".join(b))
@@ -407,9 +411,9 @@ CARRY = ["Üstte iki rulo sap.", "İki yanda açık altın D halka.", "Çıkarı
 
 def lunch():
     return product_page(
-        "urun-yemek.html", "orbit-lux", "Orbit Lux · termal yemek çantası", "Krem rengi, termal astarlı yemek çantası.",
-        common_decisions("Termal yemek çantası", "29 × 21 × 14 cm", "**Krem** (#ECE3D2)", "\"spacehugo\", krem etikete kör baskı, ön cebin sağ altında"),
-        [("Gövde", BODY + ["Dış yüz krem mat mikrofiber vegan deri."]),
+        "urun-yemek.html", "orbit-lux", "Orbit Lux · termal yemek çantası", "Krem ya da siyah, termal astarlı yemek çantası.",
+        common_decisions("Termal yemek çantası", "29 × 21 × 14 cm", "**2 renk:** krem (#ECE3D2), siyah", "\"spacehugo\", krem etikete kör baskı, ön cebin sağ altında"),
+        [("Gövde", BODY + ["Dış yüz krem ya da siyah mat mikrofiber vegan deri."]),
          ("Açılış ve taşıma", CARRY),
          ("Cepler", ["**Ön cep:** fermuarlı, körüklü, büyüyebilen. Yaklaşık 24 × 14 cm. Körük 5 cm. Boşken ~3 cm, doluyken ~5 cm öne çıkar. Üst kenarda yatay metal fermuar. Kapak yok.",
                      "**Kapak içi cep:** tek, ince krem file; kendi yatay metal fermuarıyla kapanır."]),
@@ -429,9 +433,9 @@ def lunch():
 def medicine():
     return product_page(
         "urun-ilac.html", "ilac", "Ev İlaç Çantası", "Evin ilaçları tek yerde, ayakta ve düzenli.",
-        common_decisions("Ev ilaç çantası", "29 × 21 × 14 cm (yemek çantasıyla aynı gövde)", "**Adaçayı yeşili** (#A3B39C)",
+        common_decisions("Ev ilaç çantası", "29 × 21 × 14 cm (yemek çantasıyla aynı gövde)", "**2 renk:** adaçayı yeşili (#A3B39C), krem",
                          "\"spacehugo\", ton sür ton adaçayı etikete kör baskı, kapağın sağ altında. Haç ya da eczane işareti yok."),
-        [("Gövde", BODY + ["Dış yüz adaçayı mat mikrofiber vegan deri."]),
+        [("Gövde", BODY + ["Dış yüz adaçayı yeşili ya da krem mat mikrofiber vegan deri."]),
          ("Açılış ve taşıma", CARRY),
          ("Cepler", ["**Ön cep:** düz yama cep, yaklaşık 24 × 13 cm, körüksüz. Biyeli, köşeleri yuvarlak kapak; gizli mıknatısla kapanır.",
                      "**Kapakta 2 fermuarlı şeffaf file cep:** üst üste, her biri kendi metal fermuarıyla (blister ve termometre).",
@@ -453,7 +457,7 @@ def baby():
         "urun-bebek.html", "luna-lux", "Luna Lux · anne bebek sırt çantası", "Öne açılan, düzenli bir bebek bakım sırt çantası.",
         [["Fiyat", "**4.500 TL** (öneri, tahmin; henüz karar değil)"], ["Ölçü", "**40 × 30 × 17 cm** (boy × en × derinlik; 10 cm gövde + 7 cm ön bölme)"],
          ["Ağırlık", "Hedef ≤ 1.150 g (numunede tartılır)"], ["Malzeme", "**Çakıl dokulu mat mikrofiber vegan deri.** Gerçek deri yok."],
-         ["Renk", "**4 renk:** kum (#CDB899), kakao (#6B4A3A), siyah (#1E1C1B), gül kurusu (#C9A29A)"],
+         ["Renk", "**2 renk:** kum (#CDB899), siyah (#1E1C1B)"],
          ["Donanım", "Fırçalanmış açık altın metal"], ["Fermuar", "Çekecek yalnız metal. Deri dil, ilmek, uç yok."],
          ["Logo", "\"spacehugo\", küçük krem etikete kör baskı, sağ altta"], ["Kaynak föy", "Teknik föy v2.5 (15.12.2026)"]],
         [("Ön bölme", ["28 × 20 × 7 cm kutu cep. Fermuarı üstten yanlara iner.", "İçinde 2 folyo astarlı termal biberon gözü.", "Telefon cebi.",

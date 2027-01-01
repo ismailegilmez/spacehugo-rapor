@@ -28,7 +28,7 @@ MAT = {  # key: (name, fill, stroke, waste)
     "tela": ("Yapışkanlı tela", "#EEEEEE", "#888", .15),
     "levha": ("Sert levha (2 mm PE/PP)", "#D5E3F2", "#3B6A9A", .15),
     "pamuk": ("Pamuk kanvas (toz torbası)", "#EFE9DA", "#8B7D66", .15),
-    "imper": ("İmperteks (TPU kaplı su geçirmez polyester, pudra)", "#F1D3D3", "#9A5560", .20),
+    "imper": ("İmperteks (TPU kaplı su geçirmez polyester; pudra ya da siyah)", "#F1D3D3", "#9A5560", .20),
     "peva": ("PEVA astar (silinebilir, su geçirmez, açık krem)", "#F7F0E1", "#8B7D66", .20),
     "tpu": ("Şeffaf TPU (0,3 mm)", "#E3F1F6", "#4A7C8C", .20),
 }
@@ -135,7 +135,7 @@ YEMEK_STRIPS = BODY_STRIPS[:4] + [
 ]
 YEMEK_HW = [
     BODY_HW[0],
-    ("Cep fermuarı no.5 metal spiral, fırçalanmış açık altın, krem şerit", "23 cm (dikişler arası 21 cm), 1 sürgü × 1"),
+    ("Cep fermuarı no.5 metal spiral, fırçalanmış açık altın, şerit çantanın renginde", "23 cm (dikişler arası 21 cm), 1 sürgü × 1"),
     (BODY_HW[1][0], "3"),
 ] + [h for h in BODY_HW[2:] if not h[0].startswith("Mıknatıslı")]
 
@@ -144,8 +144,8 @@ YEMEK = dict(
     key="yemek", title="Termal yemek çantası", folder="Spacehugo-Termal-Yemek-Cantasi", size="29 × 21 × 14",
     size_label="en × boy × derinlik (cm)", weight="≤ 420 g",
     rule=BODY_RULE.format(cep="Önde <b>fermuarlı, körüklü (büyüyebilen) cep</b>: üst kenarında yatay açık altın metal spiral fermuar, "
-                            "iki yanda ve altta yaklaşık 2 cm körük, kenarlarda ton sür ton biye; <b>kapak yok</b>") + " Ana renk <b>krem</b>, içi <b>gümüş termal astar</b>.",
-    colour=["Dış deri, saplar, askı, biye: krem.", "İçi: gümüş termal astar.", "Donanım: fırçalanmış açık altın.", "Cep fermuarı: açık altın metal spiral, krem şerit."],
+                            "iki yanda ve altta yaklaşık 2 cm körük, kenarlarda ton sür ton biye; <b>kapak yok</b>") + " Renk <b>krem ya da siyah</b>, içi <b>gümüş termal astar</b>.",
+    colour=["İki renk: krem ya da siyah.", "Dış deri, saplar, askı, biye: çantanın rengi.", "İçi: gümüş termal astar.", "Donanım: fırçalanmış açık altın.", "Cep fermuarı: açık altın metal spiral, şerit çantanın renginde."],
     pieces=[YEMEK_FRONT] + BODY[1:4] + YEMEK_POCKET + BODY[6:] + [P("A8", "İç cep", 20, 24, [("astar", 1)], "Ortadan katlanır (18 × 11 cm); arka termal astara dikilir.",
                      extra=fold(0, 12, 20, 12) + txt(10, 11, "katla (cep ağzı)")), BODY_DUST],
     strips=YEMEK_STRIPS, hw=YEMEK_HW,
@@ -173,9 +173,9 @@ WALL = 72.4  # finished length of the insert's outer wall (26 x 11,5 cm, corner 
 ILAC = dict(
     key="ilac", title="Ev için ilaç çantası", folder="Spacehugo-Ev-Ilac-Cantasi", size="29 × 21 × 14",
     size_label="en × boy × derinlik (cm)", weight="",
-    rule=BODY_RULE.format(cep="Önde biyeli kapaklı cep") + " Ana renk <b>adaçayı yeşili</b>, içi gümüş astar. İçte çıkarılabilir krem bölme: <b>2 sıra × 4 dik göz</b>. "
+    rule=BODY_RULE.format(cep="Önde biyeli kapaklı cep") + " Renk <b>adaçayı yeşili ya da krem</b>, içi gümüş astar. İçte çıkarılabilir krem bölme: <b>2 sıra × 4 dik göz</b>. "
          "Kapakta <b>2 fermuarlı şeffaf file cep</b> ve ince buz aküsü yeri. <b>Haç, eczane işareti, ilaç markası yok.</b>",
-    colour=["Dış deri, saplar, askı, biye: adaçayı yeşili.", "İçi: gümüş termal astar. Bölme: krem.", "Donanım: fırçalanmış açık altın."],
+    colour=["İki renk: adaçayı yeşili ya da krem.", "Dış deri, saplar, askı, biye: çantanın rengi.", "İçi: gümüş termal astar. Bölme: krem.", "Donanım: fırçalanmış açık altın."],
     pieces=BODY + [
         P("B1", "Bölme tabanı", 28, 13.5, [("bolme", 2)], "Bitmiş 26 × 11,5 cm; köşeler yuvarlak.", rt=2.5, rb=2.5),
         P("B2", "Bölme taban köpüğü", 26, 11.5, [("kopuk4", 1)], "Dikiş payı yok; iki taban kumaşının arasına.", rt=1.5, rb=1.5, sa=0),
@@ -220,11 +220,11 @@ ILAC = dict(
 BEBEK = dict(
     key="bebek", title="Anne bebek çantası", folder="Spacehugo-Anne-Bebek-Cantasi", size="40 × 30 × 17",
     size_label="boy × en × derinlik (cm)", weight="≤ 1150 g",
-    rule="Sırt çantası, <b>40 × 30 × 17 cm</b> (boy × en × derinlik), ana renk <b>kum</b>. <b>Kapak öne açılır</b>, fermuar kapağın çevresinde. "
+    rule="Sırt çantası, <b>40 × 30 × 17 cm</b> (boy × en × derinlik), renk <b>kum ya da siyah</b>. <b>Kapak öne açılır</b>, fermuar kapağın çevresinde. "
          "Önde fermuarlı kutu cep: <b>2 termal biberon gözü + telefon gözü</b>. İki açık yan cep, tek üst sap, süngerli sırt, valiz geçişi, "
          "çıkarılabilir askılar, puset askıları. İçte açık renk astar, alt açma pedi, kirli torbası, gizli powerbank cebi. "
          "Sağ altta yalnız \"spacehugo\" etiketi. " + NO_LEATHER_ZIP + " <b>Gerçek deri yok.</b>",
-    colour=["Dış deri, saplar, askılar, biye: kum.", "İçi: açık yulaf (krem) silinebilir astar.", "Donanım: fırçalanmış açık altın."],
+    colour=["İki renk: kum ya da siyah.", "Dış deri, saplar, askılar, biye: çantanın rengi.", "İçi: açık yulaf (krem) silinebilir astar.", "Donanım: fırçalanmış açık altın."],
     pieces=[
         P("L1", "Ön yüz", 32, 42, [("deri", 1), ("astar", 1), ("tela", 1)], "Ön bölme buraya oturur.", rt=10, rb=4,
           extra='<rect x="2" y="20.2" width="28" height="20" rx="3" class="pl"/>' + txt(16, 31, "ön bölme (LC) yeri")),
@@ -268,7 +268,7 @@ BEBEK = dict(
         ("Alt bağlantı kolonu (kolon)", None, 2.5, 8, 2, "Arka yüz altı"),
         ("Anahtar kordonu (kolon)", None, 1.5, 30, 1, "İçte"),
         ("Yan cep lastiği", None, 2, 8.5, 2, ""), ("Biberon cebi lastiği", None, 2, 24, 1, ""), ("Organizer lastiği", None, 2, 34, 1, ""),
-        ("Ped biyesi (hazır, kum)", None, 2.5, 195, 1, "Pedin çevresi"),
+        ("Ped biyesi (hazır, çantanın renginde)", None, 2.5, 195, 1, "Pedin çevresi"),
         ("İç dikiş biyesi (hazır)", None, 2, 420, 1, "İç dikiş payları"),
     ],
     hw=[
@@ -312,10 +312,10 @@ MAKYAJ = dict(
     rule="Köşeleri yuvarlak, sert kutu, <b>iki kat üst üste: 24 × 19 × 18 cm</b> (en × derinlik × yükseklik). Alt kat <b>11 cm</b>, üst kat <b>7 cm</b>. "
          "Her katın <b>kendi çift başlı su itici spiral fermuarı</b> ön ve iki yanı dolaşır; <b>arka kenar menteşedir</b>. Üst kapağın içinde <b>6 yatay fırça cebi</b> "
          "(alt alta), üst katın altında (alt katın kapağında) <b>6 dik fırça cebi</b> (yan yana). Dış kumaş <b>mat, TPU kaplı su geçirmez polyester "
-         "(imperteks), pudra</b>. İç astar ve fırça cepleri <b>silinebilir, su geçirmez PEVA, açık krem</b>. Taban PE levhalı, duvarlar PE köpüklü. "
+         "(imperteks), pudra ya da siyah</b>. İç astar ve fırça cepleri <b>silinebilir, su geçirmez PEVA, açık krem</b>. Taban PE levhalı, duvarlar PE köpüklü. "
          "Kenarlarda <u>fitilli, ton sür ton biye</u>. Üst kapağın ortasında tek kumaş sap. İçinde <b>çıkarılabilir şeffaf TPU mini kese</b> (18 × 12 cm). "
          "Alt katın önünde sağ altta yalnız \"spacehugo\" kumaş etiketi. File cep ve lastik ilmek yok. " + NO_LEATHER_ZIP,
-    colour=["Dış kumaş, sap, biye, etiket: pudra.", "İçi ve fırça cepleri: açık krem PEVA.", "Mini kese: şeffaf.", "Fermuar başlıkları: açık altın metal."],
+    colour=["İki renk: pudra ya da siyah.", "Dış kumaş, sap, biye, etiket: çantanın rengi.", "İçi ve fırça cepleri: açık krem PEVA.", "Mini kese: şeffaf.", "Fermuar başlıkları: açık altın metal."],
     pieces=[
         P("M1", "Üst kapak yüzü", 26, 21, [("imper", 1), ("peva", 1)], "Sap dış yüzün ortasına; yatay fırça cebi (M8) astarın üstüne.", rt=5, rb=5,
           extra=K.dot(7, 10.5) + K.dot(19, 10.5) + txt(13, 9, "sap uçları") + txt(13, 20, "arka (menteşe) ↓")),
@@ -354,7 +354,7 @@ MAKYAJ = dict(
         ("İç dikiş biyesi (hazır, krem)", None, 2, 530, 1, "İç dikiş payları"),
     ],
     hw=[
-        ("Kat fermuarı, su itici spiral, pudra", "65 cm (dikişler arası 63 cm), 2 sürgü (kafa kafaya) × 2"),
+        ("Kat fermuarı, su itici spiral, çantanın renginde", "65 cm (dikişler arası 63 cm), 2 sürgü (kafa kafaya) × 2"),
         ("Fermuar çekeceği, açık altın metal", "4"),
         ("Mini kese fermuarı no.3, spiral", "18 cm × 1"),
         ("Küçük çekecek, açık altın", "1"),

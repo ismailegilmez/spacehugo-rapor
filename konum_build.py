@@ -30,6 +30,8 @@ for stem in ["01_zumrut_yesili_on_sol_capraz_hero", "02_zumrut_yesili_on_sag_yuk
         pairs.append((jpg(o, stem + "-once", 700), jpg(f, stem, 700), stem))
 gallery = []
 stems = sorted({f.stem for f in FIX.glob("*.png")} | {f.stem for f in V4.glob("[0-9]*.png")})
+# dropped 1 Ocak 2027: bed, gifts, card and the colours other than zümrüt and siyah
+stems = [s for s in stems if not any(k in s for k in ("yatak", "gift", "orijinallik", "pasaport")) and s[:2] not in ("21", "22", "23", "24", "25", "27", "28")]
 for f in (fixed(st) for st in stems):
     gallery.append((jpg(f, f.stem + "-g", 600), f.stem.split("_", 1)[1].replace("_", " ")))
 
