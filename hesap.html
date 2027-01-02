@@ -47,14 +47,14 @@ Kaynaklar: Trendyol komisyonu (<a href="https://www.parasut.com/blog/trendyol-ma
 </div>
 <script>
 const BAGS=[
- {k:"yemek",name:"Orbit Lux · yemek",qty:35,price:1490,cost:0,pack:0,ship:0,adday:0},
- {k:"ilac",name:"Ev ilaç",qty:15,price:1490,cost:0,pack:0,ship:0,adday:0},
- {k:"makyaj",name:"Makyaj",qty:53,price:499,cost:0,pack:0,ship:0,adday:0},
- {k:"bebek",name:"Luna Lux · bebek",qty:26,price:4500,cost:0,pack:0,ship:0,adday:0},
- {k:"carrier",name:"Hugo Carrier",qty:12,price:5990,cost:2900,pack:150,ship:303,adday:1000},
+ {k:"yemek",name:"Orbit Lux · yemek",qty:500,price:790,cost:250,pack:50,ship:200,adday:0},
+ {k:"ilac",name:"Ev ilaç",qty:10,price:790,cost:250,pack:50,ship:200,adday:0},
+ {k:"makyaj",name:"Makyaj",qty:300,price:1190,cost:450,pack:50,ship:200,adday:0},
+ {k:"bebek",name:"Luna Lux · bebek",qty:100,price:1690,cost:500,pack:50,ship:250,adday:0},
+ {k:"carrier",name:"Hugo Carrier",qty:13,price:1890,cost:400,pack:50,ship:280,adday:0},
 ];
 const PER={comm:22.5,fee:13.19,ret:8,inv:100};
-const FIX={adcons:30000,acc:10000,other:5000};
+const FIX={adcons:20000,acc:7000,other:5000};
 function defaults(){const b={};for(const x of BAGS)b[x.k]=Object.assign({},PER,{qty:x.qty,price:x.price,cost:x.cost,pack:x.pack,ship:x.ship,adday:x.adday});return {bags:b,fix:{...FIX},cur:"yemek"}}
 const KEY="spacehugo-hesap-5canta-v1";
 let S;try{S=JSON.parse(localStorage.getItem(KEY))||defaults()}catch(e){S=defaults()}
