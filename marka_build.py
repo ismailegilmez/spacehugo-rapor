@@ -51,6 +51,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .sub{font-size:13px;color:var(--muted)}
 .kal .big,.kal .rule,.kal .legend{margin-top:12px}
 .tbl td:first-child{min-width:150px}
+details.box summary{cursor:pointer;list-style:revert}details.box[open] summary{margin-bottom:6px}
 @media print{.toc{display:none}}"""
 
 
@@ -186,136 +187,163 @@ def pid(p):
     return m.group(1) if m else p["url"]
 
 
-def market_section():
-    seen, uniq = set(), []
-    for p in PRODUCTS:                       # a product can sit in two lists (e.g. men's and unisex waist bags): count it once
-        if pid(p) not in seen:
+# Our five categories. Make-up and travel organisers are one shelf for our two-tier case.
+CATS = [("yemek", ["beslenme_termos"], "Beslenme / termal yemek çantası", "canta-yemek.html"),
+        ("ilac", ["ilac"], "İlaç çantası", "canta-ilac.html"),
+        ("makyaj", ["makyaj", "duz"], "Makyaj çantası + seyahat düzenleyici", "canta-makyaj.html"),
+        ("bebek", ["anne_bebek"], "Anne bebek bakım çantası", "canta-bebek.html"),
+        ("kopek", ["pet_tasima"], "Evcil hayvan taşıma çantası", "canta-carrier.html")]
+
+
+def cat_products(types):
+    seen, out = set(), []
+    for p in PRODUCTS:
+        if p["type"] in types and pid(p) not in seen:
             seen.add(pid(p))
-            uniq.append(p)
-    measured = [p for p in uniq if p["mo"] is not None]
-    types = sorted({p["type"] for p in PRODUCTS}, key=lambda t: -sum(mo(p) for p in PRODUCTS if p["type"] == t))
+            out.append(p)
+    return out
+
+
+def method_box():
+    items = [
+        "Kaynak Trendyol. Hiçbir site satış adedi yayımlamıyor; adetler <b>tahmindir</b>.",
+        "Her kategoride en çok satan ilk ~10 ürüne bakıldı (makyaj + düzenleyicide ~19). Her ürün için her ay kaç yazılı yorum geldiği sayıldı; okuma 30 Aralık 2026 – 1 Ocak 2027.",
+        "Aylık adet = o aydaki yazılı yorum × (toplam puan ÷ yazılı yorum) × 10. Pratik kural: her 8–15 satıştan biri yorum bırakır ([Satışanaliz](https://satisanaliz.com/blog/trendyolda-bir-urun-kac-adet-satilmis-satis-adedini-ogrenmenin-yollari), [Kârmatik](https://karmatik.io/blog/trendyol-urun-ne-kadar-satti)). Ölçüm değil; gerçek sayı 2–3 kat farklı olabilir.",
+        "Üstteki tablolarda <b>2026 aylık ortalaması</b> var (12 ay ÷ 12).",
+        "Rakip tabloları kategori başına 17–32 ilanlık daha geniş örneklemden; oradaki adetler aynı kuralla, son çeyrek ya da son 90 günün yorumlarından.",
+        "Bu tüm pazar değil, en çok satanların payı. Hepsiburada, Amazon, markaların kendi siteleri ve Instagram yok. Fiyat, okuma günündeki ilan fiyatıdır.",
+    ]
+    return ('<details class="box warn"><summary><b>Bu rakamlar nasıl çıktı?</b></summary>' + U.ul(items) + "</details>")
+
+
+def market_section():
+    cats = [(k, types, name, link, cat_products(types)) for k, types, name, link in CATS]
+    allp = [p for c in cats for p in c[4]]
+    measured = [p for p in allp if p["mo"] is not None]
     total = sum(mo(p) for p in measured)
-    b = ['<h2 id="piyasa">Piyasa analizi: Türkiye\'de online çanta satışı</h2>',
-         '<div class="box warn"><b>Bu rakamlar nasıl çıktı?</b>' + U.ul([
-             "Kaynak Trendyol. Hiçbir site satış adedi yayımlamıyor. Bu yüzden adetler <b>tahmindir</b>.",
-             f"{len(types)} çanta türünde, her türün en çok satan ilk ~10 ürününe bakıldı: {len(PRODUCTS)} satır, {len(uniq)} farklı ürün (bazı ürünler iki listede; toplamlarda bir kez sayıldı). Her ürün için Ocak 2023'ten Aralık 2026'ya kadar her ay kaç yazılı yorum geldiği sayıldı (okuma 30 Aralık 2026 – 1 Ocak 2027).",
-             "Aylık adet = o aydaki yazılı yorum × (toplam puan ÷ yazılı yorum) × 10. Pratik kural: her 8–15 satıştan biri yorum bırakır ([Satışanaliz](https://satisanaliz.com/blog/trendyolda-bir-urun-kac-adet-satilmis-satis-adedini-ogrenmenin-yollari), [Kârmatik](https://karmatik.io/blog/trendyol-urun-ne-kadar-satti)). Ölçüm değil; gerçek sayı 2–3 kat farklı olabilir.",
-             "Tablolarda <b>2026 aylık ortalaması</b> var (yılın 12 ayı ÷ 12). Okul ve plaj gibi mevsimlik türler böylece tek aya göre şişmez.",
-             f"<b>{len(uniq) - len(measured)} ürünün 2026 ayları ölçülemedi</b> (çoğu kadın çantası: Trendyol otomatik okumayı engelledi). Bunlar adet toplamlarına <b>katılmadı</b>; tabloda \"n / 10 ölçüldü\" yazar ve toplam \"en az\" demektir. Her ürün için ölçülen <b>toplam puan sayısı</b> ayrı sütunda: ömür boyu talebin kaba göstergesi.",
-             "Bu tüm pazar değil, en çok satanların payı. Uzun kuyruk (binlerce küçük ilan) dahil değil. Fiyat, okuma günündeki ilan fiyatıdır.",
-             "Hepsiburada, Amazon, markaların kendi siteleri ve Instagram satışları bu tablolarda yok.",
-         ]) + "</div>"]
-
-    ours = [p for p in measured if p["type"] in OURS]
     above = sum(mo(p) for p in measured if p["price"] >= 1000)
-    b.append('<div class="kpi">'
-             f'<div><b>{num(total)}</b><span>adet / ay: ölçülen {len(measured)} çok satan ürünün 2026 ortalaması (tahmin)</span></div>'
-             f'<div><b>%{above / total * 100:.0f}</b><span>bu adetlerin 1.000 TL ve üstündeki payı</span></div>'
-             f'<div><b>{num(statistics.median(p["price"] for p in uniq))} TL</b><span>{len(uniq)} çok satanın medyan fiyatı</span></div>'
-             f'<div><b>{num(sum(mo(p) for p in ours))}</b><span>adet / ay: bizim 5 kategorimizdeki çok satanlar (tahmin)</span></div></div>')
+    b = ['<h2 id="piyasa">Piyasa analizi: bizim beş kategorimiz</h2>', method_box(),
+         '<div class="kpi">'
+         f'<div><b>{num(total)}</b><span>adet / ay: beş kategorinin çok satanları, 2026 ortalaması (tahmin)</span></div>'
+         f'<div><b>%{above / total * 100:.0f}</b><span>bu adetlerin 1.000 TL ve üstündeki payı</span></div>'
+         f'<div><b>{num(statistics.median(p["price"] for p in allp))} TL</b><span>{len(allp)} çok satanın medyan fiyatı</span></div></div>']
 
-    # 1a: bag types
     rows = []
-    for t in types:
-        ps = [p for p in PRODUCTS if p["type"] == t]
+    for k, types, name, link, ps in cats:
         ms = [p for p in ps if p["mo"] is not None]
-        tot = sum(mo(p) for p in ms)
+        t = sum(mo(p) for p in ms)
         prices = sorted(p["price"] for p in ps)
-        top = max(ms, key=mo) if ms else max(ps, key=lambda p: p["ratings"])
+        top = max(ms, key=mo)
         both = [p for p in ps if year_units(p, 2024) is not None and year_units(p, 2026) is not None]
-        trend = (num(sum(year_units(p, 2024) for p in both) / 12) + " → " + num(sum(year_units(p, 2026) for p in both) / 12)
-                 + (f" ({len(both)} ürün)" if len(both) < len(ps) else "")) if both else "ölçülmedi"
-        if not ms:
-            adet = "ölçülmedi"
-        elif len(ms) < len(ps):
-            adet = f"≥ {num(tot)} <span class=sub>({len(ms)} / {len(ps)} ölçüldü)</span>"
-        else:
-            adet = num(tot)
-        name = LABEL.get(t, t)
-        if t in OURS:
-            name = f'<a href="{OURS[t]}">{E(name)}</a>'
-        topinfo = f'{num(top["mo"])}/ay' if top["mo"] is not None else f'{num(top["ratings"])} puan'
-        rows.append([name, str(len(ps)), f"{num(prices[0])}–{num(prices[-1])}", num(statistics.median(prices)), adet,
-                     num(sum(p["ratings"] for p in ps)), trend,
-                     f'<a href="{E(top["url"])}" target="_blank" rel="noopener">{E(top["brand"])}</a> · {tl(top["price"])} · {topinfo}'])
+        trend = num(sum(year_units(p, 2024) for p in both) / 12) + " → " + num(sum(year_units(p, 2026) for p in both) / 12)
+        rows.append([f'<a href="{link}">{E(name)}</a>', str(len(ps)), f"{num(prices[0])}–{num(prices[-1])}", num(statistics.median(prices)),
+                     num(t), f"%{t / total * 100:.0f}", trend,
+                     f'<a href="{E(top["url"])}" target="_blank" rel="noopener">{E(top["brand"])}</a> · {tl(top["price"])} · {num(top["mo"])}/ay'])
     b.append('<h3 id="turler">Hangi çanta ne kadar satıyor?</h3>')
-    b.append('<p>Tür başına en çok satan ~10 ürünün toplamı. Vurgulu satırlar bizim beş çantamızın kategorisi.</p>')
-    b.append(tbl(["Tür", "Ürün", "Fiyat aralığı (TL)", "Medyan TL", "Adet / ay 2026", "Toplam puan", "Adet / ay 2024 → 2026", "En çok satan: marka · fiyat · adet"],
-                 rows, us=lambda r: "canta-" in r[0], num_cols=(1, 3, 4, 5)))
-    b.append('<p class="note">"2024 → 2026" bugünün çok satanlarının kendi geçmişi, iki yılı da ölçülen ürünlerle; pazarın büyümesi değil (2024\'te olup bugün listede olmayan ürünler sayılmadı). 2023 verilmedi: Trendyol yaklaşık son üç yılın yorumlarını gösteriyor. Adetler tahmin.</p>')
+    b.append(tbl(["Kategori", "Ürün", "Fiyat aralığı (TL)", "Medyan TL", "Adet / ay 2026", "Pay", "Adet / ay 2024 → 2026", "En çok satan: marka · fiyat · adet"],
+                 rows, num_cols=(1, 3, 4, 5)))
+    b.append('<p class="note">"2024 → 2026" bugünün çok satanlarının kendi geçmişi; pazarın büyümesi değil. Adetler tahmin.</p>')
 
-    # 1b: price bands overall (measured products only)
     rows = []
     for i, (_, _, lab) in enumerate(BANDS):
         ps = [p for p in measured if band_of(p["price"]) == i]
         t = sum(mo(p) for p in ps)
         rows.append([lab, str(len(ps)), num(t), f"%{t / total * 100:.1f}", num(statistics.median(mo(p) for p in ps)) if ps else "–"])
-    b.append('<h3 id="bantlar">Hangi fiyatta ne kadar satılıyor?</h3>')
+    b.append('<h3 id="bantlar">Hangi fiyattan ne kadar satılıyor?</h3>')
     b.append(tbl(["Fiyat bandı (TL)", "Ürün", "Adet / ay 2026", "Pay", "Ürün başına medyan adet / ay"], rows, num_cols=(1, 2, 3, 4)))
-    b.append(f'<p class="note">Bütün türler birlikte, 2026\'sı ölçülen {len(measured)} ürün. Adetler tahmin.</p>')
+    b.append('<p class="note">Beş kategori birlikte. Adetler tahmin.</p>')
 
-    # 1c: type × band heat table
-    head = ["Tür"] + [lab for _, _, lab in BANDS] + ["Toplam"]
+    head = ["Kategori"] + [lab for _, _, lab in BANDS] + ["Toplam"]
     rows = []
-    for t in types:
-        if not any(p["mo"] is not None for p in PRODUCTS if p["type"] == t):
-            continue
-        vals = [sum(mo(p) for p in PRODUCTS if p["type"] == t and band_of(p["price"]) == i) for i in range(len(BANDS))]
+    for k, types, name, link, ps in cats:
+        vals = [sum(mo(p) for p in ps if band_of(p["price"]) == i) for i in range(len(BANDS))]
         mx = max(vals) or 1
-        cells = []
-        for v in vals:
-            style = f' style="background:rgba(78,110,88,{v / mx * .45:.2f})"' if v else ""
-            cells.append(f'<td class="h"{style}>{num(v) if v else "–"}</td>')
-        cls = ' class="us"' if t in OURS else ""
-        rows.append(f"<tr{cls}><td>{E(LABEL.get(t, t))}</td>{''.join(cells)}<td class='h'><b>{num(sum(vals))}</b></td></tr>")
-    b.append('<h3 id="harita">Tür × fiyat bandı haritası (adet / ay 2026, tahmin)</h3>')
-    b.append('<p>Her satırda koyu hücre, o türün en çok sattığı fiyat bandı. 2026\'sı hiç ölçülemeyen türler tabloda yok.</p>')
+        cells = "".join((f'<td class="h" style="background:rgba(78,110,88,{v / mx * .45:.2f})">{num(v)}</td>' if v else '<td class="h">–</td>') for v in vals)
+        rows.append(f"<tr><td>{E(name)}</td>{cells}<td class='h'><b>{num(sum(vals))}</b></td></tr>")
+    b.append('<h3 id="harita">Kategori × fiyat bandı haritası (adet / ay 2026, tahmin)</h3>')
+    b.append('<p>Her satırda koyu hücre, o kategorinin en çok sattığı fiyat bandı.</p>')
     b.append('<div class="tbl"><table class="heat"><thead><tr>' + "".join(f'<th{" class=n" if i else ""}>{E(h)}</th>' for i, h in enumerate(head))
              + "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>")
-
-    # 1d: premium shelf (>= 2.000 TL)
-    prem = sorted([p for p in PRODUCTS if p["price"] >= 2000], key=lambda p: (-(p["mo"] or -1), -p["ratings"]))[:20]
-    rows = [[E(LABEL.get(p["type"], p["type"])), E(p["brand"]), f'<a href="{E(p["url"])}" target="_blank" rel="noopener">{E(short(p["name"]))}</a>',
-             num(p["price"]), num(p["mo"]) if p["mo"] is not None else "ölçülmedi", num(p["ratings"])] for p in prem]
-    b.append('<h3 id="premium">2.000 TL üstünde en çok satanlar</h3>')
-    b.append(tbl(["Tür", "Marka", "Ürün", "TL", "Adet / ay 2026", "Toplam puan"], rows, num_cols=(3, 4, 5)))
-    b.append('<p class="note">Premium rafta adetler küçük. Bu, yüksek fiyatta talep olduğunu gösterir ama hacmin ucuz bantta olduğunu değiştirmez.</p>')
-
-    # 1e: listing counts (supply)
-    gen = (DATA.parent / "pazar_genel.md").read_text()
-    sc = U.find(U.tables(gen), "Query", "Results")
-    rows = [[E(r[0]), E(r[1].replace(",", ".").replace("(cap)", "(üst sınır)"))] for r in sc[1]]
-    b.append('<h3 id="arz">Arz: Trendyol\'da kaç ilan var?</h3>')
-    b.append(tbl(["Arama", "Sonuç sayısı"], rows, num_cols=(1,)))
-    b.append('<p class="note">Arama sonucu sayısı, 30 Aralık 2026. Kategori dışı ürünler de karışabilir; 100.000 sitenin gösterdiği üst sınır.</p>')
     return "\n".join(b)
 
 
-# ---------------------------------------------------------------- 2. our five categories, from the forecast notes (no scenarios)
-def our_categories():
-    b = ['<h2 id="kategoriler">Bizim beş kategorimiz: rakipler ve fiyat bantları</h2>',
-         '<p>Aşağıdaki tablolar kategoriye özel, daha geniş örneklemden (her kategoride 30+ ilan). Adetler tahmin. '
-         'Kendi fiyat ve adet senaryolarımız yalnız <a href="hesap.html">Satış hesaplayıcı</a> sayfasında.</p>']
-    for name, anchor, nth, extra in [("Termal yemek çantası", "k-yemek", 0, "Yıl ortalaması = Ekim–Aralık ÷ 1,39."),
-                                     ("Ev ilaç çantası", "k-ilac", 1, "1.500 TL üstü neredeyse tamamen insülin soğutucu.")]:
-        band = U.find(U.yi_t, "Bant (TL)", "İlan (örnek)", nth=nth)
-        comp = U.find(U.yi_t, "Marka", "Favori / sepet", nth=nth)
-        b.append(f'<h3 id="{anchor}">{name}</h3>{U.table(*band)}<p class="note">{extra} Bu tüm pazar değil.</p>')
-        b.append("<h4>Rakipler</h4>" + U.table(*U.pick(comp, [0, 1, 2, 3, 5, 8])))
-    for name, anchor, baby in [("Anne bebek çantası", "k-bebek", True), ("Köpek taşıma çantası", "k-kopek", False)]:
-        bands = U.find(U.bk_t, "Bant (TL)", "Örneklenen ilan", nth=0 if baby else 1)
-        comp = U.find(U.bk_t, "Segment", "Marka – ürün", nth=0 if baby else 1)
-        b.append(f'<h3 id="{anchor}">{name}</h3>' + U.table(*U.pick(bands, [0, 1, 2, 3, 5, 6, 7])))
-        b.append('<p class="note">Bant toplamı = örneklem × 1,2 / 1,5 / 2 (uzun kuyruk, varsayım). Pay yüzdeleri yargı.</p>')
-        b.append("<h4>Rakipler</h4>" + U.table(*U.pick(comp, [2, 3, 4, 7, 10])))
-    b.append('<h3 id="k-makyaj">Seyahat makyaj çantası</h3>' + U.table(*U.find(U.mk_t, "Bant", "Talep işareti")))
-    b.append('<p class="note">İncelenen 34 ilanda ayda ~10.400 adet (tahmin): ~6.900 adet 400 TL altında, ~3.300 adet 400–800 TL.</p>')
-    comp = U.find(U.mk_t, "Satıcı", "Aylık adet")
+# ---------------------------------------------------------------- 2. competitors per category, one clean layout
+def tnum(x):
+    """Turkish number text -> float: '1.000' -> 1000, '159,99' -> 159.99, '~1.820' -> 1820."""
+    m = re.search(r"[\d.,]+", x.replace("**", ""))
+    if not m:
+        return None
+    t = m.group(0).rstrip(".,")
+    t = t.replace(".", "").replace(",", ".") if ("," in t or re.fullmatch(r"\d{1,3}(\.\d{3})+", t)) else t
+    try:
+        return float(t)
+    except ValueError:
+        return None
+
+
+def md_link(cell):
+    m = re.match(r"\[([^\]]+)\]\(([^)]+)\)", cell.strip())
+    return (m[1], m[2]) if m else (cell.strip(), None)
+
+
+def rival_rows(k):
+    """(brand, product, url, price, material, ratings, mid, low, high) per listing."""
+    out = []
+    if k in ("yemek", "ilac"):
+        t = U.find(U.yi_t, "Marka", "Favori / sepet", nth=0 if k == "yemek" else 1)
+        for r in t[1]:
+            if "$" in r[2]:          # a foreign shop priced in dollars, not sold in Türkiye
+                continue
+            name, url = md_link(r[1])
+            m = re.match(r"\s*([\d.,]+)\s*\(([\d.,]+)[–-]([\d.,]+)\)", r[8])
+            out.append((r[0], name, url, tnum(r[2]), r[3], tnum(r[5].split("/")[0]),
+                        *( (tnum(m[1]), tnum(m[2]), tnum(m[3])) if m else (None, None, None))))
+    elif k in ("bebek", "kopek"):
+        t = U.find(U.bk_t, "Segment", "Marka – ürün", nth=0 if k == "bebek" else 1)
+        for r in t[1]:
+            name, url = md_link(r[2])
+            parts = [tnum(x) for x in r[10].split("/")]
+            out.append((r[9] if r[9] not in ("", "—") else "", name, url, tnum(r[3]), r[4], tnum(r[6].split("/")[0]),
+                        *((parts[1], parts[0], parts[2]) if len(parts) == 3 else (None, None, None))))
+    else:
+        t = U.find(U.mk_t, "Satıcı", "Aylık adet")
+        for r in t[1]:
+            url = U.mk_src.get(U.MK_URLS.get(r[0])) if r[0] in U.MK_URLS else None
+            m = re.match(r"\s*~?([\d.,]+)\s*\(([\d.,]+)[–-]([\d.,]+)\)", r[7])
+            out.append((r[1], r[0], url, tnum(r[2]), "", tnum(r[3].split("/")[0]),
+                        *((tnum(m[1]), tnum(m[2]), tnum(m[3])) if m else (None, None, None))))
+        for p in cat_products(["duz"]):          # travel organisers: same formula as the tables above, 2026 average
+            out.append((p["brand"], short(p["name"], 50) + " (düzenleyici)", p["url"], p["price"], "", p["ratings"], p["mo"], None, None))
+    return sorted(out, key=lambda r: (r[3] is None, r[3] or 0))
+
+
+def rivals_table(k):
     rows = []
-    for r in comp[1]:
-        link = f"[{r[0]}]({U.mk_src[U.MK_URLS[r[0]]]})" if r[0] in U.MK_URLS else r[0]
-        rows.append([r[1], link, r[2], r[3], r[7]])
-    b.append("<h4>Rakipler</h4>" + U.table(["Marka / satıcı", "Ürün", "TL", "Puan / yorum", "Aylık adet (tahmin)"], rows))
+    for brand, name, url, price, mat, rat, mid, lo, hi in rival_rows(k):
+        prod = f'<a href="{E(url)}" target="_blank" rel="noopener">{E(name)}</a>' if url else E(name)
+        mat = "" if (mat or "").strip() in ("bilinmiyor", "okunmadı", "—") else E(mat or "")
+        rows.append([E(brand), prod, num(price) if price else "–", BANDS[band_of(price)][2] if price else "–", mat,
+                     num(rat) if rat else "–", num(mid) if mid is not None else "–",
+                     f"{num(lo)}–{num(hi)}" if lo is not None and hi is not None else ""])
+    return tbl(["Marka / satıcı", "Ürün", "Fiyat (TL)", "Fiyat bandı", "Malzeme", "Puan sayısı", "Adet / ay (orta)", "Alt–üst"], rows,
+               num_cols=(2, 5, 6, 7))
+
+
+def our_categories():
+    b = ['<h2 id="kategoriler">Kategori kategori: fiyat bantları ve rakipler</h2>',
+         '<p>Her kategoride daha geniş bir örneklem. Rakipler ucuzdan pahalıya sıralı. Adetler tahmin; boş hücre "okunmadı" demektir. '
+         'Kendi fiyat ve adet senaryolarımız yalnız <a href="hesap.html">Satış hesaplayıcı</a> sayfasında.</p>']
+    titles = {"yemek": "Beslenme / termal yemek çantası", "ilac": "İlaç çantası", "makyaj": "Makyaj çantası + seyahat düzenleyici",
+              "bebek": "Anne bebek bakım çantası", "kopek": "Evcil hayvan taşıma çantası"}
+    for k, _, _, link in CATS:
+        b.append(f'<h3 id="k-{k}">{titles[k]}</h3>')
+        if k in ("yemek", "ilac"):
+            b.append("<h4>Fiyat bantları</h4>" + U.table(*U.find(U.yi_t, "Bant (TL)", "İlan (örnek)", nth=0 if k == "yemek" else 1)))
+        elif k in ("bebek", "kopek"):
+            b.append("<h4>Fiyat bantları</h4>" + U.table(*U.pick(U.find(U.bk_t, "Bant (TL)", "Örneklenen ilan", nth=0 if k == "bebek" else 1), [0, 1, 2, 3, 5, 6, 7])))
+        else:
+            b.append("<h4>Fiyat bantları (makyaj çantası)</h4>" + U.table(*U.find(U.mk_t, "Bant", "Talep işareti")))
+        b.append("<h4>Rakipler</h4>" + rivals_table(k))
     return "\n".join(b)
 
 
@@ -542,8 +570,8 @@ def home():
     body = ['<h1>Spacehugo</h1>',
             '<p class="lead">Spacehugo\'nun beş çantası, piyasası ve üretimi tek raporda. Çanta sayfalarında görseller, ürün kartı, kalıp ve paketleme var.</p>',
             f'<div class="bags">{"".join(cards)}</div>',
-            '<p class="sub"><a href="#piyasa">Piyasa analizi</a> · <a href="#turler">Türler</a> · <a href="#bantlar">Fiyat bantları</a> · '
-            '<a href="#harita">Tür × fiyat</a> · <a href="#premium">Premium raf</a> · <a href="#arz">İlan sayısı</a> · <a href="#kategoriler">Bizim kategorilerimiz</a></p>',
+            '<p class="sub"><a href="#piyasa">Piyasa analizi</a> · <a href="#turler">Ne kadar satıyor</a> · <a href="#bantlar">Fiyat bantları</a> · '
+            '<a href="#harita">Kategori × fiyat</a> · <a href="#kategoriler">Rakipler</a></p>',
             market_section(), our_categories(),
             '<p class="note">Ham veri ve hesap: research_notes/Trendyol çanta satışları (yerel klasör). Eski raporlar: <a href="old.html">Old</a>.</p>']
     page("index.html", "Marka raporu", "\n".join(body))
