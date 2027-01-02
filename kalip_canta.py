@@ -287,7 +287,7 @@ BEBEK = dict(
         ("Yanlar", "Yan cepleri lastikle alt körüğün iki ucuna teyelle.", "luna-lux/c1-left"),
         ("Arka", "Dolguyu koy; file bandı, valiz bandı, sap ve askı kolonlarını dik.", "luna-lux/c1-back"),
         ("Askılar", "İki kat arasına EVA koy, çevreden ve ortadan iki sıra dik. Klips ve ayar tokalarını tak.", "luna-lux/c4-street"),
-        ("Gövde", "Üst körüğe biye ve ana fermuar. Körükleri birleştir; önce arkaya, sonra fermuarla öne dik. Tabana levha ve 4 ayak.", "luna-lux/c2-interior"),
+        ("Gövde", "Üst körüğe biye ve ana fermuar. Körükleri birleştir; önce arkaya, sonra fermuarla öne dik. Tabana levha ve 4 ayak.", "luna-lux/c5-empty"),
         ("Astar", "İç cepleri, emzik ve powerbank cebini astara dik; astarı içine geçir, payları biyele.", "luna-lux/c5-empty"),
         ("Set", "Alt açma pedi, puset askıları, kirli torbası.", "luna-lux/c2-set"),
         ("Kontrol", "Ölç: 40 × 30 × 17 cm. Fermuarlar takılmadan açılıyor, iki Ø6,5 cm biberon ön bölmeye sığıyor. Ütü yok.", "luna-lux/c5-full"),
