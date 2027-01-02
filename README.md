@@ -1,19 +1,13 @@
-# Spacehugo · Tüm raporlar
+# Spacehugo · Marka raporu
 
-Spacehugo için hazırlanan bütün çalışmaların tek sayfalık raporu: marka, ürünler, Ocak 2022 satış analizi, pazar ve rakipler, maliyet ve birim ekonomi, üreticiler, teknik dosya, plan.
+Spacehugo markasının raporu: piyasa analizi, beş çantanın sayfaları, satış hesaplayıcı ve arşiv.
 
-- Yayın: GitHub Pages, `index.html`.
-- Güncelleme: bölüm dosyalarını (`top.html`, `brand.html`, `sales2022.html`, `plan.html`) düzenleyip `python3 build.py` çalıştırın. Pazar-maliyet ve üretici-rakip bölümleri `kaynak/` klasöründeki iki rapordan alınır. Araştırma notları, hesap dosyaları (maliyet modeli, satış tahmini, 2022 analizi) de `kaynak/` altında.
-- Arama motorlarına kapalıdır (`robots.txt`, `noindex`). Link bilen herkes görebilir; linki paylaşmayın.
-
-## Kalıplar (`kalip/`)
-
-Yedi modelin 1:1 kalıpları ve teknik föyleri. Ölçüler ve yapı `kalip/models/<model>.py` içinde; kurallar `kalip/parts.py`.
-Yeniden üretmek için:
-
-```
-cd kalip && python3 techpack.py
-```
-
-Her model klasöründe: `kalip-plotter.pdf` (tam boy), `kalip-a4.pdf` (A4 parçalı), `kalip.dxf` (CAD, ASTM/AAMA katmanları),
-`kalip.svg`, `teknik-foy.pdf` ve `index.html`. Gerekenler: Python 3, PyMuPDF, ezdxf, Google Chrome (föy PDF'i için).
+- Yayın: GitHub Pages. Arama motorlarına kapalıdır (`robots.txt`, `noindex`); linki bilen görür.
+- Yeniden üretmek için: `python3 marka_build.py`.
+  - `index.html`: ana sayfa, piyasa analizi (Trendyol verisi `../research_notes/Trendyol çanta satışları/data`).
+  - `canta-yemek.html`, `canta-ilac.html`, `canta-makyaj.html`, `canta-bebek.html`, `canta-carrier.html`: çanta sayfaları (görseller, ürün kartı, yapı, kalıp, paketleme). Üreticiye gösterilir: fiyat, maliyet ve firma adı yazılmaz; betik bunu kontrol eder ve yasak kelimede durur.
+  - Kalıplar `kalip_canta.py` ve `kalip_tasima.py`'den gelir (`kalip-*.html` olarak da yazdırılabilir).
+  - `old.html`: arşiv dizini.
+- `hesap.html`: beş çantalı satış hesaplayıcı, elle yazılır. İç kullanım içindir.
+- `old/`: önceki sekmeler, olduğu gibi. Onları üreten eski betikler (`build.py`, `konum_build.py`, `tedarikciler.py`, `urun_build.py`) arşiv olarak kilitli; çalıştırılmaz.
+- `kalip/`: yedi eski modelin 1:1 kalıpları ve teknik föyleri (`cd kalip && python3 techpack.py`).

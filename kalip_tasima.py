@@ -14,9 +14,10 @@ MAT = {  # name, fill, stroke
     "kopuk": ("Taban köpüğü (1 cm sünger)", "#F4EFE6", "#8B7D66"),
 }
 
-NAV = ('<nav class="toc" aria-label="Bölümler"><a href="./">Spacehugo Pets</a><a href="konum.html">Konumlandırma ve taşıma çantası</a>'
-       '<a href="koleksiyon.html">5 çanta</a><a href="urun-yemek.html">Yemek</a><a href="urun-ilac.html">İlaç</a><a href="urun-bebek.html">Bebek</a><a href="satis-tahmini.html">Satış tahmini</a><a href="yeni-canta.html">5. çanta adayları</a><a href="carrier-sade.html">Carrier sade</a><a href="kalip-tasima.html" aria-current="page">Basit kalıp</a><a href="tedarikciler.html">Tedarikçiler</a><a href="paketleme.html">Paketleme</a><a href="pazar.html">Pazar araştırması</a><a href="hesap.html">Satış hesaplayıcı</a>'
-       '<a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a><a href="old.html">Old</a></nav>')
+NAV = ('<nav class="toc" aria-label="Bölümler"><a href="./">Spacehugo</a><a href="canta-yemek.html">Yemek</a><a href="canta-ilac.html">İlaç</a>'
+       '<a href="canta-makyaj.html">Makyaj</a><a href="canta-bebek.html">Bebek</a><a href="canta-carrier.html">Köpek taşıma</a>'
+       '<a href="hesap.html">Satış hesaplayıcı</a><a href="old.html">Old</a>'
+       '<a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a></nav>')
 
 
 def dim_h(x1, x2, y, label):

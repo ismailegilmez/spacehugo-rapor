@@ -1,4 +1,6 @@
 """Builds tedarikciler.html: short action tables on top, full research lists (research/suppliers/*.md) in folded sections."""
+import sys as _sys
+_sys.exit("Arşiv: bu betiğin sayfası old/ altında donduruldu. Yeni rapor: python3 marka_build.py")
 import html, re
 from pathlib import Path
 

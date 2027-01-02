@@ -1,5 +1,7 @@
 """Builds konum.html: Spacehugo pets-only positioning + the corrected carrier design.
 Images: originals in ~/Downloads/spacehugo-tum-gorseller-jpg, corrected PNGs in ~/dev/spacehugo/photos/carrier-v3."""
+import sys as _sys
+_sys.exit("Arşiv: bu betiğin sayfası old/ altında donduruldu. Yeni rapor: python3 marka_build.py")
 from pathlib import Path
 from PIL import Image
 import glob, os

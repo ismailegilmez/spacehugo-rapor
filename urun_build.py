@@ -487,6 +487,7 @@ def baby():
 
 
 if __name__ == "__main__":
+    raise SystemExit("Arşiv: sayfaları old/ altında donduruldu. Yeni rapor: python3 marka_build.py")
     sales_page()
     new_bag_page()
     carrier_page()

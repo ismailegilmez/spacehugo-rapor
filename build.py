@@ -1,5 +1,7 @@
 """Builds old.html (the baby-bag era report, kept under the Old tab) from hand-written sections
 plus the two earlier research reports. Run: python3 build.py"""
+import sys as _sys
+_sys.exit("Arşiv: bu betiğin sayfası old/ altında donduruldu. Yeni rapor: python3 marka_build.py")
 import re, html, pathlib
 R = pathlib.Path(__file__).resolve().parent
 RES = R / "kaynak"

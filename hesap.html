@@ -4,100 +4,120 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Spacehugo Pets · Satış hesaplayıcı</title>
+<title>Spacehugo · Satış hesaplayıcı</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 <style>
-.wrap{max-width:1100px}
+.wrap{max-width:1120px}
+.toc a[aria-current]{color:var(--ink);font-weight:500}.toc .site{margin-left:auto;color:var(--ink)}
 input[type=number]{width:110px;font:inherit;font-size:15px;padding:5px 8px;border:1px solid var(--sand);background:#fffdf9;text-align:right;font-variant-numeric:tabular-nums}
 input[type=number]:focus{outline:2px solid var(--sage);outline-offset:0}
-select{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--sand);background:#fffdf9}
-td.in{white-space:nowrap}
-td.in span{font-size:13px;color:var(--muted);margin-left:6px}
-td.why{font-size:13px;color:var(--muted);max-width:420px}
+input.empty{border-color:#B4533C;background:#FBEDE8}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.in{white-space:nowrap}td.in span{font-size:13px;color:var(--muted);margin-left:6px}
+td.why{font-size:13px;color:var(--muted);max-width:430px}
 tr.grp td{background:var(--oat);color:var(--ink)}
 tr.res td{font-weight:600;background:var(--linen);font-size:15px}
 tr.big td{font-size:17px}
-.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}
-button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--sage);background:var(--paper);color:var(--sage);cursor:pointer}
-button:hover{background:var(--sage);color:#fff}
-.toc a[aria-current]{color:var(--ink);font-weight:500}.toc .site{margin-left:auto;color:var(--ink)}
+.neg{color:#9A3B2E}.pos{color:#2F5D45}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.tabs button,.top button{font:inherit;font-size:14px;padding:7px 14px;border:1px solid var(--sage);background:var(--paper);color:var(--sage);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--sage);color:#fff}
+.top button:hover{background:var(--sage);color:#fff}
+.warnline{color:#9A3B2E;font-size:14px;margin:6px 0 0}
 </style>
 </head>
 <body>
-<nav class="toc" aria-label="Bölümler"><a href="./">Spacehugo Pets</a><a href="konum.html">Konumlandırma ve taşıma çantası</a><a href="koleksiyon.html">5 çanta</a><a href="urun-yemek.html">Yemek</a><a href="urun-ilac.html">İlaç</a><a href="urun-bebek.html">Bebek</a><a href="satis-tahmini.html">Satış tahmini</a><a href="yeni-canta.html">5. çanta adayları</a><a href="carrier-sade.html">Carrier sade</a><a href="kalip-tasima.html">Basit kalıp</a><a href="tedarikciler.html">Tedarikçiler</a><a href="paketleme.html">Paketleme</a><a href="pazar.html">Pazar araştırması</a><a href="hesap.html" aria-current="page">Satış hesaplayıcı</a><a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a><a href="old.html">Old</a></nav>
+<nav class="toc" aria-label="Bölümler"><a href="./">Spacehugo</a><a href="canta-yemek.html">Yemek</a><a href="canta-ilac.html">İlaç</a><a href="canta-makyaj.html">Makyaj</a><a href="canta-bebek.html">Bebek</a><a href="canta-carrier.html">Köpek taşıma</a><a href="hesap.html" aria-current="page">Satış hesaplayıcı</a><a href="old.html">Old</a><a class="site" href="https://ismailegilmez.github.io/spacehugo/" target="_blank" rel="noopener">Website ↗</a></nav>
 <div class="wrap">
-<h1>Satış hesaplayıcı: The Hugo Carrier</h1>
-<p class="lead">Beyaz kutulardaki rakamları değiştir; kâr hemen hesaplanır. Tutarlar KDV dahil. Üretim ve ambalaj rakamları tahmin.</p>
-<div class="top">
-<button id="reset" type="button">Varsayılanlara dön</button>
-</div>
+<h1>Satış hesaplayıcı: beş çanta</h1>
+<p class="lead">Bir çanta seç, beyaz kutulardaki rakamları değiştir. Altta beş çantanın toplamı ve şirketin aylık net kârı hesaplanır. Tutarlar KDV dahil.</p>
+<div class="box warn"><b>Bu sayfa iç kullanım içindir.</b> Fiyat, maliyet ve kâr var; üreticiyle çalışırken açmayın.
+Kırmızı kutular henüz bilinmeyen rakamlar: üreticiden ve kargo tablosundan gelince doldurun. Adetler ve fiyatlar tahmin.</div>
+<div class="tabs" id="tabs"></div>
+<p class="warnline" id="warn"></p>
 <div class="tbl"><table id="t"></table></div>
-<p class="note">Kaynaklar: Trendyol komisyonu (<a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt</a>), kargo (<a href="https://ezv.com.tr/kargo-ucretleri/trendyol">EZV</a>). Değişikliklerin bu tarayıcıda saklanır.</p>
+<h2>Beş çanta birlikte</h2>
+<div class="tbl"><table id="sum"></table></div>
+<h3>Şirketin sabit giderleri (aylık, beş çanta için bir kez)</h3>
+<div class="tbl"><table id="fix"></table></div>
+<div class="top"><button id="reset" type="button">Varsayılanlara dön</button></div>
+<p class="note">Varsayılan fiyat ve adetler eski satış tahmininin orta senaryosundan (Old → Satış tahmini); köpek çantası fiyatı 1 Ocak 2027 kararı (5.990 TL, sade). Köpek çantasının üretim maliyeti ~2.900 TL tahmindir (300+ adet).
+Kaynaklar: Trendyol komisyonu (<a href="https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari">Paraşüt</a>), kargo (<a href="https://ezv.com.tr/kargo-ucretleri/trendyol">EZV</a>). Değişikliklerin bu tarayıcıda saklanır.</p>
 </div>
 <script>
-const DEF={qty:50,price:5990,cost:2900,pack:150,gift:0,ship:303,comm:22.5,fee:13.19,ret:8,adday:1000,adcons:30000,acc:10000,other:5000,inv:100};
-const KEY="spacehugo-hesap-pets-v3";
-let S;try{S=Object.assign({},DEF,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){S={...DEF}}
+const BAGS=[
+ {k:"yemek",name:"Orbit Lux · yemek",qty:35,price:1490,cost:0,pack:0,ship:0,adday:0},
+ {k:"ilac",name:"Ev ilaç",qty:15,price:1490,cost:0,pack:0,ship:0,adday:0},
+ {k:"makyaj",name:"Makyaj",qty:53,price:499,cost:0,pack:0,ship:0,adday:0},
+ {k:"bebek",name:"Luna Lux · bebek",qty:26,price:4500,cost:0,pack:0,ship:0,adday:0},
+ {k:"carrier",name:"Hugo Carrier",qty:12,price:5990,cost:2900,pack:150,ship:303,adday:1000},
+];
+const PER={comm:22.5,fee:13.19,ret:8,inv:100};
+const FIX={adcons:30000,acc:10000,other:5000};
+function defaults(){const b={};for(const x of BAGS)b[x.k]=Object.assign({},PER,{qty:x.qty,price:x.price,cost:x.cost,pack:x.pack,ship:x.ship,adday:x.adday});return {bags:b,fix:{...FIX},cur:"yemek"}}
+const KEY="spacehugo-hesap-5canta-v1";
+let S;try{S=JSON.parse(localStorage.getItem(KEY))||defaults()}catch(e){S=defaults()}
+if(!S.bags||!S.fix)S=defaults();
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const tl=v=>(v<0?"−":"")+Math.abs(Math.round(v)).toLocaleString("tr-TR")+" TL";
 const n=v=>Math.round(v).toLocaleString("tr-TR");
 
-function calc(){
- const q=+S.qty||0, ret=Math.min((+S.ret||0)/100,1), f=Math.min((+S.inv||0)/100,1);
- const r={};
- r.returned=q*ret; r.sold=q-r.returned;           // gönderilen sipariş, iade gelen, elde kalan satış
- r.rev=r.sold*S.price;
- r.cost=r.sold*S.cost;
- r.pack=r.sold*S.pack;
- r.gift=r.sold*S.gift;
- r.comm=r.rev*S.comm/100;                          // iade edilen satışın komisyonu geri verilir
- r.fee=r.sold*S.fee;
- r.ship=r.sold*S.ship;
- // iade: çanta, ambalaj, hediyeler, gidiş ve dönüş kargosu, hizmet bedeli zarar
- r.retloss=r.returned*(+S.cost + +S.pack + +S.gift + 2*S.ship + +S.fee);
- r.ads=S.adday*30; r.adcons=+S.adcons; r.acc=+S.acc; r.other=+S.other;
- r.exp=r.cost+r.pack+r.gift+r.comm+r.fee+r.ship+r.retloss+r.ads+r.adcons+r.acc+r.other;
- const prod=q*S.cost;                              // üreticiye ödenen (satılan + iade gelen)
- r.unbilled=prod*(1-f);
- const billed=r.exp-r.unbilled;                    // faturalı giderler (içinde %20 KDV var)
- r.vat=Math.max(0,r.rev/6-billed/6);
- r.tax=Math.max(0,(r.rev/1.2-billed/1.2)*0.25);    // faturasız üretim gider yazılamaz
- r.np=r.rev-r.exp-r.vat-r.tax;
+function bag(k){
+ const B=S.bags[k],q=+B.qty||0,ret=Math.min((+B.ret||0)/100,1),f=Math.min((+B.inv||0)/100,1),r={};
+ r.returned=q*ret;r.sold=q-r.returned;
+ r.rev=r.sold*B.price;r.cost=r.sold*B.cost;r.pack=r.sold*B.pack;
+ r.comm=r.rev*B.comm/100;r.fee=r.sold*B.fee;r.ship=r.sold*B.ship;
+ r.retloss=r.returned*(+B.cost + +B.pack + 2*B.ship + +B.fee);
+ r.ads=B.adday*30;
+ r.exp=r.cost+r.pack+r.comm+r.fee+r.ship+r.retloss+r.ads;
+ r.unbilled=q*B.cost*(1-f);
+ r.contrib=r.rev-r.exp;
  return r}
+function company(){
+ const all=BAGS.map(x=>bag(x.k)),F=S.fix;
+ const c={rev:0,exp:0,unbilled:0,sold:0};
+ for(const r of all){c.rev+=r.rev;c.exp+=r.exp;c.unbilled+=r.unbilled;c.sold+=r.sold}
+ c.fix=(+F.adcons)+(+F.acc)+(+F.other);c.exp+=c.fix;
+ const billed=c.exp-c.unbilled;
+ c.vat=Math.max(0,c.rev/6-billed/6);
+ c.tax=Math.max(0,(c.rev/1.2-billed/1.2)*0.25);
+ c.np=c.rev-c.exp-c.vat-c.tax;
+ return {all,c}}
 
 const ROWS=[
  ["grp","Gelir"],
- ["Aylık satış adedi",["qty","adet / ay",1],'Bir ayda gönderilen taşıma çantası siparişi (tahmin). İadeler düşünce elde <b data-o="sold"></b> satış kalır.',"sold","adet"],
- ["Ortalama satış fiyatı",["price","TL",100],"Trendyol'da müşterinin ödediği fiyat; karar 5.990 TL (sade sürüm). Ciro = elde kalan satış × fiyat. Kampanyada da en az bu fiyat.","rev"],
- ["grp","Giderler"],
- ["Üretim (malzeme + işçilik)",["cost","TL / çanta",10],"Üreticiye bir çanta için ödenen toplam (dış deri, astar, file, sert levha, fermuarlar, metal aksesuar, taban süngeri, fire, dikim). 4.500 TL tahmindir: malzeme ~2.000–2.300, dikim ~1.500–2.500 TL. Burada yalnız satılan çantalar; iade gelenler aşağıda zarar olarak.","cost","-"],
- ["Ambalaj",["pack","TL / çanta",5],"Kutu yok: logolu toz torbası, balonlu naylon, kalın kargo poşeti, şişme form tutucu. 150 TL tahmindir (Paketleme sayfası).","pack","-"],
- ["Hediyeler",["gift","TL / çanta",10],"Hediye yok, yatak yok (1 Ocak 2027). Bu yüzden 0 TL.","gift","-"],
- ["Trendyol komisyonu",["comm","% satış fiyatının",0.1],"Trendyol'un her satıştan aldığı yüzde payı. Kaynaklar çanta için %21,36 ile %22,5 arası veriyor; en yükseği yazıldı. İade edilen satışın komisyonu geri verilir.","comm","-"],
- ["Trendyol hizmet bedeli",["fee","TL / sipariş",0.01],"Komisyondan ayrı, her siparişte alınan sabit ücret (10,99 TL + KDV). İkisi ayrı ayrı kesilir.","fee","-"],
- ["Kargo",["ship","TL / paket",1],"Trendyol Express, kutusuz poşetli paket ~55 × 33 × 33 cm ≈ 20 desi: 252,77 TL + KDV ≈ 303 TL. Gönderdiğin her paket için ödenir.","ship","-"],
- ["İade zararı",["ret","% sipariş",1],'Siparişlerin bu kadarı geri gelir (<b data-o="ret"></b> paket). Her biri zarar sayıldı: çantanın üretimi, ambalajı, gidiş ve dönüş kargosu, hizmet bedeli. Komisyonu geri verilir.',"retloss","-"],
- ["Reklam bütçesi",["adday","TL / gün",100],"Trendyol, Instagram ve Meta reklamlarına günlük harcama; aylık tutar = günlük × 30.","ads","-"],
- ["Reklam danışmanlığı",["adcons","TL / ay",500],"Reklamları yöneten firmanın sabit aylık ücreti.","adcons","-"],
- ["Mali müşavir",["acc","TL / ay",500],"Muhasebe, e-fatura ve beyannameler için aylık ücret.","acc","-"],
- ["Diğer sabit giderler",["other","TL / ay",500],"Yazılım, telefon, numune, fotoğraf gibi aylık diğer harcamalar.","other","-"],
- ["Giderler toplamı",null,"","exp","-","res"],
- ["grp","Vergiler"],
- ["Üreticinin fatura oranı",["inv","% üretimin",10],'Üreticinin ödediğin paranın yüzde kaçına fatura kestiği. %100 = hepsine, %0 = hiç. Faturasız kısım ayda <b data-o="unb"></b>: KDV\'si düşülemez ve kârdan gider yazılamaz, bu yüzden aşağıdaki iki vergi artar.',null,"none"],
- ["KDV (devlete ödenen)",null,"Müşterinin ödediği fiyatın %20'si devletindir. Faturalı giderlerin (üretim, komisyon, kargo, reklam…) içindeki KDV bundan düşülür; kalanı her ay devlete ödersin.","vat","-"],
- ["Kurumlar vergisi",null,"Şirketin kârının %25'i devlete ödenir. Trendyol her satışta fiyatın yaklaşık %1'ini (stopaj) bunun peşinatı olarak keser; ayrıca ödenmez, bu tutarın içindedir.","tax","-"],
- ["Net kâr",null,"Bütün giderler ve vergiler düştükten sonra şirkette kalan para. İlk yıl kâr şirketten çekilmeyeceği için ayrıca vergi çıkmaz.","np","+","res big"],
+ ["Aylık sipariş",["qty","adet / ay",1],'Bir ayda gönderilen sipariş (tahmin). İadeler düşünce elde <b data-o="sold"></b> satış kalır.',"sold","adet"],
+ ["Satış fiyatı",["price","TL",10],"Müşterinin ödediği fiyat. Ciro = elde kalan satış × fiyat.","rev"],
+ ["grp","Giderler (bu çanta)"],
+ ["Üretim (malzeme + işçilik)",["cost","TL / çanta",10],"Üreticiye bir çanta için ödenen toplam. Üreticiden gelecek.","cost","-"],
+ ["Ambalaj",["pack","TL / çanta",5],"Toz torbası, balonlu naylon, dış poşet, şişme form tutucu.","pack","-"],
+ ["Trendyol komisyonu",["comm","% fiyatın",0.1],"Çanta kategorisi için kaynaklar %21,36–22,5 veriyor; en yükseği yazıldı. İade edilen satışın komisyonu geri verilir.","comm","-"],
+ ["Trendyol hizmet bedeli",["fee","TL / sipariş",0.01],"Her siparişte sabit ücret (10,99 TL + KDV).","fee","-"],
+ ["Kargo",["ship","TL / paket",1],"Paketin desisine göre Trendyol Express ücreti. Köpek çantası ~20 desi ≈ 303 TL. Diğerleri: kargo tablosundan girin.","ship","-"],
+ ["İade",["ret","% sipariş",1],'Siparişlerin bu kadarı geri gelir (<b data-o="ret"></b> paket; varsayım). Her biri zarar: üretim, ambalaj, gidiş-dönüş kargo, hizmet bedeli.',"retloss","-"],
+ ["Reklam",["adday","TL / gün",50],"Bu çanta için günlük reklam; aylık = günlük × 30.","ads","-"],
+ ["Üreticinin fatura oranı",["inv","% üretimin",10],"Üreticinin ödemenin yüzde kaçına fatura kestiği. Faturasız kısım KDV'den ve kârdan düşülemez.",null,"none"],
+ ["Bu çantanın katkısı",null,"Ciro eksi bu çantanın giderleri. Sabit giderler ve vergiler aşağıda, beş çanta birlikte.","contrib","+","res big"],
 ];
+function tabs(){
+ document.getElementById("tabs").innerHTML=BAGS.map(x=>`<button type="button" data-tab="${x.k}" aria-pressed="${x.k===S.cur}">${x.name}</button>`).join("");
+}
 function build(){
+ const B=S.bags[S.cur];
  let h=`<thead><tr><th>Kalem</th><th>Senin girdiğin</th><th>Ne demek</th><th class="n">Aylık</th><th class="n">Yıllık</th><th class="n">Çanta başına</th></tr></thead><tbody>`;
  for(const [name,inpt,why,key,sign,cls] of ROWS){
   if(name==="grp"){h+=`<tr class="grp"><td colspan="6"><b>${inpt}</b></td></tr>`;continue}
-  h+=`<tr class="${cls||""}"><td>${name}</td><td class="in">${inpt?`<input type="number" data-k="${inpt[0]}" value="${S[inpt[0]]}" step="${inpt[2]}" min="0"><span>${inpt[1]}</span>`:(key==="tax"?"%25":"")}</td><td class="why">${why}</td><td class="n" data-m="${key}"></td><td class="n" data-y="${key}"></td><td class="n" data-p="${key}"></td></tr>`}
+  const empty=inpt&&["cost","pack","ship"].includes(inpt[0])&&!(+B[inpt[0]]);
+  h+=`<tr class="${cls||""}"><td>${name}</td><td class="in">${inpt?`<input type="number" class="${empty?"empty":""}" data-k="${inpt[0]}" value="${B[inpt[0]]}" step="${inpt[2]}" min="0"><span>${inpt[1]}</span>`:""}</td><td class="why">${why}</td><td class="n" data-m="${key}"></td><td class="n" data-y="${key}"></td><td class="n" data-p="${key}"></td></tr>`}
  document.getElementById("t").innerHTML=h+"</tbody>";
+ let f=`<tbody>`;
+ for(const [k,name,why] of [["adcons","Reklam danışmanlığı","Reklamları yöneten firmanın aylık ücreti."],["acc","Mali müşavir","Muhasebe, e-fatura, beyanname."],["other","Diğer sabit giderler","Yazılım, telefon, numune, fotoğraf."]])
+  f+=`<tr><td>${name}</td><td class="in"><input type="number" data-f="${k}" value="${S.fix[k]}" step="500" min="0"><span>TL / ay</span></td><td class="why">${why}</td></tr>`;
+ document.getElementById("fix").innerHTML=f+"</tbody>";
 }
 function update(){
- const r=calc();
+ const B=S.bags[S.cur],r=bag(S.cur);
  for(const [name,inpt,why,key,sign,cls] of ROWS){
   if(name==="grp"||sign==="none")continue;
   const v=sign==="-"?-r[key]:r[key],m=document.querySelector(`[data-m="${key}"]`),y=document.querySelector(`[data-y="${key}"]`),p=document.querySelector(`[data-p="${key}"]`);
@@ -106,11 +126,26 @@ function update(){
   if(cls){m.className=y.className=p.className="n "+(v<0?"neg":"pos")}}
  document.querySelector('[data-o="sold"]').textContent=n(r.sold);
  document.querySelector('[data-o="ret"]').textContent=n(r.returned);
- document.querySelector('[data-o="unb"]').textContent=tl(r.unbilled);
+ const miss=["cost","pack","ship"].filter(k=>!(+B[k])).map(k=>({cost:"üretim maliyeti",pack:"ambalaj",ship:"kargo"})[k]);
+ document.getElementById("warn").textContent=miss.length?`Bu çantada girilmedi: ${miss.join(", ")}. Katkı bu yüzden olduğundan yüksek görünür.`:"";
+ const {all,c}=company();
+ let s=`<thead><tr><th>Çanta</th><th class="n">Satış / ay</th><th class="n">Ciro / ay</th><th class="n">Giderler / ay</th><th class="n">Katkı / ay</th><th class="n">Katkı / yıl</th><th>Eksik rakam</th></tr></thead><tbody>`;
+ BAGS.forEach((x,i)=>{const r=all[i],Bx=S.bags[x.k],mm=["cost","pack","ship"].filter(k=>!(+Bx[k])).length;
+  s+=`<tr><td>${x.name}</td><td class="n">${n(r.sold)}</td><td class="n">${tl(r.rev)}</td><td class="n">${tl(-r.exp)}</td><td class="n ${r.contrib<0?"neg":"pos"}">${tl(r.contrib)}</td><td class="n">${tl(r.contrib*12)}</td><td>${mm?`<span class="neg">${mm} kutu boş</span>`:"tamam"}</td></tr>`});
+ s+=`<tr class="grp"><td>Sabit giderler</td><td></td><td></td><td class="n">${tl(-c.fix)}</td><td class="n">${tl(-c.fix)}</td><td class="n">${tl(-c.fix*12)}</td><td></td></tr>`;
+ s+=`<tr><td>KDV (devlete)</td><td></td><td></td><td></td><td class="n">${tl(-c.vat)}</td><td class="n">${tl(-c.vat*12)}</td><td class="why">Fiyatın %20'si; faturalı giderlerin KDV'si düşülür.</td></tr>`;
+ s+=`<tr><td>Kurumlar vergisi</td><td></td><td></td><td></td><td class="n">${tl(-c.tax)}</td><td class="n">${tl(-c.tax*12)}</td><td class="why">Kârın %25'i; faturasız üretim gider yazılamaz.</td></tr>`;
+ s+=`<tr class="res big"><td>Şirketin net kârı</td><td class="n">${n(c.sold)}</td><td class="n">${tl(c.rev)}</td><td></td><td class="n ${c.np<0?"neg":"pos"}">${tl(c.np)}</td><td class="n ${c.np<0?"neg":"pos"}">${tl(c.np*12)}</td><td>${BAGS.some(x=>["cost","pack","ship"].some(k=>!(+S.bags[x.k][k])))?'<span class="neg">Gerçek değil: boş kutular dolunca düşer</span>':""}</td></tr>`;
+ document.getElementById("sum").innerHTML=s+"</tbody>";
 }
-document.getElementById("reset").onclick=()=>{S={...DEF};save();build();update()};
-document.addEventListener("input",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;S[k]=e.target.value===""?0:parseFloat(e.target.value);save();update()});
-build();update();
+document.getElementById("tabs").onclick=e=>{const k=e.target.dataset&&e.target.dataset.tab;if(!k)return;S.cur=k;save();tabs();build();update()};
+document.getElementById("reset").onclick=()=>{S=defaults();save();tabs();build();update()};
+document.addEventListener("input",e=>{
+ const d=e.target.dataset||{};const v=e.target.value===""?0:parseFloat(e.target.value);
+ if(d.k){S.bags[S.cur][d.k]=v;e.target.classList.toggle("empty",["cost","pack","ship"].includes(d.k)&&!v)}
+ else if(d.f){S.fix[d.f]=v}else return;
+ save();update()});
+tabs();build();update();
 </script>
 </body>
 </html>

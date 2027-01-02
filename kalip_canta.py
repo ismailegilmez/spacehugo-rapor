@@ -117,26 +117,27 @@ BODY_RULE = ("Kutu biçimi, üst köşeler yuvarlak: <b>29 × 21 × 14 cm</b> (e
              "çıkarılabilir omuz askısı. Kenarlarda <u>ton sür ton biye</u>. Donanım fırçalanmış açık altın. " + NO_LEATHER_ZIP + " <b>Gerçek deri yok.</b>")
 
 # ---------------------------------------------------------------- lunch bag front pocket (zipped, gusseted)
-# Finished 21 wide × 11,5 high on the front face, 2 cm deep: front 10,5 + zip 1. C2 + C3 close the gusset ring.
+# Finished 24 wide × 14 high on the front face, 5 cm deep gusset: front 13 + zip strip 1. C2 + C3 close the gusset ring.
 YEMEK_FRONT = dict(BODY[0], note="Körüklü cep buraya.",
-                   extra=txt(15.5, 6.6, "cep dikiş yeri (C2 + C3)") + '<rect x="5" y="8" width="21" height="11.5" class="pl"/>'
-                         + K.zip_line("M5,9 L26,9") + txt(15.5, 14.5, "körüklü cep (C1)"))
+                   extra=txt(15.5, 4.6, "cep dikiş yeri (C2 + C3)") + '<rect x="3.5" y="5.5" width="24" height="14" class="pl"/>'
+                         + K.zip_line("M3.5,6.5 L27.5,6.5") + txt(15.5, 13, "körüklü cep (C1)"))
 YEMEK_POCKET = [
-    P("C1", "Cep önü", 23, 12.5, [("deri", 1), ("astar", 1)], "Bitmiş 21 × 10,5 cm. Üst kenara fermuar, yan ve alt kenara biye. Sağ alta etiket.", rb=2.5,
-      extra=txt(11.5, 3, ZIP) + '<rect x="16" y="8.3" width="4.5" height="2.2" class="pl"/>' + txt(18.2, 7.6, "etiket")),
-    P("C2", "Cep körüğü (yanlar + alt)", 45, 4, [("deri", 1), ("astar", 1)], "Tek parça, bitmiş eni 2 cm. Boşken yassı durur, dolunca öne açılır. Fazla boy dikerken kesilir.",
-      extra=fold(12.5, 0, 12.5, 4) + fold(32.5, 0, 32.5, 4) + txt(6.5, 2.7, "sol yan") + txt(22.5, 2.7, "alt") + txt(38.5, 2.7, "sağ yan")),
-    P("C3", "Fermuar üst şeridi", 23, 4, [("deri", 1), ("astar", 1)], "Bitmiş 21 × 2 cm (körükle aynı derinlik). Fermuarın üst kenarını ön yüze bağlar.",
-      extra=txt(11.5, 2.7, "fermuar kenarı ↓")),
+    P("C1", "Cep önü", 26, 15, [("deri", 1), ("astar", 1)], "Bitmiş 24 × 13 cm. Üst kenara fermuar, yan ve alt kenara biye. Sağ alta etiket.", rb=2.5,
+      extra=txt(13, 3, ZIP) + '<rect x="19" y="10.5" width="4.5" height="2.2" class="pl"/>' + txt(21.2, 9.8, "etiket")),
+    P("C2", "Cep körüğü (yanlar + alt)", 53, 7, [("deri", 1), ("astar", 1)], "Tek parça, bitmiş eni 5 cm. Boşken cep yaklaşık 3 cm öne çıkar, dolunca 5 cm. Fazla boy dikerken kesilir.",
+      extra=fold(14, 0, 14, 7) + fold(38, 0, 38, 7) + txt(7.5, 4.2, "sol yan") + txt(26, 4.2, "alt") + txt(45.5, 4.2, "sağ yan")),
+    P("C3", "Fermuar üst şeridi", 26, 7, [("deri", 1), ("astar", 1)], "Bitmiş 24 × 5 cm (körükle aynı derinlik). Fermuarın üst kenarını ön yüze bağlar.",
+      extra=txt(13, 4.2, "fermuar kenarı ↓")),
 ]
 YEMEK_STRIPS = BODY_STRIPS[:4] + [
-    ("Cep biyesi (hazır, ton sür ton)", None, 2, 66, 1, "Cep önünün yan ve alt kenarı, üst şeridin üst kenarı"),
+    ("Cep biyesi (hazır, ton sür ton)", None, 2, 78, 1, "Cep önünün yan ve alt kenarı, üst şeridin üst kenarı"),
     ("İç dikiş biyesi (hazır)", None, 2, 290, 1, "İç dikiş payları (cep dahil)"),
 ]
 YEMEK_HW = [
     BODY_HW[0],
-    ("Cep fermuarı no.5 metal spiral, fırçalanmış açık altın, şerit çantanın renginde", "23 cm (dikişler arası 21 cm), 1 sürgü × 1"),
-    (BODY_HW[1][0], "3"),
+    ("Cep fermuarı no.5 metal spiral, fırçalanmış açık altın, şerit çantanın renginde", "26 cm (dikişler arası 24 cm), 1 sürgü × 1"),
+    ("Kapak içi cep fermuarı no.3 metal spiral, açık altın, krem şerit", "20 cm (dikişler arası 18 cm), 1 sürgü × 1"),
+    (BODY_HW[1][0], "4"),
 ] + [h for h in BODY_HW[2:] if not h[0].startswith("Mıknatıslı")]
 
 # ---------------------------------------------------------------- the bags
@@ -144,19 +145,19 @@ YEMEK = dict(
     key="yemek", title="Termal yemek çantası", folder="Spacehugo-Termal-Yemek-Cantasi", size="29 × 21 × 14",
     size_label="en × boy × derinlik (cm)", weight="≤ 420 g",
     rule=BODY_RULE.format(cep="Önde <b>fermuarlı, körüklü (büyüyebilen) cep</b>: üst kenarında yatay açık altın metal spiral fermuar, "
-                            "iki yanda ve altta yaklaşık 2 cm körük, kenarlarda ton sür ton biye; <b>kapak yok</b>") + " Renk <b>krem ya da siyah</b>, içi <b>gümüş termal astar</b>.",
+                            "yaklaşık 24 × 14 cm, iki yanda ve altta 5 cm körük (boşken ~3 cm öne çıkar), kenarlarda ton sür ton biye; <b>kapak yok</b>") + " Renk <b>krem ya da siyah</b>, içi <b>gümüş termal astar</b>.",
     colour=["İki renk: krem ya da siyah.", "Dış deri, saplar, askı, biye: çantanın rengi.", "İçi: gümüş termal astar.", "Donanım: fırçalanmış açık altın.", "Cep fermuarı: açık altın metal spiral, şerit çantanın renginde."],
-    pieces=[YEMEK_FRONT] + BODY[1:4] + YEMEK_POCKET + BODY[6:] + [P("A8", "İç cep", 20, 24, [("astar", 1)], "Ortadan katlanır (18 × 11 cm); arka termal astara dikilir.",
-                     extra=fold(0, 12, 20, 12) + txt(10, 11, "katla (cep ağzı)")), BODY_DUST],
+    pieces=[YEMEK_FRONT] + BODY[1:4] + YEMEK_POCKET + BODY[6:] + [P("A8", "Kapak içi file cep", 20, 14, [("file", 1)], "Krem file, bitmiş 18 × 12 cm. Üst kenara yatay metal fermuar; öbür üç kenar biyeyle kapağın termal astarına dikilir.",
+                     extra=txt(10, 2.7, ZIP)), BODY_DUST],
     strips=YEMEK_STRIPS, hw=YEMEK_HW,
     how=[
         ("Kes", "Parçaları cetvelle çiz, kes. Dış deri ile termal astarı kenardan 0,5 cm teyelle; tek parça gibi dikilir.", "orbit-lux/c1-front"),
-        ("Ön cep", "Önce etiketi C1'in sağ altına dik. Fermuarı C1 ile C3 arasına dik. C2 körüğünü biyeyle birlikte C1'in yan ve alt kenarına dik, uçlarını C3 ile birleştir. Çepeçevre körüğü ön yüzdeki işarete dik, C3'ün üst kenarına biye koy. Fermuar çekeceği yalnız metal.", "orbit-lux/c2-clip"),
+        ("Ön cep", "Önce etiketi C1'in sağ altına dik. Fermuarı C1 ile C3 arasına dik. C2 körüğünü biyeyle birlikte C1'in yan ve alt kenarına dik, uçlarını C3 ile birleştir. Çepeçevre körüğü ön yüzdeki işarete dik, C3'ün üst kenarına biye koy. Fermuar çekeceği yalnız metal.", "orbit-lux/c2-pocket"),
         ("Sap ve halka", "Sapları ön ve arka yüzün üstüne, D halka tırnaklarını alt körüğe kutu-çarpı dikişle dik.", "orbit-lux/c1-left"),
-        ("Fermuar", "Fermuarı iki yarım körüğün arasına dik. İç cebi arka astara dik.", "orbit-lux/c2-thermal"),
+        ("Fermuar", "Fermuarı iki yarım körüğün arasına dik. Kapak içi file cebin fermuarını dik, cebi biyeyle kapağın termal astarına dik.", "orbit-lux/c2-lid"),
         ("Birleştir", "Körükleri halka yap. Önce ön yüze, fermuarı açıp arka yüze dik. İç payları biyele.", "orbit-lux/c1-back"),
         ("Taban", "Levhayı astarla kaplayıp tabana koy; 4 ayağı levhadan geçirerek çak.", "orbit-lux/c5-empty"),
-        ("Kontrol", "Ölç: 29 × 21 × 14 cm; cep 21 × 11,5 cm, körük 2 cm. İki fermuar takılmadan açılıyor mu, dolu cep öne genişliyor mu, kapak arkaya yatıyor mu? Fermuarlarda deri yok. Ütü yok.", "orbit-lux/c5-full"),
+        ("Kontrol", "Ölç: 29 × 21 × 14 cm; cep 24 × 14 cm, körük 5 cm. İki fermuar takılmadan açılıyor mu, dolu cep öne genişliyor mu, kapak arkaya yatıyor mu? Fermuarlarda deri yok. Ütü yok.", "orbit-lux/c5-full"),
     ],
     pack=dict(
         contents=["Çanta", "Omuz askısı", "Logolu toz torbası (50 × 45 cm)"],
@@ -200,11 +201,11 @@ ILAC = dict(
     hw=BODY_HW + [("Fermuar no.3, açık altın diş, krem şerit", "25 cm × 2 (kapak cepleri)"), ("Küçük çekecek, açık altın", "2")],
     how=[
         ("Gövde", "Gövde termal yemek çantasıyla aynı: sap, fermuar, körük, taban (A parçaları). Ön cep ise biyeli kapaklı cep (A5, A6). İç cep yok.", "ilac/01_ilac_on"),
-        ("Kapak cepleri", "File ceplere fermuar ve biye dik, K1 üzerine yerleştir. K1'i arka astara üstü açık dik (buz aküsü yeri). Bunu gövdeyi birleştirmeden yap.", "ilac/02_ilac_ic"),
-        ("Taban", "Levha ve köpüğü iki taban kumaşının arasına koy, çevresini dik.", "ilac/02_ilac_ic"),
-        ("Duvarlar", "Köpükleri katların arasına koy. Dış duvarı tabana dik, biyele. Uzun duvarı, sonra 6 kısa duvarı dik.", "ilac/03_ilac_mutfak"),
-        ("Lastik ve kulak", "Şurup lastiğini bir göze, iki çekme kulağını karşılıklı kısa duvarlara dik.", "ilac/03_ilac_mutfak"),
-        ("Kontrol", "Göz yaklaşık 5,9 × 5 cm; 8 göz. Bölme çantaya rahat girip çıkıyor, fermuar üstünden takılmadan kapanıyor.", "ilac/02_ilac_ic"),
+        ("Kapak cepleri", "File ceplere fermuar ve biye dik, K1 üzerine yerleştir. K1'i arka astara üstü açık dik (buz aküsü yeri). Bunu gövdeyi birleştirmeden yap.", "ilac/07_ilac_kapak"),
+        ("Taban", "Levha ve köpüğü iki taban kumaşının arasına koy, çevresini dik.", "ilac/08_ilac_bolme"),
+        ("Duvarlar", "Köpükleri katların arasına koy. Dış duvarı tabana dik, biyele. Uzun duvarı, sonra 6 kısa duvarı dik.", "ilac/13_ilac_bos"),
+        ("Lastik ve kulak", "Şurup lastiğini bir göze, iki çekme kulağını karşılıklı kısa duvarlara dik.", "ilac/14_ilac_dolu"),
+        ("Kontrol", "Göz yaklaşık 5,9 × 5 cm; 8 göz. Bölme çantaya rahat girip çıkıyor, fermuar üstünden takılmadan kapanıyor.", "ilac/14_ilac_dolu"),
     ],
     pack=dict(
         contents=["Çanta (bölme içinde, yerinde)", "Omuz askısı", "Logolu toz torbası (50 × 45 cm)"],
